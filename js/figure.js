@@ -339,13 +339,6 @@ F.inner = (id, eq, k, o) => {
   return out.join('');
 };
 F.svg = (ex, o) => { o = Object.assign({ flat: flat(ex) }, o); const mo = M[ex.motion] || M.stand, k = o.k != null ? o.k : mo.th == null ? .6 : mo.th; return `<svg class="fig ${o.cls || ''}" viewBox="0 0 120 120" aria-hidden="true" focusable="false"><g>${F.inner(ex.motion, ex.eq, k, o)}</g></svg>`; };
-/* animate one figure; returns a stop function */
-F.play = (svg, ex, speed) => {
-  const g = svg.querySelector('g'), T = 2600 / (speed || 1); let raf = 0, t0 = 0, last = 0;
-  const walk = ['run', 'walk', 'carry', 'ohcarry', 'bearcarry', 'climber', 'bike', 'ellip', 'stair', 'sledpush', 'sleddrag', 'swim', 'bicycle', 'ropes'].includes(ex.motion), P = walk ? 1100 / (speed || 1) : T;
-  const tick = t => { raf = requestAnimationFrame(tick); if (!t0) t0 = t; if (t - last < 30) return; last = t; if (!svg.isConnected) { cancelAnimationFrame(raf); return; } const f = ((t - t0) % P) / P, k = walk ? .5 - .5 * Math.cos(2 * Math.PI * f) : f < .4 ? ease(f / .4) : f < .5 ? 1 : f < .92 ? 1 - ease((f - .5) / .42) : 0; g.innerHTML = F.inner(ex.motion, ex.eq, k, { flat: flat(ex) }); };
-  raf = requestAnimationFrame(tick); return () => cancelAnimationFrame(raf);
-};
-const ease = x => x * x * (3 - 2 * x), flat = ex => !(ex.needs || []).includes('ball');
+const flat = ex => !(ex.needs || []).includes('ball');
 root.Fig = F;
 })(typeof window !== 'undefined' ? window : globalThis);

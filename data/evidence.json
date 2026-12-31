@@ -64,7 +64,7 @@
 "5 to 10 weekly sets gave the most growth per set",
 "The 2026 American College of Sports Medicine position stand suggests at least 10"
 ],
-"app": "Every plan is built to a weekly set target for each muscle. The shaded bands behind your volume bars are the tiers from this analysis.",
+"app": "Every plan is built to a weekly set target for each muscle, and Progress shows your sets against it. What it says about each amount comes from this analysis.",
 "lim": "Four in five participants were men and the average age was 25. Few studies went past about 25 sets, so nobody knows much about very high volumes.",
 "r": [
 "pelland",
@@ -85,7 +85,7 @@
 "Counting helpers as half a set matched the results better than counting them fully or not at all",
 "Dumbbell rows grew elbow flexors by 5.2%, curls by 11.1%, in a trial of 10 men"
 ],
-"app": "A bench press adds 1 set to your chest and 0.5 to your triceps and front delts. You can change the half in Customize, and the muscles on any exercise’s own page.",
+"app": "A bench press adds 1 set to your chest and 0.5 to your triceps and front delts. You can change the half in Settings, and the muscles on any exercise’s own page.",
 "lim": "The authors call one half a working assumption. Our tags follow their table and extend it to exercises they did not list, so treat them as informed judgment.",
 "r": [
 "pelland",
@@ -98,10 +98,10 @@
 "cat": "volume",
 "g": "limited",
 "q": "Can you do too much for one muscle in one workout?",
-"a": "Probably. Past about 11 sets for a muscle in one session, extra growth gets too small to detect. Put the rest on another day.",
+"a": "Probably. Past about 11 sets for a muscle in one workout, extra growth gets too small to detect. Put the rest on another day.",
 "n": [
-"About 11 counted sets per muscle per session for size",
-"About 2 direct sets per session for strength"
+"About 11 counted sets per muscle per workout for size",
+"About 2 direct sets per workout for strength"
 ],
 "app": "The planner spreads a muscle over more days before it goes past 11 sets, and the editor warns you when a day does.",
 "lim": "This comes from a statistical model. Its authors ask readers to interpret it with caution.",
@@ -119,7 +119,7 @@
 "25 studies found similar growth at any frequency once weekly sets matched",
 "Strength gains rose with frequency from one to four days, but not when weekly volume was equal"
 ],
-"app": "Plans of three or more days train most muscles at least twice a week, mainly because that keeps sessions short. Strength plans of three or more days repeat the squat and bench press.",
+"app": "Plans of three or more days train most muscles at least twice a week, mainly because that keeps workouts short. Strength plans of three or more days repeat the squat and bench press.",
 "lim": "Most studies compared one, two or three days a week. Higher frequencies are less tested.",
 "r": [
 "schoen19freq",
@@ -153,7 +153,7 @@
 "One set of 6 to 12 reps, one to three times a week, raised one-rep maxes in trained men",
 "A 2021 review suggests at least 4 weekly sets per muscle when time is short"
 ],
-"app": "The Minimum volume level aims for about 5 weekly sets per muscle, which fits in two short sessions.",
+"app": "The Minimum volume level aims for about 5 weekly sets per muscle, which fits in two short workouts.",
 "lim": "You will grow more slowly than with more sets. The point is that a busy month does not have to be a wasted one.",
 "r": [
 "hermann25",
@@ -196,7 +196,7 @@
 "Going all the way added only a trivial amount of size (effect size 0.12 to 0.19)",
 "20 studies and 556 people: stopping short was slightly better for strength and no different for size"
 ],
-"app": "Plans aim for 2 reps left on squats, hinges and heavy sets, and 1 on most other exercises. Beginners get 2 throughout. You can change it for every exercise.",
+"app": "Plans aim for RIR 2, two reps left, on squats, hinges and heavy sets, and RIR 1 on most other exercises. Beginners get RIR 2 throughout. You can change it for every exercise.",
 "lim": "Studies define failure in different ways, and most sets were judged by the lifter.",
 "r": [
 "robinson24",
@@ -211,13 +211,13 @@
 "id": "rir",
 "cat": "effort",
 "g": "moderate",
-"q": "Can you trust your own guess of reps in reserve?",
+"q": "Can you trust your own guess of reps in reserve (RIR)?",
 "a": "Mostly. People tend to have about one more rep than they think, and guess better close to failure and in sets of 12 or fewer.",
 "n": [
 "On average people under-predict by about one rep",
 "Accuracy improved over 8 weeks of practice, more on bench press than squat"
 ],
-"app": "The app asks after each set, while you rest. Max estimates from long sets are marked as rough.",
+"app": "You enter RIR next to weight and reps, and the app uses it to choose your next weight. Max estimates from long sets are marked as rough.",
 "lim": "Beginners are less accurate. If you are unsure, take a safe exercise to failure now and then to check yourself.",
 "r": [
 "halperin22",
@@ -307,7 +307,7 @@
 "q": "Can you pair exercises to save time?",
 "a": "Yes. Supersets give similar results in less time. Pair opposing or unrelated muscles so one rests while the other works.",
 "n": [
-"19 studies and 313 people: same reps and volume in clearly shorter sessions",
+"19 studies and 313 people: same reps and volume in clearly shorter workouts",
 "They feel harder, and lactate is higher"
 ],
 "app": "Drag two exercises together in the editor, or turn on pairing in the plan builder. The timer handles the switch.",
@@ -520,11 +520,11 @@
 "cat": "progress",
 "g": "moderate",
 "q": "What happens if you stop for a while?",
-"a": "Less than you fear, and it comes back quickly. Keeping even one hard session a week holds on to most of it.",
+"a": "Less than you fear, and it comes back quickly. Keeping even one hard workout a week holds on to most of it.",
 "n": [
 "A 10-week break in the middle left people equal to those who never stopped",
-"One session a week with one set per exercise kept strength and size for up to 32 weeks in younger adults",
-"Older adults needed two sessions and 2 to 3 sets"
+"One workout a week with one set per exercise kept strength and size for up to 32 weeks in younger adults",
+"Older adults needed two workouts and 2 to 3 sets"
 ],
 "app": "After three weeks away the app starts you about 10% lighter and lets you climb back.",
 "lim": "The 10% is common practice, not a tested number. Keep the weight on the bar when you cut volume.",
@@ -695,7 +695,7 @@
 "Several short nights in a row reduced force on compound lifts, not on small ones",
 "13 people: a night without sleep lowered muscle protein building by 18%"
 ],
-"app": "You can note your sleep when you start a workout. If you slept badly, aim for the low end of the rep range.",
+"app": "You can note your sleep when you start a workout. After a bad night the app aims for the low end of your rep range.",
 "lim": "Studies use harsh sleep loss. Normal bad nights are likely to matter less.",
 "r": [
 "craven22",
@@ -731,7 +731,7 @@
 "29 studies: relative muscle growth differed by only 0.7% between the sexes",
 "A 2023 review found no good evidence for planning training around cycle phases"
 ],
-"app": "Plans do not ask for your sex. Use the reps-left question to adjust on days you feel worse.",
+"app": "Plans do not ask for your sex. Use RIR to adjust on days you feel worse.",
 "lim": "Women are still under-represented in this research. Pregnancy needs its own advice from a clinician.",
 "r": [
 "refalo25sex",
@@ -750,7 +750,7 @@
 "Higher volumes helped more for leg strength",
 "Older adults need a bit more work to keep what they gain"
 ],
-"app": "Choose General health and two days in the plan builder for full-body sessions with stable exercises.",
+"app": "Choose General health and two days in the plan builder for full-body workouts with stable exercises.",
 "lim": "Check with a doctor first if you have a heart condition, recent surgery or falls.",
 "r": [
 "fragala19",
@@ -764,7 +764,7 @@
 "cat": "people",
 "g": "strong",
 "q": "Does cardio kill your gains?",
-"a": "No. Doing both does not reduce muscle size or maximal strength for most people. Explosive strength suffers a little, mostly when both are in one session.",
+"a": "No. Doing both does not reduce muscle size or maximal strength for most people. Explosive strength suffers a little, mostly when both are in one workout.",
 "n": [
 "43 studies: no loss of size or maximal strength",
 "A small loss of explosive strength (effect size −0.28)",
@@ -787,7 +787,7 @@
 "16 long-term studies: 10 to 17% lower risk of death, heart disease, cancer and diabetes",
 "The World Health Organization recommends 150 to 300 minutes of moderate activity as well"
 ],
-"app": "Your week view counts strength days, so you can see at a glance whether you reached two.",
+"app": "Progress counts the weeks in which you trained on two days or more.",
 "lim": "These are observational studies. People who lift also differ in other ways.",
 "r": [
 "momma22",
@@ -805,7 +805,7 @@
 "Strength training cut sports injuries to less than a third in one large analysis",
 "Nordic curls: one analysis halved hamstring injuries, a stricter re-check was inconclusive"
 ],
-"app": "From one session to the next, weight goes up by the smallest step your gym allows. You can hide any exercise that bothers you.",
+"app": "From one workout to the next, weight goes up by the smallest step your gym allows. You can hide any exercise that bothers you.",
 "lim": "Pain that is sharp, spreading or getting worse needs a clinician, not an app.",
 "r": [
 "keogh17",

@@ -19,9 +19,9 @@ const inv0 = { kg: '25:4 20:4 15:2 10:2 5:2 2.5:2 1.25:1 0.5:0', lb: '55:0 45:6 
 D.newGym = (name, kit) => ({ id: U.id(), name, kit: kit || 'full', items: root.Plan.KIT[kit] || null, steps: { kg: { db: 2, kb: 4, cb: 2.5, mc: 5 }, lb: { db: 5, kb: 10, cb: 5, mc: 10 } }, bars: U.clone(Sci.BARS), inv: Object.assign({}, inv0) });
 const DEF = {
   v: 1, onboarded: 0, unit: LB ? 'lb' : 'kg', len: LB ? 'in' : 'cm', dist: LB || region === 'GB' ? 'mi' : 'km', weekStart: ['US', 'CA', 'MX', 'JP', 'BR', 'IN', 'IL', 'KR', 'ZA'].includes(region) ? 0 : 1,
-  look: { theme: 'auto', accent: 'red', custom: '#0F7C8A', size: 1, density: 'cozy', corners: 'soft', motion: 'auto', hand: 'right', plates: 'comp' },
+  look: { theme: 'auto', size: 1, density: 'cozy', hand: 'right', days: 'tabs' }, /* days: how a plan shows its days */
   tabs: ['today', 'plan', 'exercises', 'progress', 'evidence'], tabsOff: [], home: ['next', 'week', 'sets', 'records', 'weight', 'evidence'], homeOff: [],
-  log: { view: 'focus', effort: 'rir', suggest: true, prev: true, draw: 'load', timer: true, sound: 'beep', vibrate: true, awake: true, keypad: 'app', sleep: true },
+  log: { view: 'focus', effort: 'rir', suggest: true, prev: true, timer: true, /* view: focus = tabs, list = one page */ sound: 'beep', vibrate: true, awake: true, keypad: 'app', sleep: true },
   rest: { heavy: 180, comp: 120, iso: 90, hold: 60 }, count: { half: .5, maxRir: 5, level: 'std', targets: {}, tracked: T.tracked }, formula: 'nuzzo',
   gyms: [Object.assign(D.newGym('My gym', 'full'), { id: 'g1' })], gym: 'g1', food: { lo: 1.6, hi: 2.2 }, standards: true, prog: null, easy: 0
 };
@@ -64,7 +64,7 @@ const parseInv = s => Object.fromEntries(String(s || '').split(' ').filter(Boole
 D.gym = memo(() => setVer, () => { const s = D.set(), g = s.gyms.find(x => x.id === s.gym) || s.gyms[0]; return Object.assign({}, g, { inv: { kg: parseInv(g.inv.kg), lb: parseInv(g.inv.lb) } }); });
 D.parseInv = parseInv; D.have = () => { const g = D.gym(); return g.items ? new Set(g.items) : null; };
 D.unit = id => D.pref(id).unit || D.set().unit;
-D.ctx = id => ({ unit: D.unit(id), gym: D.gym(), pref: D.pref(id), now: Date.now(), bw: D.bw() });
+D.ctx = id => ({ unit: D.unit(id), gym: D.gym(), pref: D.pref(id), now: Date.now(), bw: D.bw(), rpe: D.set().log.effort === 'rpe' });
 D.rest = (id, lo) => { const p = D.pref(id); return p.rest != null ? p.rest : Sci.restFor(D.ex(id), lo, D.set().rest); };
 
 /* ---------- history ---------- */
@@ -81,7 +81,7 @@ D.dropBody = id => { S.keys('body-').forEach(k => { const l = S.get(k).list || [
 D.bw = at => { const l = D.weights(); if (!l.length) return null; let b = l[0]; for (const e of l) if (e.t <= (at || Date.now()) + 432e5) b = e; return b.v; }; /* kg */
 /* best set of every session for one lift, oldest first */
 D.series = id => { const ex = D.ex(id); if (!ex) return []; return D.hist(id).map(e => { const b = Sci.bestSet(e, ex, D.set().formula, D.bw(e.at)); return b && Object.assign({ t: e.at, wid: e.wid }, b); }).filter(Boolean).reverse(); };
-/* every time a lift beat its own past best; the first session of a lift sets the mark and is not a record */
+/* every time a lift beat its own past best; the first workout of a lift sets the mark and is not a record */
 D.records = memo(() => logVer * 1e6 + setVer, () => {
   const best = {}, ev = [], f = D.set().formula; D.workouts().slice().reverse().forEach(w => (w.ex || []).forEach(e => {
     const ex = D.ex(e.id), ws = Sci.working(e); if (!ex || !ws.length) return; const b = best[e.id] || (best[e.id] = {}), had = b.n; b.n = 1; const hit = (k, v, x) => { if (v == null || !(v > 0)) return; if (had && b[k] && v > b[k].v * 1.0005) ev.push(Object.assign({ id: e.id, k, v, old: b[k].v, t: w.start, wid: w.id }, x)); if (!b[k] || v > b[k].v) b[k] = Object.assign({ v, t: w.start }, x); };
@@ -92,6 +92,8 @@ const METRES = { m: 1, yd: .9144, km: 1000, mi: 1609.344 }; D.metres = (d, u) =>
 D.REC = { e1: 'Estimated max', w: 'Heaviest set', r: 'Most reps', t: 'Longest hold', d: 'Longest distance' };
 D.vol = (from, to) => { const c = D.set().count; return Sci.volume(D.workouts().filter(w => w.start >= from && w.start < to), D.ex, T.groups, { half: c.half, maxRir: c.maxRir }); };
 D.target = g => { const c = D.set().count; if (c.targets[g] != null) return c.targets[g]; const b = Sci.LEVELS[c.level][1]; const p = D.prog(); if (p && p.target && p.level === c.level && p.target[g]) return Math.round(p.target[g]); return g === 'fde' ? Math.round(b * .6) : ['cal', 'abs', 'rde'].includes(g) ? Math.round(b * .75) : b; };
+/* the muscles whose weekly sets are shown: the tracked ones, without those left out of the plan in use */
+D.tracked = p => { const q = p || D.prog(), out = (q && q.skip) || []; return D.set().count.tracked.filter(g => !out.includes(g)); };
 D.groupName = g => T.groups[g][0]; D.week0 = t => U.weekOf(t || Date.now(), D.set().weekStart);
 /* strength days this week, for the health guideline */
 D.strengthDays = (from, to) => new Set(D.workouts().filter(w => w.start >= from && w.start < to && (w.ex || []).some(e => { const x = D.ex(e.id); return x && Sci.countsForVolume(x) && Sci.working(e).length; })).map(w => U.key(w.start))).size;
@@ -101,7 +103,7 @@ D.programs = () => S.keys('p-').map(k => S.get(k)).sort((a, b) => (b.made || 0) 
 D.prog = () => { const id = D.set().prog; return id ? S.get('p-' + id) || null : null; };
 D.saveProg = p => S.put('p-' + p.id, p);
 D.useProg = id => D.save('prog', id);
-D.adopt = (plan, extra) => { const p = Object.assign({ id: U.id(), name: plan.name, days: plan.days.map(d => ({ id: U.id(), name: d.name, color: d.color, ex: d.ex })), next: 0, made: Date.now(), level: plan.level, target: plan.target, from: plan.made || null }, extra || {}); S.batch(() => { S.put('p-' + p.id, p, true); const s = U.clone(S.get('settings') || {}); s.prog = p.id; s.onboarded = s.onboarded || Date.now(); s.count = Object.assign({}, s.count, { level: plan.level || 'std' }); S.put('settings', s, true); }); return p; };
+D.adopt = (plan, extra) => { const p = Object.assign({ id: U.id(), name: plan.name, days: plan.days.filter(d => d.ex.length).map(d => ({ id: U.id(), name: d.name, ex: d.ex })), next: 0, made: Date.now(), level: plan.level, target: plan.target, from: plan.made || null }, plan.made && (plan.made.skip || []).length ? { skip: plan.made.skip } : null, extra || {}); S.batch(() => { S.put('p-' + p.id, p, true); const s = U.clone(S.get('settings') || {}); s.prog = p.id; s.onboarded = s.onboarded || Date.now(); s.count = Object.assign({}, s.count, { level: plan.level || 'std' }); S.put('settings', s, true); }); return p; };
 /* which day comes next: fixed weekdays when any are set, otherwise simply the next one in line */
 D.nextDay = p => { if (!p || !p.days.length) return 0; const wd = p.days.map((d, i) => [d.wd || [], i]).filter(x => x[0].length); if (wd.length) { const t = new Date(), doneToday = new Set(D.workouts().filter(w => U.key(w.start) === U.key(Date.now()) && w.prog === p.id).map(w => w.day)); for (let k = 0; k < 7; k++) { const g = (t.getDay() + k) % 7, hit = wd.find(x => x[0].includes(g) && !(k === 0 && doneToday.has(p.days[x[1]].id))); if (hit) return hit[1]; } } return Math.min(p.next || 0, p.days.length - 1); };
 D.dayMins = d => root.Plan.minutes(d, D.ex, false, (e, x) => (e.rest != null ? e.rest : D.rest(e.id, e.lo)));
