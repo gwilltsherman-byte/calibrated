@@ -150,5 +150,7 @@ puts the result in its title:
 - `http://localhost:4173/tests/offline.html` checks offline use and updates.
 - `http://localhost:4173/tests/sync.html` checks saving, syncing and iPhone files.
 
-The other files in `tests/` are helpers for the browser console.
+The other files in `tests/` are helpers for the browser console, explained in
+their first lines. Some start by erasing what that browser saved, so use a
+private window.
 `tools/figures.html?n=200` shows the start and end of every figure.

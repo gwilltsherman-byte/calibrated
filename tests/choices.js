@@ -1,4 +1,4 @@
-/* dev only: leaving out body parts, a workout as tabs or as a list, RIR beside weight and reps, the equipment list, and nothing that moves.
+/* dev only: leaving out body parts, a workout as tabs or as a list, RIR beside weight and reps, the equipment list, nothing that moves, and one press being enough.
    End to end through the real buttons. Run from the preview console after tests/try.js, in a browser with nothing to keep: like tests/swaps.js it starts from an empty app. */
 window.choices = async () => {
   const out = [], w = t.w, ok = (c, m, x) => out.push((c ? 'ok   ' : 'FAIL ') + m + (c || x === undefined ? '' : ': ' + JSON.stringify(x).slice(0, 400)));
@@ -48,5 +48,12 @@ window.choices = async () => {
   const col = async v => { D.save('log.effort', v); await w(60); await t.go('today', 100); await t.go('plan', 200); return one('.pt').textContent; };
   { const s = await col('rpe'); ok(/RPE/.test(s) && !/RIR/.test(s), 'RPE instead, if you prefer it', s.slice(0, 120)); } ok(!/RPE|RIR/.test(await col('off')), 'or neither'); await col('rir');
   for (const r of ['today', 'exercises', 'x-barbell-bench-press', 'progress', 's-muscles', 'tune']) { await t.go(r, 120); still(r); }
+
+  /* 5 one press is enough: a typed number is saved when you press a button, and the redraw waits until the press is over */
+  const lab = (s, r) => one(`[aria-label="${s}"]`, r || main()), press = async (f, v, b) => { f.focus(); f.value = v; b.dispatchEvent(new PointerEvent('pointerdown', { bubbles: true })); f.dispatchEvent(new Event('change', { bubbles: true })); f.blur(); await w(110); const there = b.isConnected; b.dispatchEvent(new PointerEvent('pointerup', { bubbles: true })); if (there) b.click(); await w(160); return there; };
+  await t.go('t-rest', 150); const big = D.set().rest.comp; ok(await press(lab('Heavy sets, rest'), '200', lab('More: Big lifts, rest')) && D.set().rest.heavy === 200 && D.set().rest.comp === big + 15, 'one press after typing, on a page', D.set().rest);
+  { const b = lab('More: Isolation, rest'); b.focus(); b.click(); await w(160); ok(document.activeElement === lab('More: Isolation, rest'), 'the keyboard stays on the button it pressed', document.activeElement.outerHTML.slice(0, 80)); }
+  await t.go('p-' + D.prog().id, 200); one('.elist .xm').click(); await w(150); ok(await press(lab('lowest reps', sheet()), '6', all('button', foot()).find(b => b.textContent.trim() === 'Done')) && !sheet() && D.prog().days[0].ex[0].lo === 6, 'one press after typing, on a sheet', D.prog().days[0].ex[0]); if (sheet()) await tap('Done');
+  { const id = 'barbell-bench-press', l = D.workouts().flatMap(x => x.ex.filter(e => e.id === id).flatMap(e => Sci.working(e).map(s => [Sci.toKg(s.w || 0, e.u), s.r]))), top = Math.max(...l.map(x => x[0])), best = D.records().best[id].w; ok(best.v === top && best.r === Math.max(...l.filter(x => x[0] === top).map(x => x[1])), 'the heaviest set is the one with the most reps', best); }
   const bad = out.filter(x => x.startsWith('FAIL')); return { checks: out.length, failed: bad.length, bad };
 };
