@@ -1,0 +1,1329 @@
+{
+"cats": [
+[
+"volume",
+"Volume and frequency"
+],
+[
+"effort",
+"Load, effort and rest"
+],
+[
+"choice",
+"Exercise choice"
+],
+[
+"progress",
+"Progress over time"
+],
+[
+"warm",
+"Warming up and stretching"
+],
+[
+"fuel",
+"Food, sleep and supplements"
+],
+[
+"people",
+"Who you are, and staying healthy"
+]
+],
+"grades": {
+"strong": [
+"Strong",
+"Large analyses of many trials agree."
+],
+"moderate": [
+"Moderate",
+"Several trials or one good analysis point the same way."
+],
+"limited": [
+"Limited",
+"A few small trials, or a model that needs confirming."
+],
+"data": [
+"Descriptive",
+"A large set of real-world numbers, not an experiment."
+],
+"practice": [
+"Common practice",
+"What experienced people do. Not well tested."
+]
+},
+"topics": [
+{
+"id": "sets",
+"cat": "volume",
+"g": "strong",
+"q": "How many sets does a muscle need each week?",
+"a": "Around 10 to 18 hard sets a week suits most people with some training behind them. About 4 is enough to start growing. Every extra set adds a little less than the one before.",
+"n": [
+"67 studies and 2,058 people in the largest analysis so far",
+"About 0.24% more muscle size for each extra weekly set, near the average volume",
+"5 to 10 weekly sets gave the most growth per set",
+"The 2026 American College of Sports Medicine position stand suggests at least 10"
+],
+"app": "Every plan is built to a weekly set target for each muscle. The shaded bands behind your volume bars are the tiers from this analysis.",
+"lim": "Four in five participants were men and the average age was 25. Few studies went past about 25 sets, so nobody knows much about very high volumes.",
+"r": [
+"pelland",
+"acsm26",
+"bazvalle22",
+"schoen19vol",
+"schoen17vol",
+"enes24"
+]
+},
+{
+"id": "counting",
+"cat": "volume",
+"g": "moderate",
+"q": "What counts as a set for a muscle?",
+"a": "A set counts in full for the muscles doing most of the work and as half for the muscles helping.",
+"n": [
+"Counting helpers as half a set matched the results better than counting them fully or not at all",
+"Dumbbell rows grew elbow flexors by 5.2%, curls by 11.1%, in a trial of 10 men"
+],
+"app": "A bench press adds 1 set to your chest and 0.5 to your triceps and front delts. You can change the half in Customize, and the muscles on any exercise’s own page.",
+"lim": "The authors call one half a working assumption. Our tags follow their table and extend it to exercises they did not list, so treat them as informed judgment.",
+"r": [
+"pelland",
+"mannarino21",
+"brandao20"
+]
+},
+{
+"id": "session-cap",
+"cat": "volume",
+"g": "limited",
+"q": "Can you do too much for one muscle in one workout?",
+"a": "Probably. Past about 11 sets for a muscle in one session, extra growth gets too small to detect. Put the rest on another day.",
+"n": [
+"About 11 counted sets per muscle per session for size",
+"About 2 direct sets per session for strength"
+],
+"app": "The planner spreads a muscle over more days before it goes past 11 sets, and the editor warns you when a day does.",
+"lim": "This comes from a statistical model. Its authors ask readers to interpret it with caution.",
+"r": [
+"remmert_session"
+]
+},
+{
+"id": "frequency",
+"cat": "volume",
+"g": "strong",
+"q": "How often should you train each muscle?",
+"a": "For size, the weekly total matters and the number of days barely does. For strength, practicing a lift on more days helps a little.",
+"n": [
+"25 studies found similar growth at any frequency once weekly sets matched",
+"Strength gains rose with frequency from one to four days, but not when weekly volume was equal"
+],
+"app": "Plans of three or more days train most muscles at least twice a week, mainly because that keeps sessions short. Strength plans of three or more days repeat the squat and bench press.",
+"lim": "Most studies compared one, two or three days a week. Higher frequencies are less tested.",
+"r": [
+"schoen19freq",
+"grgic18freq",
+"pelland"
+]
+},
+{
+"id": "split",
+"cat": "volume",
+"g": "moderate",
+"q": "Full body or a split?",
+"a": "Both work equally well when the weekly sets match. Pick the one that fits your week.",
+"n": [
+"A 2024 meta-analysis found no meaningful difference in strength or size"
+],
+"app": "You choose the number of days and the planner suggests a layout. Your history stays when you switch.",
+"lim": "Individual studies are small and mostly last 8 to 12 weeks.",
+"r": [
+"ramos24split"
+]
+},
+{
+"id": "minimum",
+"cat": "volume",
+"g": "moderate",
+"q": "What is the least that still works?",
+"a": "One hard set per exercise, twice a week, still builds muscle and strength, even in people who already lift.",
+"n": [
+"42 trained people did one set of nine exercises twice a week for 8 weeks and still gained size and strength",
+"One set of 6 to 12 reps, one to three times a week, raised one-rep maxes in trained men",
+"A 2021 review suggests at least 4 weekly sets per muscle when time is short"
+],
+"app": "The Minimum volume level aims for about 5 weekly sets per muscle, which fits in two short sessions.",
+"lim": "You will grow more slowly than with more sets. The point is that a busy month does not have to be a wasted one.",
+"r": [
+"hermann25",
+"androulakis20",
+"iversen21",
+"nuzzo24min"
+]
+},
+{
+"id": "load",
+"cat": "effort",
+"g": "strong",
+"q": "Do you have to lift heavy to build muscle?",
+"a": "No. Any weight you can lift roughly 5 to 30 times builds similar muscle if the set is hard. To get stronger at a lift, go heavy at least some of the time.",
+"n": [
+"Two network analyses: 178 studies for strength, 119 for size",
+"Loads above 80% of your max ranked best for strength",
+"All loads were similar for size",
+"At 20% of max, quad growth was less than half that of heavier loads"
+],
+"app": "Muscle plans use 6 to 15 reps because those sets are quick and the effort is easy to judge. Strength plans use sets of 3 to 5 on the main lifts, which works out at 80% of your max or more.",
+"lim": "Very light sets have to be taken close to failure to work, which is unpleasant.",
+"r": [
+"currier23",
+"schoen17load",
+"lopez21",
+"lasevicius18",
+"schoen21reps",
+"acsm26"
+]
+},
+{
+"id": "failure",
+"cat": "effort",
+"g": "strong",
+"q": "Should you train to failure?",
+"a": "Get close, but you do not have to get there. Stopping with one or two reps left builds about as much muscle with less fatigue, and strength does not depend on it.",
+"n": [
+"Growth improves as sets end closer to failure, while strength gains stay similar",
+"Going all the way added only a trivial amount of size (effect size 0.12 to 0.19)",
+"20 studies and 556 people: stopping short was slightly better for strength and no different for size"
+],
+"app": "Plans aim for 2 reps left on squats, hinges and heavy sets, and 1 on most other exercises. Beginners get 2 throughout. You can change it for every exercise.",
+"lim": "Studies define failure in different ways, and most sets were judged by the lifter.",
+"r": [
+"robinson24",
+"refalo23",
+"refalo24",
+"grgic22fail",
+"wu26fail",
+"pang26"
+]
+},
+{
+"id": "rir",
+"cat": "effort",
+"g": "moderate",
+"q": "Can you trust your own guess of reps in reserve?",
+"a": "Mostly. People tend to have about one more rep than they think, and guess better close to failure and in sets of 12 or fewer.",
+"n": [
+"On average people under-predict by about one rep",
+"Accuracy improved over 8 weeks of practice, more on bench press than squat"
+],
+"app": "The app asks after each set, while you rest. Max estimates from long sets are marked as rough.",
+"lim": "Beginners are less accurate. If you are unsure, take a safe exercise to failure now and then to check yourself.",
+"r": [
+"halperin22",
+"hermann25",
+"zourdos16",
+"helms16"
+]
+},
+{
+"id": "rest",
+"cat": "effort",
+"g": "moderate",
+"q": "How long should you rest between sets?",
+"a": "More than a minute for size. Two minutes or more for heavy strength work. Past about 90 seconds the extra benefit for size is hard to find.",
+"n": [
+"A small benefit for resting over 60 seconds",
+"No clear difference beyond 90 seconds",
+"A fixed 2-minute rest gave the same gains as resting by feel, in 56 minutes instead of 79"
+],
+"app": "The timer starts at 90 seconds for small exercises, 2 minutes for big ones and 3 minutes for sets of 5 or fewer. Every exercise can have its own.",
+"lim": "If your reps drop sharply from set to set, rest longer whatever the average says.",
+"r": [
+"singer24",
+"grgic18rest",
+"schoen16rest",
+"mohan26"
+]
+},
+{
+"id": "tempo",
+"cat": "effort",
+"g": "moderate",
+"q": "How fast should you move the weight?",
+"a": "Control it down, lift it with intent. Anywhere from about 2 to 8 seconds per rep builds similar muscle. Reps of 10 seconds or more are probably worse.",
+"n": [
+"Similar growth from half a second to 8 seconds per rep",
+"Two reviews advise against reps of 10 seconds or longer"
+],
+"app": "No tempo is prescribed. Slow versions are in the library for when you have little weight to work with.",
+"lim": "Few studies controlled the lifting and lowering speeds separately.",
+"r": [
+"schoen15tempo",
+"androulakis24tech",
+"bernardez22"
+]
+},
+{
+"id": "range",
+"cat": "effort",
+"g": "moderate",
+"q": "Full range of motion or partial reps?",
+"a": "Use the longest range you can control. Partials in the stretched half do about as well as full reps. Partials in the easy top half do not.",
+"n": [
+"Full range beat partial range for lower-body size (effect size 0.88) and strength (0.56)",
+"30 trained people: stretched partials and full reps grew arms equally",
+"Training at longer or shorter muscle lengths made only a trivial difference to overall size"
+],
+"app": "Exercises are tagged by how much they load the stretch, and the instructions ask for full range by default.",
+"lim": "Regional growth can differ even when total size does not. Most trials last 8 to 12 weeks.",
+"r": [
+"pallares21",
+"kassiano23rom",
+"wolf25",
+"varovic25",
+"havers25"
+]
+},
+{
+"id": "focus",
+"cat": "effort",
+"g": "limited",
+"q": "Does thinking about the muscle help?",
+"a": "Maybe, on small arm exercises. One trial found more biceps growth and no difference for quads.",
+"n": [
+"30 untrained men: elbow flexors grew 12.4% with an internal focus and 6.9% with an external one"
+],
+"app": "Cues in the library point to what you should feel only where that is useful.",
+"lim": "One small study in beginners. For heavy or fast lifts, think about moving the weight.",
+"r": [
+"schoen18focus"
+]
+},
+{
+"id": "supersets",
+"cat": "effort",
+"g": "moderate",
+"q": "Can you pair exercises to save time?",
+"a": "Yes. Supersets give similar results in less time. Pair opposing or unrelated muscles so one rests while the other works.",
+"n": [
+"19 studies and 313 people: same reps and volume in clearly shorter sessions",
+"They feel harder, and lactate is higher"
+],
+"app": "Drag two exercises together in the editor, or turn on pairing in the plan builder. The timer handles the switch.",
+"lim": "Pairing two exercises for the same muscle cuts your reps.",
+"r": [
+"zhang25super",
+"mang25",
+"iversen21"
+]
+},
+{
+"id": "dropsets",
+"cat": "effort",
+"g": "moderate",
+"q": "Are drop sets worth it?",
+"a": "They build the same muscle as normal sets in a half to a third of the time.",
+"n": [
+"Six studies and 142 people found no difference in growth"
+],
+"app": "Mark any set as a drop set. It counts as one set toward your weekly total.",
+"lim": "Mostly tested on single-joint exercises in young adults.",
+"r": [
+"sodal23",
+"iversen21"
+]
+},
+{
+"id": "bfr",
+"cat": "effort",
+"g": "moderate",
+"q": "What about blood flow restriction?",
+"a": "Light weights with a cuff build about as much muscle as heavy ones, but less strength. It is a tool for sore joints, not an upgrade.",
+"n": [
+"The 2026 position stand found no consistent advantage over normal training"
+],
+"app": "The app does not prescribe it. If you use it, log it as normal sets and add a note.",
+"lim": "Cuff pressure matters for safety. Get guidance first if you have any heart, clotting or blood pressure problem.",
+"r": [
+"lixandrao18",
+"acsm26"
+]
+},
+{
+"id": "order",
+"cat": "choice",
+"g": "moderate",
+"q": "Does exercise order matter?",
+"a": "For strength, yes: you gain most on what you do first. For size, it makes no clear difference.",
+"n": [
+"11 studies compared starting with big or small exercises"
+],
+"app": "Lifts you want to get strong on go first. The other big lifts follow, then small muscles, then calves and core.",
+"lim": "If a muscle is your priority, doing it early still makes sense because you will be fresher.",
+"r": [
+"nunes21order",
+"acsm26"
+]
+},
+{
+"id": "equipment",
+"cat": "choice",
+"g": "strong",
+"q": "Free weights or machines?",
+"a": "They build the same muscle. Strength is specific, so you get best at whatever you train with.",
+"n": [
+"13 studies and 1,016 people: no difference in size",
+"38 trained men gained the same from matched free-weight and machine plans",
+"Elastic bands matched weights for strength across 8 studies",
+"Push-ups matched a light bench press for growth in 18 men"
+],
+"app": "The planner mixes both and only uses equipment you say you have. Swap anything you dislike.",
+"lim": "Not every pair of exercises has been compared.",
+"r": [
+"haugen23",
+"hernandez23",
+"amanuma25",
+"lopes19",
+"kikuchi17",
+"acsm26"
+]
+},
+{
+"id": "isolation",
+"cat": "choice",
+"g": "moderate",
+"q": "Do you need isolation exercises?",
+"a": "For some muscles, yes. Presses, rows and squats leave gaps that single-joint exercises fill.",
+"n": [
+"Squats did not grow the hamstrings or the rectus femoris in a 10-week trial",
+"Leg extensions grew the rectus femoris by 13.2%, leg presses by 1.1%",
+"Bench presses favored the outer triceps head, lying extensions the long head"
+],
+"app": "Once the big lifts are in, plans spend the remaining time on leg curls, leg extensions, lateral raises, curls and triceps work, whichever muscle is furthest from its target.",
+"lim": "If time is short, big lifts first is still the better deal.",
+"r": [
+"kubo19",
+"kinoshita26",
+"kassiano26sq",
+"brandao20",
+"mannarino21"
+]
+},
+{
+"id": "variety",
+"cat": "choice",
+"g": "limited",
+"q": "How often should you change exercises?",
+"a": "Keep your main lifts long enough to progress on them, and use a few different exercises for each muscle. Swapping at random works against you.",
+"n": [
+"8 studies and 241 young men",
+"Planned variety may help different parts of a muscle grow"
+],
+"app": "Plans keep the same exercises until you change them, with a different second exercise for the same muscle across the week.",
+"lim": "Only young men were studied, over short periods.",
+"r": [
+"kassiano22vary"
+]
+},
+{
+"id": "one-side",
+"cat": "choice",
+"g": "limited",
+"q": "One leg at a time, or both?",
+"a": "You get better at the version you practice. Mix both unless you have a reason not to.",
+"n": [
+"14 studies and 392 people: two-legged training was slightly better for two-legged strength, one-legged training clearly better for one-legged jumping"
+],
+"app": "One-sided exercises are logged per side and count as one set, not two.",
+"lim": "Participants were 16 to 26 years old. Size was not the main outcome.",
+"r": [
+"liao22"
+]
+},
+{
+"id": "progression",
+"cat": "progress",
+"g": "moderate",
+"q": "Add weight or add reps?",
+"a": "Either. Both built the same size and strength over 8 to 10 weeks.",
+"n": [
+"43 trained people for 8 weeks, and 39 untrained people for 10 weeks",
+"Adjusting loads by feel worked about as well as fixed percentages"
+],
+"app": "You add reps until every set reaches the top of your range, then the app raises the weight by the smallest step your gym allows.",
+"lim": "What matters is that sets stay hard as you get stronger.",
+"r": [
+"plotkin22",
+"chaves24",
+"hickmott22"
+]
+},
+{
+"id": "one-rep-max",
+"cat": "progress",
+"g": "strong",
+"q": "How accurate is an estimated one-rep max?",
+"a": "Good from sets of 10 or fewer, rough beyond that. People differ a lot in how many reps they get at the same percentage.",
+"n": [
+"269 studies, 7,289 people and 952 repetition tests",
+"At 80% of max people average about 10 reps, give or take 2.5",
+"Exercise matters: about 9 reps on bench press and 13 on leg press at 80%",
+"Sex, age and training experience made little difference"
+],
+"app": "Your estimate is read from this study’s tables, with separate curves for bench press and leg press, and shown with a likely range. You can switch to Epley, Brzycki or others.",
+"lim": "It is an estimate for spotting trends. It does not replace a careful single if you compete.",
+"r": [
+"nuzzo24",
+"reynolds06"
+]
+},
+{
+"id": "periodization",
+"cat": "progress",
+"g": "moderate",
+"q": "Do you need to periodize?",
+"a": "For maximal strength, varying heavy and lighter work helps a little. For size it makes no clear difference.",
+"n": [
+"35 studies: a small strength benefit (effect size 0.31)",
+"No significant difference in muscle growth"
+],
+"app": "Strength plans pair a heavy day of 3 to 5 reps with a lighter day of 6 to 8 for the main lifts. Muscle plans keep it simple.",
+"lim": "The 2026 position stand did not find periodization consistently important.",
+"r": [
+"moesgaard22",
+"acsm26"
+]
+},
+{
+"id": "deload",
+"cat": "progress",
+"g": "limited",
+"q": "Do you need deload weeks?",
+"a": "Not on a fixed schedule. A week off half way through a 9-week plan changed nothing for size and slightly slowed strength.",
+"n": [
+"39 trained people: same leg growth with or without the week off",
+"19 beginners: two lighter weeks out of eight cost nothing",
+"Lifters who use deloads take about 6 days every 5 to 6 weeks"
+],
+"app": "The app suggests an easier week only when several lifts drop at once. You can also start one yourself under Plan.",
+"lim": "Nobody has tested deloads over many months, or in very strong lifters.",
+"r": [
+"coleman24",
+"pancar26",
+"rogerson24",
+"bell23"
+]
+},
+{
+"id": "breaks",
+"cat": "progress",
+"g": "moderate",
+"q": "What happens if you stop for a while?",
+"a": "Less than you fear, and it comes back quickly. Keeping even one hard session a week holds on to most of it.",
+"n": [
+"A 10-week break in the middle left people equal to those who never stopped",
+"One session a week with one set per exercise kept strength and size for up to 32 weeks in younger adults",
+"Older adults needed two sessions and 2 to 3 sets"
+],
+"app": "After three weeks away the app starts you about 10% lighter and lets you climb back.",
+"lim": "The 10% is common practice, not a tested number. Keep the weight on the bar when you cut volume.",
+"r": [
+"halonen24",
+"bickel11",
+"spiering21"
+]
+},
+{
+"id": "tracking",
+"cat": "progress",
+"g": "moderate",
+"q": "Does keeping a log help?",
+"a": "Yes. Checking your progress makes you more likely to reach a goal, and writing it down helps more.",
+"n": [
+"138 studies and 19,951 people",
+"Average effect on reaching goals: 0.40"
+],
+"app": "Logging a set takes one tap when you hit the target.",
+"lim": "Most of those studies were about health goals in general, not lifting.",
+"r": [
+"harkin16"
+]
+},
+{
+"id": "time-of-day",
+"cat": "progress",
+"g": "moderate",
+"q": "Is there a best time of day to train?",
+"a": "No. Morning and evening training build the same strength and size.",
+"n": [
+"You are usually a bit stronger in the evening, and training regularly in the morning removes most of that gap"
+],
+"app": "Plan around your life. The app never suggests a time.",
+"lim": "If you compete, train at the time of day you will compete.",
+"r": [
+"grgic19time"
+]
+},
+{
+"id": "warm-up",
+"cat": "warm",
+"g": "moderate",
+"q": "How much warm-up do you need?",
+"a": "A few easier sets of the lift itself. Heavy work needs more of them, sets of about 10 reps need very little.",
+"n": [
+"Warming up improved 79% of the performance measures in 32 studies",
+"Before sets of 10, one or two warm-up sets made little difference to performance",
+"One trial got more reps after warming up at 80% of the working weight than at 40% or 60%"
+],
+"app": "The warm-up button adds four short sets before heavy sets of 5 or fewer, two before other big lifts and one before small exercises. They never count toward volume.",
+"lim": "These studies measured performance. Whether warm-ups prevent lifting injuries is not well tested.",
+"r": [
+"fradkin10",
+"enes26warm",
+"viveiros24"
+]
+},
+{
+"id": "stretching",
+"cat": "warm",
+"g": "strong",
+"q": "Should you stretch?",
+"a": "Not needed before lifting, and long static holds right before heavy work cost you a little strength. Lifting through a full range improves flexibility about as much as stretching does.",
+"n": [
+"83 studies: a small strength loss after static stretching, larger when each muscle is held for 60 seconds or more",
+"Strength training improved range of motion clearly (effect size 0.73)",
+"11 studies found no difference between lifting and stretching for range of motion"
+],
+"app": "Stretches and mobility drills are in the library for after training or rest days. The warm-up button uses lighter sets of the lift itself.",
+"lim": "Body-weight-only training did not improve range of motion in the same analysis.",
+"r": [
+"warneke24",
+"behm16",
+"afonso21",
+"alizadeh23"
+]
+},
+{
+"id": "protein",
+"cat": "fuel",
+"g": "strong",
+"q": "How much protein do you need?",
+"a": "About 1.6 grams per kilogram of body weight a day covers most people. Going up to 2.2 is a reasonable margin. When you eat it matters little.",
+"n": [
+"49 studies and 1,863 people: no further gain in lean mass beyond about 1.6 g/kg a day",
+"105 trials: most of the benefit arrives below 1.3 g/kg",
+"Timing around the workout made no difference once total protein was equal",
+"33 studies: more protein protected lean mass during weight loss"
+],
+"app": "The protein calculator under Progress uses 1.6 to 2.2 g/kg and your logged weight.",
+"lim": "If you have kidney disease, ask your doctor first.",
+"r": [
+"morton18",
+"tagawa20",
+"nunes22protein",
+"schoen13timing",
+"trommelen23",
+"belfield26"
+]
+},
+{
+"id": "calories",
+"cat": "fuel",
+"g": "moderate",
+"q": "Do you need to bulk?",
+"a": "A small surplus is enough. Eating far more mostly adds fat. In a deficit you can still gain strength, but growth slows.",
+"n": [
+"A deficit near 500 kcal a day was enough to prevent lean mass gains on average",
+"Athletes who lifted while losing 0.7% of body weight a week gained lean mass; those losing 1% a week did not",
+"Larger surpluses mainly added fat in trained lifters"
+],
+"app": "Your weight trend is shown as a weekly percentage, so you can see whether you are inside these ranges.",
+"lim": "This is general information, not a diet plan. Talk to a professional if you have or had an eating disorder.",
+"r": [
+"murphy22",
+"helms23",
+"garthe11"
+]
+},
+{
+"id": "creatine",
+"cat": "fuel",
+"g": "strong",
+"q": "Does creatine work?",
+"a": "Yes, a little. It adds some strength and lean mass on top of training, and has a long safety record.",
+"n": [
+"69 studies and 1,937 people: about 1.4 kg more on bench press and 5.6 kg more on squat than a placebo",
+"The direct effect on muscle size is very small",
+"3 to 5 g a day is the usual dose"
+],
+"app": "Nothing in the app depends on it.",
+"lim": "Part of the early weight gain is water. Ask a doctor first if you have kidney disease or take medication.",
+"r": [
+"kazemin25",
+"wang24creatine",
+"wangH26creat",
+"burke23creatine",
+"kreider17"
+]
+},
+{
+"id": "caffeine",
+"cat": "fuel",
+"g": "strong",
+"q": "Does caffeine help your lifts?",
+"a": "Somewhat. It gives small to moderate improvements in strength and endurance for many people.",
+"n": [
+"3 to 6 mg per kilogram of body weight, about an hour before",
+"As little as 2 mg/kg may work",
+"9 mg/kg brings side effects and no extra benefit"
+],
+"app": "Nothing in the app depends on it.",
+"lim": "Late caffeine costs sleep, which matters more.",
+"r": [
+"guest21"
+]
+},
+{
+"id": "sleep",
+"cat": "fuel",
+"g": "moderate",
+"q": "How much does poor sleep hurt?",
+"a": "One bad night costs a little. Several in a row cost more, mainly on big lifts.",
+"n": [
+"69 papers: performance fell by about 7.6% on average after sleep loss",
+"Several short nights in a row reduced force on compound lifts, not on small ones",
+"13 people: a night without sleep lowered muscle protein building by 18%"
+],
+"app": "You can note your sleep when you start a workout. If you slept badly, aim for the low end of the rep range.",
+"lim": "Studies use harsh sleep loss. Normal bad nights are likely to matter less.",
+"r": [
+"craven22",
+"knowles18",
+"lamon21",
+"easow25"
+]
+},
+{
+"id": "cold",
+"cat": "fuel",
+"g": "moderate",
+"q": "Do cold plunges slow your gains?",
+"a": "Regular cold water right after lifting seems to blunt strength gains a little. Save it for other days.",
+"n": [
+"Strength gains were smaller with regular cold water immersion after training (effect size −0.23)",
+"The effect was clearer when only the trained limbs were cooled"
+],
+"app": "Nothing in the app depends on it.",
+"lim": "Results for whole-body immersion alone were not clear.",
+"r": [
+"grgic23cold",
+"yu26cold"
+]
+},
+{
+"id": "women",
+"cat": "people",
+"g": "strong",
+"q": "Should women train differently?",
+"a": "No. Relative gains in size are the same, and the menstrual cycle has not been shown to change how you respond.",
+"n": [
+"29 studies: relative muscle growth differed by only 0.7% between the sexes",
+"A 2023 review found no good evidence for planning training around cycle phases"
+],
+"app": "Plans do not ask for your sex. Use the reps-left question to adjust on days you feel worse.",
+"lim": "Women are still under-represented in this research. Pregnancy needs its own advice from a clinician.",
+"r": [
+"refalo25sex",
+"roberts20",
+"colenso23"
+]
+},
+{
+"id": "older",
+"cat": "people",
+"g": "strong",
+"q": "Does it still work after 60?",
+"a": "Yes. Strength training improves strength, muscle and daily function at any age, and a small dose is enough to begin.",
+"n": [
+"Low weekly volumes were enough to improve function and leg size in people over 60",
+"Higher volumes helped more for leg strength",
+"Older adults need a bit more work to keep what they gain"
+],
+"app": "Choose General health and two days in the plan builder for full-body sessions with stable exercises.",
+"lim": "Check with a doctor first if you have a heart condition, recent surgery or falls.",
+"r": [
+"fragala19",
+"borde15",
+"radaelli25",
+"bickel11"
+]
+},
+{
+"id": "cardio",
+"cat": "people",
+"g": "strong",
+"q": "Does cardio kill your gains?",
+"a": "No. Doing both does not reduce muscle size or maximal strength for most people. Explosive strength suffers a little, mostly when both are in one session.",
+"n": [
+"43 studies: no loss of size or maximal strength",
+"A small loss of explosive strength (effect size −0.28)",
+"59 studies: slightly smaller lower-body strength gains in men, not in women"
+],
+"app": "Log cardio next to your lifting. If jumps or sprints matter to you, keep it a few hours apart.",
+"lim": "Very high running volumes are less studied.",
+"r": [
+"schumann22",
+"huiberts24"
+]
+},
+{
+"id": "health",
+"cat": "people",
+"g": "moderate",
+"q": "How much lifting is good for your health?",
+"a": "Two days a week meets the guidelines. The lowest risk of early death was at about 30 to 60 minutes a week.",
+"n": [
+"16 long-term studies: 10 to 17% lower risk of death, heart disease, cancer and diabetes",
+"The World Health Organization recommends 150 to 300 minutes of moderate activity as well"
+],
+"app": "Your week view counts strength days, so you can see at a glance whether you reached two.",
+"lim": "These are observational studies. People who lift also differ in other ways.",
+"r": [
+"momma22",
+"bull20"
+]
+},
+{
+"id": "injury",
+"cat": "people",
+"g": "moderate",
+"q": "How risky is lifting?",
+"a": "Low compared with most sports. Bodybuilding-style training is the safest of the lifting sports, strongman the riskiest.",
+"n": [
+"About 0.2 to 1 injury per 1,000 hours of bodybuilding, 1 to 4.4 in powerlifting, 2.4 to 3.3 in weightlifting, 4.5 to 6.1 in strongman",
+"Strength training cut sports injuries to less than a third in one large analysis",
+"Nordic curls: one analysis halved hamstring injuries, a stricter re-check was inconclusive"
+],
+"app": "From one session to the next, weight goes up by the smallest step your gym allows. You can hide any exercise that bothers you.",
+"lim": "Pain that is sharp, spreading or getting worse needs a clinician, not an app.",
+"r": [
+"keogh17",
+"aasa17",
+"lauersen14",
+"vandyk19",
+"impell21",
+"quintana25"
+]
+},
+{
+"id": "standards",
+"cat": "people",
+"g": "data",
+"q": "How strong is strong?",
+"a": "It depends on your size, sex and age. The best public data comes from drug-tested powerlifting.",
+"n": [
+"809,986 competition entries",
+"The top 10% of men aged 18 to 35 squat 2.83, bench 1.95 and deadlift 3.25 times their body weight",
+"The top 10% of women squat 2.26, bench 1.35 and deadlift 2.66 times theirs"
+],
+"app": "Progress shows your best squat, bench and deadlift as a multiple of body weight, next to these numbers if you want them.",
+"lim": "Competitors are far stronger than the average gym-goer, so this is a ceiling to look up at and not a test to pass.",
+"r": [
+"vandenhoek24"
+]
+}
+],
+"trials": [
+{
+"id": "leg-curl",
+"ex": [
+"seated-leg-curl",
+"lying-leg-curl",
+"single-leg-seated-leg-curl",
+"single-leg-lying-leg-curl"
+],
+"title": "Seated or lying leg curl",
+"who": "20 adults, one leg each way, 12 weeks",
+"m": "Hamstring growth",
+"bars": [
+[
+"Seated",
+14
+],
+[
+"Lying",
+9
+]
+],
+"take": "Seated grew more, probably because your hips are bent and the hamstrings are longer.",
+"r": [
+"maeo21"
+],
+"lim": ""
+},
+{
+"id": "overhead-triceps",
+"ex": [
+"overhead-rope-extension",
+"overhead-bar-extension",
+"single-arm-overhead-cable-extension",
+"rope-pushdown",
+"bar-pushdown",
+"single-arm-pushdown"
+],
+"title": "Triceps extension overhead or arms down",
+"who": "21 adults, one arm each way, 12 weeks",
+"m": "Triceps growth",
+"bars": [
+[
+"Overhead",
+19.9
+],
+[
+"Arms down",
+13.9
+]
+],
+"take": "Overhead grew every head more, the long head most of all (28.5% against 19.6%).",
+"r": [
+"maeo23"
+],
+"lim": ""
+},
+{
+"id": "calf-position",
+"ex": [
+"standing-calf-raise-machine",
+"seated-calf-raise-machine",
+"single-leg-dumbbell-calf-raise",
+"seated-dumbbell-calf-raise",
+"smith-machine-calf-raise",
+"leg-press-calf-raise"
+],
+"title": "Standing or seated calf raise",
+"who": "14 adults, one leg each way, 12 weeks",
+"m": "Outer gastrocnemius growth",
+"bars": [
+[
+"Standing",
+12.4
+],
+[
+"Seated",
+1.7
+]
+],
+"take": "Straight knees win for the calf muscle you can see. The soleus grew about the same either way.",
+"r": [
+"kinoshita23"
+],
+"lim": ""
+},
+{
+"id": "calf-range",
+"ex": [
+"lengthened-partial-calf-raise",
+"standing-calf-raise-machine",
+"leg-press-calf-raise",
+"single-leg-calf-raise",
+"bodyweight-calf-raise"
+],
+"title": "Which half of the calf raise",
+"who": "42 young women, 8 weeks",
+"m": "Inner gastrocnemius growth",
+"bars": [
+[
+"Stretched half",
+15.2
+],
+[
+"Full range",
+6.7
+],
+[
+"Top half",
+3.4
+]
+],
+"take": "Spend your effort at the bottom of the movement.",
+"r": [
+"kassiano23calf",
+"goli26"
+],
+"lim": "Going past failure with stretched partials did not help once total work was equal in a later trial of 16 men."
+},
+{
+"id": "squat-depth",
+"ex": [
+"barbell-back-squat",
+"half-squat",
+"quarter-squat",
+"smith-machine-squat",
+"box-squat",
+"goblet-squat"
+],
+"title": "Full or half squat",
+"who": "17 men, 10 weeks",
+"m": "Glute growth",
+"bars": [
+[
+"Full",
+6.7
+],
+[
+"Half",
+2.2
+]
+],
+"take": "Depth mattered for glutes and adductors. Quads grew the same (4.9% and 4.6%), and hamstrings did not grow with either.",
+"r": [
+"kubo19"
+],
+"lim": ""
+},
+{
+"id": "thrust-squat",
+"ex": [
+"barbell-hip-thrust",
+"barbell-back-squat",
+"machine-hip-thrust",
+"smith-machine-hip-thrust"
+],
+"title": "Hip thrust or squat for glutes",
+"who": "34 beginners, 9 weeks",
+"m": "",
+"bars": [],
+"take": "Glutes grew about the same. Squats also grew the quads and adductors, so they give you more for the same sets.",
+"r": [
+"plotkin23glute",
+"plotkin26corr"
+],
+"lim": "The authors published a correction to this paper in 2026."
+},
+{
+"id": "squat-extension",
+"ex": [
+"smith-machine-squat",
+"barbell-back-squat",
+"leg-extension"
+],
+"title": "Squat or leg extension",
+"who": "63 women, 8 weeks",
+"m": "Rectus femoris growth, upper site",
+"bars": [
+[
+"Leg extension",
+11.4
+],
+[
+"Smith squat",
+2.0
+]
+],
+"take": "Do both. Leg extensions grew the rectus femoris, squats grew the outer quad near the knee more (18.2% against 11.2%).",
+"r": [
+"kassiano26sq"
+],
+"lim": ""
+},
+{
+"id": "press-extension",
+"ex": [
+"45-degree-leg-press",
+"horizontal-leg-press",
+"single-leg-press",
+"leg-extension",
+"single-leg-extension"
+],
+"title": "Leg press or leg extension",
+"who": "17 adults, one leg each way, 12 weeks",
+"m": "Rectus femoris growth",
+"bars": [
+[
+"Leg extension",
+13.2
+],
+[
+"Leg press",
+1.1
+]
+],
+"take": "The rest of the quads grew the same. The press also grew the glutes (15.4%) and adductor magnus (6.2%).",
+"r": [
+"kinoshita26"
+],
+"lim": ""
+},
+{
+"id": "extension-lean",
+"ex": [
+"leg-extension",
+"reclined-leg-extension"
+],
+"title": "Leg extension upright or reclined",
+"who": "22 men, one leg each way, 10 weeks",
+"m": "",
+"bars": [],
+"take": "Leaning back grew the rectus femoris more. The outer quad did not care.",
+"r": [
+"larsen25legext"
+],
+"lim": ""
+},
+{
+"id": "extension-range",
+"ex": [
+"leg-extension",
+"lengthened-partial-leg-extension"
+],
+"title": "Which half of the leg extension",
+"who": "45 women, 12 weeks",
+"m": "",
+"bars": [],
+"take": "Training only the bottom half, where the quads are stretched, gave the best growth at several sites.",
+"r": [
+"pedrosa22"
+],
+"lim": ""
+},
+{
+"id": "press-depth",
+"ex": [
+"45-degree-leg-press",
+"horizontal-leg-press"
+],
+"title": "How deep on the leg press",
+"who": "23 trained people, one leg each way, 8 weeks",
+"m": "",
+"bars": [],
+"take": "Stopping at about 100 degrees of knee bend grew the quads as much as going as deep as possible.",
+"r": [
+"larsen25lp"
+],
+"lim": "Glutes were not measured, and depth did matter for them in the squat trial."
+},
+{
+"id": "bench-fly",
+"ex": [
+"dumbbell-bench-press",
+"dumbbell-fly"
+],
+"title": "Dumbbell bench press or fly",
+"who": "26 trained men, 10 weeks",
+"m": "",
+"bars": [],
+"take": "Chest growth was the same at every site measured. Pick the one your shoulders prefer.",
+"r": [
+"dellavanzi26"
+],
+"lim": ""
+},
+{
+"id": "incline-flat",
+"ex": [
+"incline-barbell-bench-press",
+"barbell-bench-press",
+"low-incline-barbell-bench-press",
+"incline-dumbbell-press",
+"incline-smith-machine-press"
+],
+"title": "Incline or flat bench press",
+"who": "47 untrained men, 8 weeks",
+"m": "",
+"bars": [],
+"take": "Incline grew the uppermost part of the chest about 0.6 cm more. The other sites and strength were the same.",
+"r": [
+"chaves20"
+],
+"lim": "They trained once a week."
+},
+{
+"id": "lateral-raise",
+"ex": [
+"dumbbell-lateral-raise",
+"cable-lateral-raise",
+"crossover-cable-lateral-raise",
+"behind-the-back-cable-lateral-raise"
+],
+"title": "Dumbbell or cable lateral raise",
+"who": "24 trained people, one arm each way, 8 weeks",
+"m": "",
+"bars": [],
+"take": "Side delts grew the same (3.3 to 4.6%).",
+"r": [
+"larsen25lateral"
+],
+"lim": ""
+},
+{
+"id": "incline-preacher",
+"ex": [
+"incline-dumbbell-curl",
+"ez-bar-preacher-curl",
+"dumbbell-preacher-curl",
+"machine-preacher-curl"
+],
+"title": "Incline or preacher curl",
+"who": "21 beginners, one arm each way, 12 weeks",
+"m": "Biceps growth",
+"bars": [
+[
+"Incline",
+22.1
+],
+[
+"Preacher",
+18.9
+]
+],
+"take": "Incline did slightly more for the biceps, preacher for the brachialis underneath (21.1% against 17.1%). Overall the same.",
+"r": [
+"kobayashi26"
+],
+"lim": ""
+},
+{
+"id": "preacher-bayesian",
+"ex": [
+"bayesian-cable-curl",
+"cable-preacher-curl",
+"two-arm-bayesian-curl"
+],
+"title": "Bayesian or preacher cable curl",
+"who": "15 men, one arm each way, 10 weeks",
+"m": "",
+"bars": [],
+"take": "Both grew the arms equally. A second trial of 24 men found the same when only the shoulder angle changed.",
+"r": [
+"attarieh25",
+"larsen26curl"
+],
+"lim": ""
+},
+{
+"id": "curl-row",
+"ex": [
+"one-arm-dumbbell-row",
+"dumbbell-curl",
+"barbell-curl",
+"ez-bar-curl"
+],
+"title": "Do rows replace curls",
+"who": "10 untrained men, one arm each way, 8 weeks",
+"m": "Elbow flexor growth",
+"bars": [
+[
+"Curl",
+11.1
+],
+[
+"Dumbbell row",
+5.2
+]
+],
+"take": "Rows gave about half the arm growth, which is why they count as half a set for biceps.",
+"r": [
+"mannarino21"
+],
+"lim": ""
+},
+{
+"id": "bench-triceps",
+"ex": [
+"barbell-bench-press",
+"ez-bar-skull-crusher",
+"barbell-skull-crusher",
+"close-grip-bench-press"
+],
+"title": "Does benching cover your triceps",
+"who": "43 young men, 10 weeks",
+"m": "",
+"bars": [],
+"take": "Only partly. Benching favored the outer head, lying extensions the long head. Doing both covered everything.",
+"r": [
+"brandao20"
+],
+"lim": ""
+},
+{
+"id": "nordic-sldl",
+"ex": [
+"nordic-curl",
+"eccentric-nordic-curl",
+"band-assisted-nordic-curl",
+"stiff-leg-deadlift"
+],
+"title": "Nordic curl or stiff-leg deadlift",
+"who": "36 beginners, 9 weeks",
+"m": "Hamstring growth",
+"bars": [
+[
+"Nordic",
+11.4
+],
+[
+"Stiff-leg",
+7.0
+]
+],
+"take": "The difference was not significant, but they hit different parts: the Nordic the semitendinosus, the deadlift the semimembranosus.",
+"r": [
+"morin25"
+],
+"lim": ""
+},
+{
+"id": "pushup-bench",
+"ex": [
+"push-up",
+"barbell-bench-press",
+"knee-push-up"
+],
+"title": "Push-ups or a light bench press",
+"who": "18 men, 8 weeks",
+"m": "",
+"bars": [],
+"take": "Chest and triceps grew the same when the push-up matched 40% of bench max.",
+"r": [
+"kikuchi17"
+],
+"lim": ""
+},
+{
+"id": "adductor-force",
+"ex": [
+"copenhagen-plank",
+"short-lever-copenhagen-plank",
+"copenhagen-raise",
+"barbell-back-squat",
+"sumo-deadlift"
+],
+"title": "Which exercise loads the adductors most",
+"who": "15 people, lab measurements",
+"m": "",
+"bars": [],
+"take": "The Copenhagen produced the highest forces in most adductors. Deadlifts and squats came close for the largest one, the adductor magnus.",
+"r": [
+"collings26"
+],
+"lim": "Forces in one session, not growth over time."
+},
+{
+"id": "partials-pulldown",
+"ex": [
+"lat-pulldown",
+"lengthened-partial-lat-pulldown"
+],
+"title": "Full or stretched-half pulldowns",
+"who": "30 trained people, 8 weeks",
+"m": "",
+"bars": [],
+"take": "Arm size and 10-rep strength rose equally. Back size was not measured.",
+"r": [
+"wolf25"
+],
+"lim": ""
+}
+]
+}

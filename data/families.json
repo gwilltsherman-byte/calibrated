@@ -1,0 +1,1335 @@
+[
+{
+"id": "bench",
+"name": "Flat press",
+"steps": [
+"Lie with your eyes under the weight, feet flat, shoulder blades pulled back and down.",
+"Lower to mid-chest with your forearms vertical.",
+"Press up and slightly back until your elbows are straight."
+],
+"cues": [
+"Keep your upper back tight against the bench",
+"Push your feet into the floor"
+],
+"avoid": [
+"Bouncing the weight off your chest",
+"Elbows flared straight out to the sides",
+"Wrists folded back under the weight"
+]
+},
+{
+"id": "incline",
+"name": "Incline press",
+"steps": [
+"Set the bench to 30 to 45 degrees and plant your feet.",
+"Lower the weight to your upper chest, just below the collarbones.",
+"Press up until your elbows are straight."
+],
+"cues": [
+"Keep your shoulder blades pulled down",
+"Let your forearms stay vertical"
+],
+"avoid": [
+"Setting the bench so steep it becomes a shoulder press",
+"Lifting your hips off the seat"
+]
+},
+{
+"id": "decline",
+"name": "Decline press",
+"steps": [
+"Hook your legs under the pads and lie back.",
+"Lower to your lower chest.",
+"Press straight up over your shoulders."
+],
+"cues": [
+"Have a spotter hand you the weight"
+],
+"avoid": [
+"Lowering toward your neck",
+"Staying head-down between sets"
+]
+},
+{
+"id": "cpress",
+"name": "Chest press, seated or standing",
+"steps": [
+"Set the handles level with mid-chest.",
+"Press forward until your elbows are straight.",
+"Return slowly until you feel your chest stretch."
+],
+"cues": [
+"Keep your shoulder blades against the pad",
+"Stop just short of the stack touching down"
+],
+"avoid": [
+"Shrugging your shoulders toward your ears",
+"Cutting the stretch short"
+]
+},
+{
+"id": "pushup",
+"name": "Push-up",
+"steps": [
+"Hands just outside your shoulders, body straight from head to heels.",
+"Lower until your chest is just off the floor.",
+"Push the floor away until your elbows are straight."
+],
+"cues": [
+"Squeeze your glutes so your hips stay level",
+"Elbows about 45 degrees from your sides"
+],
+"avoid": [
+"Hips sagging or piking up",
+"Half reps"
+]
+},
+{
+"id": "dip",
+"name": "Dip",
+"steps": [
+"Start with straight arms and shoulders pushed down.",
+"Lower until your upper arms are about level with the floor.",
+"Push back up to straight arms."
+],
+"cues": [
+"Lean forward for more chest, stay upright for more triceps",
+"Go only as deep as your shoulders allow without pain"
+],
+"avoid": [
+"Dropping fast into the bottom",
+"Shoulders creeping up to your ears"
+]
+},
+{
+"id": "fly",
+"name": "Chest fly",
+"steps": [
+"Start with the weights over your chest and elbows slightly bent.",
+"Open your arms wide until you feel your chest stretch.",
+"Bring your hands back together in the same arc."
+],
+"cues": [
+"Think of hugging a barrel",
+"Keep the same elbow bend throughout"
+],
+"avoid": [
+"Turning it into a press",
+"Dropping so deep that your shoulders hurt"
+]
+},
+{
+"id": "pullover",
+"name": "Pullover",
+"steps": [
+"Hold the weight over your chest with a slight elbow bend.",
+"Reach back over your head until you feel a stretch.",
+"Pull back in the same arc until it is over your chest."
+],
+"cues": [
+"Keep your ribs down"
+],
+"avoid": [
+"Bending and straightening the elbows",
+"Arching your lower back to reach further"
+]
+},
+{
+"id": "pulldown",
+"name": "Pulldown",
+"steps": [
+"Sit with your thighs locked under the pad and arms fully stretched overhead.",
+"Pull your elbows down toward your back pockets until the bar reaches your upper chest.",
+"Let the bar rise slowly until your arms are straight again."
+],
+"cues": [
+"Start each rep by drawing your shoulders down",
+"Chest tall, slight lean back"
+],
+"avoid": [
+"Rocking back and forth to move the weight",
+"Stopping short at the top"
+]
+},
+{
+"id": "pullup",
+"name": "Pull-up and chin-up",
+"steps": [
+"Hang with straight arms, then draw your shoulders down.",
+"Pull until your chin clears the bar.",
+"Lower under control to a full hang."
+],
+"cues": [
+"Drive your elbows toward your ribs",
+"Squeeze your legs together so you do not swing"
+],
+"avoid": [
+"Kicking your legs",
+"Dropping from the top"
+]
+},
+{
+"id": "bentrow",
+"name": "Bent-over row",
+"steps": [
+"Hinge at your hips until your trunk is close to horizontal, back flat.",
+"Pull the weight to your lower ribs or stomach.",
+"Lower until your arms are straight without rounding your back."
+],
+"cues": [
+"Brace before every rep",
+"Lead with your elbows"
+],
+"avoid": [
+"Standing up a little more each rep",
+"Yanking with your lower back"
+]
+},
+{
+"id": "onerow",
+"name": "One-arm row",
+"steps": [
+"Put one hand and knee on a bench, or lean on a rack.",
+"Let the weight stretch your shoulder forward.",
+"Pull your elbow to your hip, then lower slowly."
+],
+"cues": [
+"Keep your trunk square to the floor"
+],
+"avoid": [
+"Twisting your body to throw the weight up",
+"Pulling the weight straight to your armpit when you want lats"
+]
+},
+{
+"id": "seatrow",
+"name": "Seated row",
+"steps": [
+"Sit tall with your knees slightly bent.",
+"Reach forward until your shoulder blades spread.",
+"Pull to your stomach and squeeze your shoulder blades together."
+],
+"cues": [
+"Keep your trunk nearly still"
+],
+"avoid": [
+"Swinging back to finish the rep",
+"Shrugging as you pull"
+]
+},
+{
+"id": "chestrow",
+"name": "Chest-supported row",
+"steps": [
+"Lie face down on an incline bench with your chest on the pad.",
+"Let your arms hang and your shoulder blades spread.",
+"Row until your elbows pass your trunk, then lower slowly."
+],
+"cues": [
+"Keep your chest on the pad"
+],
+"avoid": [
+"Lifting your chest to cheat the weight up",
+"Cutting the bottom short"
+]
+},
+{
+"id": "invrow",
+"name": "Inverted row",
+"steps": [
+"Hang under a bar with a straight body and heels on the floor.",
+"Pull your chest to the bar.",
+"Lower until your arms are straight."
+],
+"cues": [
+"Squeeze your glutes to stay straight"
+],
+"avoid": [
+"Letting your hips drop",
+"Craning your chin to the bar"
+]
+},
+{
+"id": "sapd",
+"name": "Straight-arm pulldown",
+"steps": [
+"Stand facing a high pulley with nearly straight arms.",
+"Sweep the handle down to your thighs.",
+"Let it rise until your arms are level with your head."
+],
+"cues": [
+"Lean slightly forward to lengthen the arc"
+],
+"avoid": [
+"Bending your elbows and turning it into a pushdown"
+]
+},
+{
+"id": "shrug",
+"name": "Shrug",
+"steps": [
+"Stand tall with the weight hanging at arm’s length.",
+"Lift your shoulders straight up toward your ears.",
+"Hold for a moment, then lower all the way."
+],
+"cues": [
+"Lean forward a few degrees to bring in more upper back"
+],
+"avoid": [
+"Rolling your shoulders in circles",
+"Bending your elbows"
+]
+},
+{
+"id": "facepull",
+"name": "Face pull",
+"steps": [
+"Set a rope at about face height and step back.",
+"Pull toward your forehead with elbows high.",
+"Finish with your hands beside your ears, then return slowly."
+],
+"cues": [
+"Pull the rope apart at the end"
+],
+"avoid": [
+"Leaning back to move more weight",
+"Letting your elbows drop"
+]
+},
+{
+"id": "backext",
+"name": "Back extension",
+"steps": [
+"Set the pad just below your hip bones.",
+"Lower your trunk with a flat back.",
+"Lift until your body is in a straight line."
+],
+"cues": [
+"Squeeze your glutes at the top"
+],
+"avoid": [
+"Arching far past straight",
+"Jerking up from the bottom"
+]
+},
+{
+"id": "ohp",
+"name": "Overhead press",
+"steps": [
+"Start with the weight at your collarbones and forearms vertical.",
+"Press straight up, moving your head slightly back to let it pass.",
+"Finish with the weight over the middle of your feet."
+],
+"cues": [
+"Squeeze your glutes and keep your ribs down"
+],
+"avoid": [
+"Leaning back into a standing incline press",
+"Pressing the weight forward around your face"
+]
+},
+{
+"id": "hspu",
+"name": "Handstand and pike press",
+"steps": [
+"Set your hands about shoulder width and spread your fingers.",
+"Lower your head toward the floor just in front of your hands.",
+"Push back up until your elbows are straight."
+],
+"cues": [
+"Head forward of your hands at the bottom, like a tripod"
+],
+"avoid": [
+"Arching your back against the wall",
+"Letting your elbows flare"
+]
+},
+{
+"id": "latraise",
+"name": "Lateral raise",
+"steps": [
+"Stand tall with a slight bend in your elbows.",
+"Raise your arms out to the sides until they are about level with your shoulders.",
+"Lower slowly."
+],
+"cues": [
+"Think about pushing your hands away from you",
+"Lead with your elbows"
+],
+"avoid": [
+"Swinging your hips",
+"Shrugging the weight up"
+]
+},
+{
+"id": "frontraise",
+"name": "Front raise",
+"steps": [
+"Hold the weight in front of your thighs.",
+"Raise it to shoulder height with nearly straight arms.",
+"Lower slowly."
+],
+"cues": [
+"Keep your trunk still"
+],
+"avoid": [
+"Swinging from your hips",
+"Going so heavy that your traps take over"
+]
+},
+{
+"id": "reardelt",
+"name": "Rear delt fly",
+"steps": [
+"Hinge forward or lie on a bench with arms hanging.",
+"Open your arms wide until they are level with your trunk.",
+"Lower slowly."
+],
+"cues": [
+"Move from your shoulders and keep your shoulder blades quiet"
+],
+"avoid": [
+"Pulling with bent elbows so it becomes a row",
+"Swinging your trunk"
+]
+},
+{
+"id": "uprow",
+"name": "Upright row",
+"steps": [
+"Hold the weight in front of your thighs, hands about shoulder width or wider.",
+"Lift your elbows out and up until they reach shoulder height.",
+"Lower slowly."
+],
+"cues": [
+"Let your hands stay below your elbows"
+],
+"avoid": [
+"Using a very narrow grip",
+"Pulling higher than your shoulders if it pinches"
+]
+},
+{
+"id": "yraise",
+"name": "Y, T and W raises",
+"steps": [
+"Lie face down on an incline bench or lean forward.",
+"Raise your arms in the shape named, thumbs up.",
+"Hold for a second, then lower slowly."
+],
+"cues": [
+"Start with no weight at all"
+],
+"avoid": [
+"Shrugging hard toward your ears"
+]
+},
+{
+"id": "cuff",
+"name": "Rotator cuff",
+"steps": [
+"Tuck a towel between your elbow and side.",
+"Rotate your forearm as far as you can without your body turning.",
+"Return slowly."
+],
+"cues": [
+"Light weight, high reps, full control"
+],
+"avoid": [
+"Letting your elbow drift away from your side"
+]
+},
+{
+"id": "serratus",
+"name": "Serratus and shoulder blade control",
+"steps": [
+"Keep your elbows straight the whole time.",
+"Push the weight or floor away by moving your shoulder blades around your ribs.",
+"Let them come back together slowly."
+],
+"cues": [
+"The movement is only a few centimeters"
+],
+"avoid": [
+"Bending your elbows"
+]
+},
+{
+"id": "curl",
+"name": "Standing curl",
+"steps": [
+"Stand tall with your elbows by your sides.",
+"Curl the weight up without moving your upper arms forward.",
+"Lower until your elbows are straight."
+],
+"cues": [
+"Full stretch at the bottom, every rep"
+],
+"avoid": [
+"Swinging your hips",
+"Letting your wrists fold back"
+]
+},
+{
+"id": "curlinc",
+"name": "Curl with your arm behind you",
+"steps": [
+"Let your upper arms hang behind your body.",
+"Curl without letting your elbows swing forward.",
+"Lower to a full stretch."
+],
+"cues": [
+"Go lighter than your standing curl"
+],
+"avoid": [
+"Sitting up as you get tired"
+]
+},
+{
+"id": "curlpre",
+"name": "Preacher and supported curl",
+"steps": [
+"Rest the backs of your upper arms fully on the pad.",
+"Curl until your forearms are nearly vertical.",
+"Lower slowly to almost straight."
+],
+"cues": [
+"Keep your armpits over the top of the pad"
+],
+"avoid": [
+"Bouncing out of the bottom"
+]
+},
+{
+"id": "hammer",
+"name": "Hammer and reverse curl",
+"steps": [
+"Hold the weight with thumbs up or palms down.",
+"Curl without moving your upper arms.",
+"Lower slowly."
+],
+"cues": [
+"Grip firmly from start to finish"
+],
+"avoid": [
+"Bending your wrists"
+]
+},
+{
+"id": "pushdown",
+"name": "Triceps pushdown",
+"steps": [
+"Stand close to a high pulley with elbows by your sides.",
+"Push down until your elbows are straight.",
+"Let your forearms rise past 90 degrees."
+],
+"cues": [
+"Keep your upper arms still"
+],
+"avoid": [
+"Leaning over the weight",
+"Letting your elbows drift forward"
+]
+},
+{
+"id": "ohext",
+"name": "Overhead triceps extension",
+"steps": [
+"Raise your upper arms beside your head.",
+"Bend your elbows until you feel your triceps stretch.",
+"Straighten your arms without moving your elbows."
+],
+"cues": [
+"Keep your ribs down"
+],
+"avoid": [
+"Letting your elbows drift wide or forward",
+"Arching your lower back"
+]
+},
+{
+"id": "skull",
+"name": "Lying triceps extension",
+"steps": [
+"Lie down with your arms pointing at the ceiling, tilted slightly back.",
+"Bend your elbows and lower the weight behind your forehead.",
+"Straighten your arms."
+],
+"cues": [
+"Keep your upper arms still and angled back"
+],
+"avoid": [
+"Lowering toward your face",
+"Elbows flaring wide"
+]
+},
+{
+"id": "kick",
+"name": "Triceps kickback",
+"steps": [
+"Hinge forward with your upper arm level with your trunk.",
+"Straighten your elbow behind you.",
+"Hold for a moment, then return."
+],
+"cues": [
+"Only your forearm moves"
+],
+"avoid": [
+"Dropping your elbow"
+]
+},
+{
+"id": "wrist",
+"name": "Wrist and forearm",
+"steps": [
+"Rest your forearms on your thighs or a bench.",
+"Move only your wrists through their full range.",
+"Lower slowly."
+],
+"cues": [
+"High reps work well here"
+],
+"avoid": [
+"Letting your forearms lift"
+]
+},
+{
+"id": "grip",
+"name": "Grip",
+"steps": [
+"Take hold and squeeze as hard as you can.",
+"Stand tall and breathe normally.",
+"Stop just before your fingers open."
+],
+"cues": [
+"Chalk helps. Straps defeat the point here"
+],
+"avoid": [
+"Shrugging to cope with the weight"
+]
+},
+{
+"id": "squat",
+"name": "Squat",
+"steps": [
+"Stand with feet about shoulder width, toes slightly out, and brace your trunk.",
+"Sit down between your hips, letting your knees travel over your toes.",
+"Go as deep as you can with a flat back, then stand up."
+],
+"cues": [
+"Keep the weight over the middle of your feet",
+"Knees point the same way as your toes"
+],
+"avoid": [
+"Heels lifting off the floor",
+"Hips shooting up before your chest",
+"Cutting the depth when the weight gets heavy"
+]
+},
+{
+"id": "hacksquat",
+"name": "Machine squat",
+"steps": [
+"Set your shoulders and back flat against the pads.",
+"Lower until your thighs are past level if your hips allow it.",
+"Push the platform away without locking your knees hard."
+],
+"cues": [
+"Feet lower on the platform for more quads, higher for more glutes"
+],
+"avoid": [
+"Letting your hips roll off the pad at the bottom",
+"Bouncing on the stops"
+]
+},
+{
+"id": "legpress",
+"name": "Leg press",
+"steps": [
+"Sit with your hips and lower back flat on the pad, feet shoulder width on the platform.",
+"Lower until your knees come close to your chest without your hips curling up.",
+"Press back up without snapping your knees straight."
+],
+"cues": [
+"Push through your whole foot"
+],
+"avoid": [
+"Hands on your knees to help",
+"Half reps with too much weight"
+]
+},
+{
+"id": "split",
+"name": "Split squat",
+"steps": [
+"Take a long step so both knees can bend to about 90 degrees.",
+"Lower straight down until your back knee nearly touches the floor.",
+"Push through your front foot to stand."
+],
+"cues": [
+"Keep most of your weight on the front leg",
+"A slight forward lean gives your glutes more to do"
+],
+"avoid": [
+"Front heel lifting",
+"Pushing off the back foot"
+]
+},
+{
+"id": "bulgarian",
+"name": "Bulgarian split squat",
+"steps": [
+"Rest the top of your back foot on a bench behind you.",
+"Lower until your front thigh is at least level with the floor.",
+"Drive up through your front foot."
+],
+"cues": [
+"Find your foot position with no weight first"
+],
+"avoid": [
+"Standing too close to the bench",
+"Letting your front knee cave in"
+]
+},
+{
+"id": "lunge",
+"name": "Lunge",
+"steps": [
+"Step out and lower until both knees are bent to about 90 degrees.",
+"Keep your trunk tall or lean slightly forward.",
+"Push through your front foot to return or step through."
+],
+"cues": [
+"Steps wide enough for balance, like walking on train tracks"
+],
+"avoid": [
+"Slamming your back knee into the floor",
+"Very short steps"
+]
+},
+{
+"id": "stepup",
+"name": "Step-up",
+"steps": [
+"Place your whole foot on the box.",
+"Lean slightly forward and stand up using only the top leg.",
+"Lower slowly until your back foot touches the floor."
+],
+"cues": [
+"Pick a height that puts your thigh about level"
+],
+"avoid": [
+"Jumping off the bottom foot",
+"Dropping down fast"
+]
+},
+{
+"id": "pistol",
+"name": "Single-leg squat",
+"steps": [
+"Stand on one leg with the other held off the floor.",
+"Sit down slowly under control.",
+"Stand up without touching the other foot down."
+],
+"cues": [
+"Hold a small weight out in front to help you balance"
+],
+"avoid": [
+"Dropping into the bottom",
+"Letting your knee collapse inward"
+]
+},
+{
+"id": "legext",
+"name": "Leg extension",
+"steps": [
+"Line your knee up with the machine’s pivot.",
+"Straighten your knee fully.",
+"Lower slowly until you feel a stretch."
+],
+"cues": [
+"Hold the handles to keep your hips down",
+"Lean the backrest back to bring in more rectus femoris"
+],
+"avoid": [
+"Kicking the weight up",
+"Letting the stack crash"
+]
+},
+{
+"id": "deadlift",
+"name": "Deadlift",
+"steps": [
+"Stand with the bar over the middle of your feet and grip it just outside your legs.",
+"Flatten your back, take a breath and pull the slack out of the bar.",
+"Push the floor away and stand tall, keeping the bar against your legs."
+],
+"cues": [
+"Set your back before the bar moves",
+"Reset every rep"
+],
+"avoid": [
+"Jerking the bar off the floor",
+"Rounding your lower back",
+"Leaning back at the top"
+]
+},
+{
+"id": "rdl",
+"name": "Romanian deadlift",
+"steps": [
+"Stand tall with the weight against your thighs and soften your knees.",
+"Push your hips straight back and slide the weight down your legs.",
+"Stop when your hips stop moving back, then drive them forward."
+],
+"cues": [
+"Think of closing a car door with your hips",
+"Keep your knee bend fixed"
+],
+"avoid": [
+"Squatting the weight down",
+"Reaching for the floor by rounding your back"
+]
+},
+{
+"id": "hipthrust",
+"name": "Hip thrust and glute bridge",
+"steps": [
+"Rest your shoulder blades on a bench with feet flat and knees bent.",
+"Drive your hips up until your trunk and thighs form a straight line.",
+"Pause, then lower under control."
+],
+"cues": [
+"Shins vertical at the top",
+"Tuck your chin and keep your ribs down"
+],
+"avoid": [
+"Arching your lower back to get higher",
+"Pushing through your toes"
+]
+},
+{
+"id": "kickback",
+"name": "Hip extension and kickback",
+"steps": [
+"Hold on to something steady and keep your hips square.",
+"Push one leg straight back from the hip.",
+"Return slowly without swinging."
+],
+"cues": [
+"Move from your hip, not your lower back"
+],
+"avoid": [
+"Arching your back to kick higher"
+]
+},
+{
+"id": "swing",
+"name": "Kettlebell swing",
+"steps": [
+"Start with the bell a foot in front of you and hike it back between your legs.",
+"Snap your hips forward so the bell floats to chest height.",
+"Let it fall and hinge back only when your arms touch your ribs."
+],
+"cues": [
+"The power comes from your hips; your arms are ropes"
+],
+"avoid": [
+"Squatting the swing",
+"Lifting with your shoulders"
+]
+},
+{
+"id": "legcurl",
+"name": "Leg curl",
+"steps": [
+"Line your knees up with the machine’s pivot.",
+"Curl your heels toward you as far as you can.",
+"Return slowly to nearly straight."
+],
+"cues": [
+"Keep your hips pressed into the pad"
+],
+"avoid": [
+"Lifting your hips to finish the rep",
+"Letting the weight pull you back fast"
+]
+},
+{
+"id": "abduction",
+"name": "Hip abduction",
+"steps": [
+"Keep your pelvis level and still.",
+"Move your leg out to the side from the hip.",
+"Return slowly."
+],
+"cues": [
+"Lead with your heel"
+],
+"avoid": [
+"Leaning your trunk to swing the leg higher"
+]
+},
+{
+"id": "adduction",
+"name": "Hip adduction",
+"steps": [
+"Start with your legs apart.",
+"Squeeze your thighs together.",
+"Open slowly to a comfortable stretch."
+],
+"cues": [
+"Increase range before weight"
+],
+"avoid": [
+"Letting the machine throw your legs open"
+]
+},
+{
+"id": "calfraise",
+"name": "Calf raise",
+"steps": [
+"Stand with the balls of your feet on an edge.",
+"Lower your heels as far as they go.",
+"Rise as high as you can, then lower slowly."
+],
+"cues": [
+"Spend time in the stretched position"
+],
+"avoid": [
+"Bouncing",
+"Tiny reps at the top"
+]
+},
+{
+"id": "tib",
+"name": "Shin raise",
+"steps": [
+"Lean your back against a wall or sit with your heels down.",
+"Lift your toes toward your shins.",
+"Lower slowly."
+],
+"cues": [
+"High reps work well"
+],
+"avoid": [
+"Rushing"
+]
+},
+{
+"id": "hipflex",
+"name": "Hip flexion",
+"steps": [
+"Stand tall and hold on for balance.",
+"Drive your knee up past hip height.",
+"Lower with control."
+],
+"cues": [
+"Keep your trunk still"
+],
+"avoid": [
+"Leaning back"
+]
+},
+{
+"id": "crunch",
+"name": "Crunch",
+"steps": [
+"Lie on your back with your knees bent.",
+"Curl your ribs toward your hips.",
+"Lower one vertebra at a time."
+],
+"cues": [
+"Breathe out as you curl"
+],
+"avoid": [
+"Pulling on your neck",
+"Turning it into a sit-up"
+]
+},
+{
+"id": "situp",
+"name": "Sit-up",
+"steps": [
+"Lie down with your knees bent and feet flat.",
+"Curl up until your chest reaches your thighs.",
+"Lower under control."
+],
+"cues": [
+"Curl your spine first, then bend at the hips"
+],
+"avoid": [
+"Yanking your head forward"
+]
+},
+{
+"id": "legraise",
+"name": "Leg raise",
+"steps": [
+"Start with your legs long and your lower back controlled.",
+"Lift your legs by curling your pelvis up.",
+"Lower slowly, stopping before your back arches."
+],
+"cues": [
+"The last part, where your hips curl, is what your abs do"
+],
+"avoid": [
+"Swinging",
+"Dropping your legs"
+]
+},
+{
+"id": "plank",
+"name": "Plank",
+"steps": [
+"Elbows under your shoulders, body in one line.",
+"Squeeze your glutes and pull your ribs toward your hips.",
+"Breathe and hold."
+],
+"cues": [
+"Stop when your hips start to drop"
+],
+"avoid": [
+"Sagging lower back",
+"Hips up in the air"
+]
+},
+{
+"id": "rollout",
+"name": "Rollout and anti-extension",
+"steps": [
+"Start kneeling with your arms straight and hips tucked.",
+"Roll forward only as far as you can keep your back from arching.",
+"Pull yourself back with your abs and lats."
+],
+"cues": [
+"Think of keeping a hollow shape"
+],
+"avoid": [
+"Hips dropping",
+"Bending your elbows"
+]
+},
+{
+"id": "rotation",
+"name": "Rotation and side bend",
+"steps": [
+"Set your feet and brace.",
+"Turn or bend through your trunk while your hips stay controlled.",
+"Return slowly."
+],
+"cues": [
+"Move your chest and hands together"
+],
+"avoid": [
+"Using only your arms"
+]
+},
+{
+"id": "climber",
+"name": "Dynamic core",
+"steps": [
+"Start in a high plank.",
+"Drive one knee toward your chest, then switch.",
+"Keep your hips low."
+],
+"cues": [
+"Go slowly for control or fast for conditioning"
+],
+"avoid": [
+"Bouncing your hips"
+]
+},
+{
+"id": "clean",
+"name": "Clean",
+"steps": [
+"Set up like a deadlift with your shoulders over the bar.",
+"Push the floor away, keep the bar close, then jump and shrug.",
+"Pull yourself under and catch the bar on your shoulders with high elbows."
+],
+"cues": [
+"Patience off the floor, speed above the knee",
+"Learn it with a coach and a light bar"
+],
+"avoid": [
+"Pulling with your arms early",
+"Catching with low elbows"
+]
+},
+{
+"id": "snatch",
+"name": "Snatch",
+"steps": [
+"Take a wide grip and set your back.",
+"Pull smoothly past your knees, then extend hard.",
+"Punch your arms to lockout overhead as you drop under."
+],
+"cues": [
+"Keep the bar close to your body all the way"
+],
+"avoid": [
+"Swinging the bar around in an arc",
+"Soft elbows overhead"
+]
+},
+{
+"id": "jerk",
+"name": "Push press and jerk",
+"steps": [
+"Start with the weight on your shoulders.",
+"Dip a few centimeters with a vertical trunk.",
+"Drive up hard with your legs and finish with your arms."
+],
+"cues": [
+"Heels stay down in the dip"
+],
+"avoid": [
+"Letting your chest tip forward"
+]
+},
+{
+"id": "thruster",
+"name": "Full-body combinations",
+"steps": [
+"Hold the weight at your shoulders.",
+"Squat, then stand up fast.",
+"Use that speed to press overhead in one motion."
+],
+"cues": [
+"Breathe at the top"
+],
+"avoid": [
+"Pausing between the squat and the press"
+]
+},
+{
+"id": "getup",
+"name": "Get-up",
+"steps": [
+"Lie down with the weight locked out over one shoulder.",
+"Roll to your elbow, then your hand, lift your hips and sweep your leg through.",
+"Stand up from the lunge, then reverse every step."
+],
+"cues": [
+"Keep your eyes on the weight",
+"Practice with a shoe on your fist first"
+],
+"avoid": [
+"Rushing",
+"Bending the loaded elbow"
+]
+},
+{
+"id": "jump",
+"name": "Jump",
+"steps": [
+"Dip quickly and swing your arms back.",
+"Jump as high or as far as you can.",
+"Land softly with bent knees and pause."
+],
+"cues": [
+"Stop the set when your jumps get lower",
+"Rest fully; this is about speed"
+],
+"avoid": [
+"Landing with your knees caving in",
+"Doing them tired"
+]
+},
+{
+"id": "throw",
+"name": "Throws and slams",
+"steps": [
+"Load up by stretching tall or turning away.",
+"Throw as hard as you can.",
+"Reset before the next one."
+],
+"cues": [
+"Use a ball light enough to move fast"
+],
+"avoid": [
+"Slowing down to save energy"
+]
+},
+{
+"id": "carry",
+"name": "Loaded carry",
+"steps": [
+"Pick the weight up with a flat back.",
+"Walk tall with short, quick steps.",
+"Put it down before your posture goes."
+],
+"cues": [
+"Look ahead and keep breathing"
+],
+"avoid": [
+"Leaning to one side"
+]
+},
+{
+"id": "strongman",
+"name": "Strongman",
+"steps": [
+"Get close to the object and set your back as well as its shape allows.",
+"Pull it in tight before you stand.",
+"Finish with your hips."
+],
+"cues": [
+"Learn the technique light"
+],
+"avoid": [
+"Curling the object with your arms"
+]
+},
+{
+"id": "sled",
+"name": "Sled",
+"steps": [
+"Set your hands and lean your whole body into it.",
+"Take short, powerful steps.",
+"Keep your back flat."
+],
+"cues": [
+"No lowering phase means little soreness the next day"
+],
+"avoid": [
+"Letting your hips rise above your shoulders"
+]
+},
+{
+"id": "burpee",
+"name": "Bodyweight conditioning",
+"steps": [
+"Keep a pace you could hold for the whole set.",
+"Land softly.",
+"Keep your trunk braced when your hands are on the floor."
+],
+"cues": [
+"Shorten the movement before your form breaks"
+],
+"avoid": [
+"Sagging hips when you drop"
+]
+},
+{
+"id": "cardio",
+"name": "Cardio",
+"steps": [
+"Warm up for a few minutes at an easy pace.",
+"For steady work, stay at a pace where you can still talk.",
+"For intervals, go hard, then recover fully enough to repeat it."
+],
+"cues": [
+"Keep hard cardio a few hours away from heavy or explosive leg work if you can"
+],
+"avoid": [
+"Starting faster than you can finish"
+]
+},
+{
+"id": "neck",
+"name": "Neck",
+"steps": [
+"Start with no weight and move slowly.",
+"Go through a comfortable range only.",
+"Return with control."
+],
+"cues": [
+"High reps, never to failure while you learn"
+],
+"avoid": [
+"Jerky movements"
+]
+},
+{
+"id": "sthip",
+"name": "Hip and thigh stretches",
+"steps": [
+"Ease into the position until you feel a clear but comfortable stretch.",
+"Hold for 20 to 60 seconds and keep breathing.",
+"Come out slowly and switch sides."
+],
+"cues": [
+"After training or on its own is a better time than right before a heavy set"
+],
+"avoid": [
+"Bouncing into pain"
+]
+},
+{
+"id": "stham",
+"name": "Hamstring, calf and ankle stretches",
+"steps": [
+"Hinge from your hips with a long back.",
+"Hold a steady stretch for 20 to 60 seconds.",
+"Keep breathing and ease off if it tingles."
+],
+"cues": [
+"A soft knee moves the stretch higher up the muscle"
+],
+"avoid": [
+"Rounding hard to reach your toes"
+]
+},
+{
+"id": "stback",
+"name": "Spine and back stretches",
+"steps": [
+"Move slowly within a comfortable range.",
+"Breathe out as you go further.",
+"Repeat rather than force."
+],
+"cues": [
+"These should leave you looser, not sore"
+],
+"avoid": [
+"Pushing into sharp pain"
+]
+},
+{
+"id": "stshoulder",
+"name": "Chest, shoulder and arm stretches",
+"steps": [
+"Set your shoulder blade first, then ease into the stretch.",
+"Hold for 20 to 60 seconds.",
+"Switch sides."
+],
+"cues": [
+"Keep your ribs down"
+],
+"avoid": [
+"Forcing your shoulder forward"
+]
+},
+{
+"id": "roll",
+"name": "Foam rolling",
+"steps": [
+"Put the roller under the muscle and support some of your weight.",
+"Roll slowly for 30 to 60 seconds.",
+"Pause on tight spots and breathe."
+],
+"cues": [
+"It eases tightness for a short while; it does not replace loading"
+],
+"avoid": [
+"Rolling directly over joints or your lower back"
+]
+},
+{
+"id": "warm",
+"name": "Warm-up drills",
+"steps": [
+"Start easy and let each rep get a little bigger.",
+"Five to ten minutes in total is plenty.",
+"Follow with lighter sets of your first lift."
+],
+"cues": [
+"You should feel warm, not tired"
+],
+"avoid": [
+"Long static holds right before heavy or explosive work"
+]
+}
+]
