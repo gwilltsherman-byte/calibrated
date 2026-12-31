@@ -5,8 +5,8 @@ your iPhone or Mac. It needs no account, keeps your workouts on your device and
 works offline once it has loaded.
 
 It is a workout log with a rest timer and plate math, a plan builder, a library
-of 1,671 exercises with moving figures, and 42 evidence topics that link to the
-136 papers behind its suggestions.
+of 1,671 exercises with drawings of the start and the end, and 42 evidence
+topics that link to the 136 papers behind its suggestions.
 
 ## Install the app
 
@@ -28,23 +28,43 @@ Links to papers still need one.
 The first screen builds a plan while you answer its questions. Choose **Use this
 plan** to keep it, or **Skip, just log** to start without one. **Look around with
 sample data** fills the app with ten weeks of made-up training, which you can
-remove again in **Customize > Your data**.
+remove again on **Today** or in **Settings > Your data**.
 
-On **Today**, choose **Start workout**. Set the weight and reps, then choose
-**Log set**. The rest timer starts by itself, and **Finish** saves the workout.
+On **Today**, choose **Start workout**. Set the weight, the reps and the RIR, then
+choose **Log set**. The rest timer starts by itself, and **Finish** saves the
+workout.
+
+RIR means reps in reserve: how many more good reps you could have done. If you
+prefer RPE, or neither, change it in **Settings > Workout**.
+
+## Change how a workout looks
+
+At the top of a workout, choose **Tabs** to see one exercise at a time, or
+**List** to see them all on one page. The app remembers your choice. The days of
+a plan have the same switch.
+
+## Change your plan
+
+On **Plan**, choose **Edit**. There you can add, swap, reorder and remove
+exercises and days.
+
+To leave out a body part, find it under **Body parts** and choose **Remove**. Its
+exercises go, and **Add back** brings some in again. You can also untick body
+parts while you build a plan or pick a template.
 
 To swap an exercise during a workout, tap the two arrows beside its name. The
-plan stays as it is unless you choose **Keep in plan**. To change the plan
-itself, choose **Edit** on the **Plan** screen.
+plan stays as it is unless you choose **Keep in plan**.
 
-**Customize** is the sliders button at the top of the screen on a phone, and at
-the bottom of the menu on a computer. It has the colors, units, rest times,
-weekly targets, your gyms and their equipment, and your data.
+## Settings
+
+**Settings** is the sliders button at the top of the screen on a phone, and at
+the bottom of the menu on a computer. It has the theme and text size, units, rest
+times, weekly targets, your gyms and their equipment, and your data.
 
 ## Saved workouts and backups
 
 Your workouts, plans and settings stay saved on this device when you close and
-reopen the app. They do not sync between devices. In **Customize > Your data**,
+reopen the app. They do not sync between devices. In **Settings > Your data**,
 **Export** beside **Backup** saves them in one file; on iPhone it opens the share
 sheet, where **Save to Files** keeps it. To move to another device, use
 **Import** there, choose that file, then **Merge** or **Replace**. A workout that
@@ -62,7 +82,7 @@ backup before doing either.
 The app works out your next weight and reps from the sets you logged, and counts
 weekly sets for each muscle against a target. **Evidence** in the app explains
 the research behind each rule, how sure it is and where it falls short, with a
-link to every paper. **Customize** lets you change the rules you disagree with.
+link to every paper. **Settings** lets you change the rules you disagree with.
 It is general information, not medical advice.
 
 ## Run a local copy on Mac
@@ -123,7 +143,7 @@ python3 tests/files.py
 python3 tools/serve.py 4173
 ```
 
-`tests/engine.sh` checks the training rules and builds 2,880 plans. With the
+`tests/engine.sh` checks the training rules and builds 5,472 plans. With the
 server from the last line running, open these two pages; each runs by itself and
 puts the result in its title:
 
