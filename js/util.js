@@ -37,6 +37,8 @@ U.seg = (label, opts, val, on, o) => { o = o || {}; const id = 'g' + (++uid); co
 /* a row of tabs. list: [[key, text, sub?]]. Arrow keys move between them, and the open one is scrolled into sight. */
 U.tabs = (label, list, cur, on, cls) => { const el = h('div', { class: 'tabs ' + (cls || ''), role: 'tablist', 'aria-label': label }, list.map(([k, t, sub]) => h('button', { type: 'button', class: 'tab', role: 'tab', 'data-k': label + k, 'aria-selected': String(k === cur), tabindex: k === cur ? '0' : '-1', onclick: () => on(k) }, h('span', { class: 'tabt' }, t), sub && h('small', null, sub))));
   el.addEventListener('keydown', e => { const d = { ArrowRight: 1, ArrowDown: 1, ArrowLeft: -1, ArrowUp: -1 }[e.key], l = [...el.children], i = l.indexOf(document.activeElement); if (!d || i < 0) return; e.preventDefault(); const t = l[(i + d + l.length) % l.length]; t.focus(); t.click(); });
+  /* where more tabs follow, the strip fades out instead of cutting through a letter */
+  const edge = () => { const l = el.scrollLeft; el.classList.toggle('cut-l', l > 1); el.classList.toggle('cut-r', el.scrollWidth - el.clientWidth - l > 1); }; el.addEventListener('scroll', edge, { passive: true }); new ResizeObserver(edge).observe(el);
   queueMicrotask(() => { const c = el.querySelector('[aria-selected=true]'); if (c && el.scrollWidth > el.clientWidth) el.scrollLeft = c.offsetLeft - (el.clientWidth - c.offsetWidth) / 2; }); return el; };
 /* a box to tick, with its words */
 U.tick = (label, val, on, o) => { o = o || {}; const inp = h('input', { type: 'checkbox', checked: !!val, 'data-k': o.k, onchange: e => on(e.target.checked) }); return h('label', { class: 'tick ' + (o.cls || '') }, inp, h('span', null, label, o.sub && h('small', null, o.sub))); };
