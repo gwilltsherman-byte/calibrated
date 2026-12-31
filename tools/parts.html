@@ -1,0 +1,15 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>Parts sheet</title>
+<style>
+body{margin:0;background:#fff;font:14px/1.3 Helvetica;color:#141414;--accent:#c8202f;--m3:#c8202f;--m1:#e79a9f;padding:16px}
+.row{display:flex;gap:20px;align-items:center;flex-wrap:wrap}.body{height:470px}.bs{fill:#e4e4e0}.bm{fill:#cfcfca}
+.bar{width:380px;height:auto;display:block}
+.shaft{fill:#8d8d88}.sleeve{fill:#a9a9a4}.collar{fill:#6f6f6b}.pshade{fill:#000;opacity:.12}.ptext{fill:#fff;font-weight:700;font-family:Helvetica}
+.pl-red .pbody{fill:#c8202f}.pl-blue .pbody{fill:#1b4db1}.pl-yellow .pbody{fill:#f5c400}.pl-green .pbody{fill:#0b7a43}.pl-white .pbody{fill:#f7f7f5;stroke:#b9b9b4}.pl-black .pbody{fill:#1a1a1a}.pl-chrome .pbody{fill:#b4b4b0}
+.pl-yellow .ptext,.pl-white .ptext{fill:#141414}.dbhead{fill:#222}.dbtext{fill:#fff;font-weight:700}.knurl{stroke:#5b5b58;stroke-width:1.2}.kbh{fill:none;stroke:#222}.st-on{fill:#222}.st-off{fill:#dadad5}.pin{stroke:#c8202f;stroke-width:3}.pinb{fill:#c8202f}.wire,.post{stroke:#a9a9a4;stroke-width:2.4;fill:none}.ghost{fill:none;stroke:#9a9a96;stroke-width:1.6;stroke-dasharray:4 4}.ghost.now{stroke:#141414}.pring{fill:none;stroke:#fff;stroke-opacity:.45;stroke-width:1.2}.phole{fill:#fff}
+</style></head><body><div class="row" id="a"></div><div class="row" id="b"></div>
+<script src="../js/science.js"></script><script src="../js/body.js"></script><script src="../js/plates.js"></script>
+<script>
+const a=document.getElementById('a'),b=document.getElementById('b');
+a.innerHTML=Body.svg()+Body.svg(m=>({uch:'#e79a9f',mch:'#c8202f',tri:'#e79a9f',fde:'#e79a9f',qua:'#c8202f',lat:'#c8202f',glu:'#e79a9f',cal:'#c8202f'}[m]));
+b.innerHTML=Plates.bar({unit:'kg',side:[25,10,2.5]})+Plates.bar({unit:'kg',side:[25,25,25,20,15,5,1.25]})+Plates.bar({unit:'lb',side:[45,45,10,2.5]})+Plates.bar({unit:'kg',side:[]})+Plates.dumbbell({kg:24,label:'24'})+Plates.dumbbell({kg:4,label:'4',single:1})+Plates.kettlebell({kg:24,label:'24'})+Plates.week([{color:'red',done:1},{color:'blue',done:1},{color:'yellow',now:1},{color:'green'}])+['red','blue','yellow','green','white','black'].map(c=>Plates.disc(c,40)).join('');
+</script></body></html>

@@ -1,0 +1,19 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>Figure sheet</title>
+<style>
+body{margin:0;background:#fff;font:10px/1.1 Helvetica;color:#141414;--fig:#141414;--fig2:#9a9a96;--imp:#1b4db1;--hot:#c8202f;--prop:#d0d0cb;--bg:#fff}
+#g{display:grid;grid-template-columns:repeat(8,1fr);gap:2px}
+#g div{text-align:center}#g .two{display:flex}#g svg{width:50%;height:auto}
+.fig path,.fig line{fill:none;stroke-linecap:round;stroke-linejoin:round}
+.fig .fg,.fig .bf{stroke:var(--fig)}.fig .f2{stroke:var(--fig2)}.fig .fh,.fig .bh{stroke:var(--hot)}
+.fig path.bf{fill:var(--fig);stroke-width:4}.fig path.bh{fill:var(--hot);stroke-width:4}
+.fig .hd{fill:var(--fig)}.fig .im{fill:var(--imp)}.fig .ih{fill:var(--bg)}.fig .il{stroke:var(--imp);stroke-width:2.2}
+.fig .pp,.fig .pb{fill:var(--prop)}.fig .pl{stroke:var(--prop)}.fig .pf{fill:#8a8a86}.fig .pt{stroke:var(--prop)}.fig .pc{fill:none;stroke:var(--prop);stroke-width:2.4}.fig .pw{stroke:var(--imp);stroke-width:1.6;opacity:.5}
+.fig .cb{stroke:#8a8a86;stroke-width:1.2}.fig .bd{stroke:var(--imp);stroke-width:1.8;stroke-dasharray:3 2.4}.fig .bw{stroke:var(--imp);stroke-width:1.8}
+.fig .fl{stroke:var(--prop);stroke-width:1.2}
+</style></head><body><div id="g"></div>
+<script src="../js/taxonomy.js"></script><script src="../js/csv.js"></script><script src="../js/figure.js"></script>
+<script>
+(async()=>{const lib=readLibrary(await (await fetch('../data/exercises.csv')).text());const seen=new Map();lib.forEach(e=>{const k=e.motion;if(!seen.has(k))seen.set(k,{});const o=seen.get(k);o[e.eq]=(o[e.eq]||0)+1;});
+const q=new URLSearchParams(location.search),from=+(q.get('from')||0),n=+(q.get('n')||56),ids=[...seen.keys()].sort().slice(from,from+n);
+document.getElementById('g').innerHTML=ids.map(id=>{const eq=Object.entries(seen.get(id)).sort((a,b)=>b[1]-a[1])[0][0];return `<div><div class="two">${Fig.svg({motion:id,eq},{k:0})}${Fig.svg({motion:id,eq},{k:1})}</div>${id} · ${eq}</div>`}).join('');document.title='ready '+ids.length;})();
+</script></body></html>
