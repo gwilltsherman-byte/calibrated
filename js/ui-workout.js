@@ -70,9 +70,7 @@ const bump = s => change(a => { if (a.rest) { a.rest.end = Math.max(Date.now(), 
 const awake = async on => { try { if (on && L().awake && navigator.wakeLock && !lock) { lock = await navigator.wakeLock.request('screen'); lock.addEventListener('release', () => { lock = null; }); } else if (!on && lock) { await lock.release(); lock = null; } } catch (e) { lock = null; } };
 document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible' && A.raw === 'workout') awake(true); });
 
-/* Nothing on screen may move between finger down and finger up, or the tap misses its button. Layout changes wait here. */
-let down = false, queue = []; addEventListener('pointerdown', () => { down = true; }, true); ['pointerup', 'pointercancel'].forEach(n => addEventListener(n, () => setTimeout(() => { down = false; const l = queue; queue = []; l.forEach(f => f()); }, 40), true));
-const settle = fn => { if (down) queue.push(fn); else setTimeout(fn, 0); };
+const settle = U.settle;
 
 /* ---------- keypad for touch screens ---------- */
 const touch = () => matchMedia('(pointer: coarse)').matches && L().keypad === 'app'; let pad = null, padFor = null;
