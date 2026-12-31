@@ -127,7 +127,7 @@ dialog.tall{height:92%}dialog.tall .sheet-body{scrollbar-gutter:stable}
 .sheet:focus-visible{outline:none}
 .sheet-head{display:flex;align-items:center;gap:4px;padding:10px 8px 6px 18px}.sheet-head h2{flex:1;min-width:0;font-size:1.25rem}
 .sheet-body{padding:4px 18px 18px;overflow-y:auto;overscroll-behavior:contain;flex:1 1 auto}
-.sheet-foot{display:flex;gap:10px;padding:12px 18px calc(12px + var(--safe-b));border-top:1px solid var(--line)}.sheet-foot .btn{flex:1}
+.sheet-foot{display:flex;gap:10px;padding:12px 18px calc(12px + var(--safe-b));border-top:1px solid var(--line)}.sheet-foot .btn{flex:1 1 auto}
 /* stays in sight while the rest of the sheet scrolls */
 .sheet-bar{position:sticky;top:-4px;z-index:3;margin:-4px -18px 14px;padding:4px 18px 10px;background:var(--bg);border-bottom:1px solid var(--line)}
 .menu{margin:0 -18px -8px}.menu-i{display:flex;gap:14px;align-items:center;width:100%;min-height:54px;padding:8px 18px;text-align:left;font-weight:600}@media (hover:hover){.menu-i:hover:not(:disabled){background:var(--bg2)}}.menu-i small{display:block}
