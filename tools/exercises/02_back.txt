@@ -1,0 +1,291 @@
+@pulldown|Pulldown|vpull|lat|bic,ubk,rde|C|pulldown|M|0|wr|1
+> Sit with your thighs locked under the pad and arms fully stretched overhead.
+> Pull your elbows down toward your back pockets until the bar reaches your upper chest.
+> Let the bar rise slowly until your arms are straight again.
++ Start each rep by drawing your shoulders down
++ Chest tall, slight lean back
+- Rocking back and forth to move the weight
+- Stopping short at the top
+Lat pulldown|cb|pulldown|Overhand grip a little wider than your shoulders.|r=9;a=wide bar pulldown,front pulldown
+Wide-grip lat pulldown|cb|pulldown|Hands near the ends of the bar.|r=4
+Close-grip lat pulldown|cb|pulldown|V-handle or narrow neutral attachment.|r=7;a=v-bar pulldown
+Neutral-grip lat pulldown|cb|pulldown|Palms face each other at shoulder width. Comfortable for most elbows.|r=8
+Underhand lat pulldown|cb|pulldown|Palms face you, shoulder width. More biceps.|r=6;a=supinated pulldown,reverse-grip pulldown
+Single-arm lat pulldown|cb|pulldown|Lean slightly toward the working side and reach high.|u;r=5
+Half-kneeling single-arm pulldown|cb||Kneel and pull your elbow to your hip from a high pulley.|u;r=4
+Kneeling lat pulldown|cb||For a cable station without a seat.|r=3
+Paused lat pulldown|cb|pulldown|Hold one to two seconds with the bar at your chest.|r=2
+Lat pulldown with a stretch hold|cb|pulldown|Hold the straight-arm position for two seconds each rep.|len=L;r=2
+Lengthened partial lat pulldown|cb|pulldown|Only the top half of the range. A 2025 trial found it built 10-rep strength and arm size as well as full range; back size was not measured.|len=L;r=1
+Behind-the-neck pulldown|cb|pulldown|Needs very mobile shoulders. The front version trains the same muscles.|lv=3
+Machine pulldown|mc|mpulldown|Plate-loaded or stack machine with independent arms.|r=7;a=iso-lateral pulldown,hammer strength pulldown
+Single-arm machine pulldown|mc|mpulldown|One side at a time on an independent-arm machine.|u;r=3
+Band pulldown|bd||Band anchored high, kneel and pull to your chest.|len=S;r=4
+Single-arm band pulldown|bd||One side at a time from a high anchor.|len=S;u;r=2
+Rope pulldown to chest|cb||Pull a rope apart as it comes to your collarbones.|s=bic,ubk,rde
+Pulldown to sternum|cb|pulldown|Lean back about 30 degrees so it becomes part row.|p=lat,ubk;s=bic,rde
+
+@pullup|Pull-up and chin-up|vpull|lat|bic,ubk,for|C|pullup|M|0|bw|2
+> Hang with straight arms, then draw your shoulders down.
+> Pull until your chin clears the bar.
+> Lower under control to a full hang.
++ Drive your elbows toward your ribs
++ Squeeze your legs together so you do not swing
+- Kicking your legs
+- Dropping from the top
+Pull-up|bw|pullup|Overhand grip just outside your shoulders.|r=8
+Chin-up|bw|pullup|Palms face you. Your biceps help more.|r=8
+Neutral-grip pull-up|bw|pullup|Palms face each other. Often the most comfortable grip.|r=7;a=hammer-grip pull-up
+Wide-grip pull-up|bw|pullup|Shorter range and harder at the top.|lv=3;r=2
+Close-grip pull-up|bw|pullup|Hands nearly touching, overhand.|r=2
+Close-grip chin-up|bw|pullup|Hands nearly touching, palms toward you.|r=2
+Mixed-grip pull-up|bw|pullup|One palm each way. Swap every set.|
+Weighted pull-up|bw|pullup,pl|Belt and plate, vest, or a dumbbell between your feet.|lv=3;r=8
+Weighted chin-up|bw|pullup,pl|Add weight once you can do about ten clean reps.|lv=3;r=8
+Weighted neutral-grip pull-up|bw|pullup,pl|Loaded version with palms facing each other.|lv=3;r=5
+Band-assisted pull-up|bw|pullup,bd|The band helps most at the bottom, where most people get stuck.|lv=1;log=r;r=5
+Band-assisted chin-up|bw|pullup,bd|Foot or knee in the band.|lv=1;log=r;r=4
+Machine-assisted pull-up|mc|assist|Set how much of your weight the machine carries.|lv=1;log=as;r=6;a=assisted pull-up
+Machine-assisted chin-up|mc|assist|Palms toward you on the assisted machine.|lv=1;log=as;r=4
+Foot-assisted pull-up|bw|pullup|Keep one foot on a box and push only as much as you need.|lv=1;log=r;r=3
+Jumping pull-up|bw|pullup,box|Jump to the top, then lower slowly.|lv=1;log=r
+Eccentric pull-up|bw|pullup|Step to the top and lower for about five seconds.|lv=1;r=4;log=r;a=negative pull-up
+Eccentric chin-up|bw|pullup|Start with your chin over the bar and fight the way down.|lv=1;r=3;log=r;a=negative chin-up
+Flexed-arm hang|bw|pullup|Hold with your chin above the bar.|log=t;lv=1
+Scapular pull-up|bw|pullup|Straight arms. Only your shoulders move.|m=scappull;c=I;p=lat,utr;s=ubk;log=r;lv=1
+Paused pull-up|bw|pullup|Pause at the top or halfway.|lv=3
+Tempo pull-up|bw|pullup|Three to five seconds down.|lv=2
+One-and-a-half rep pull-up|bw|pullup|Up, half down, up, then all the way down.|lv=3
+Chest-to-bar pull-up|bw|pullup|Pull high enough for your chest to touch.|lv=3
+Sternum pull-up|bw|pullup|Lean back and pull your breastbone to the bar.|lv=3;p=lat,ubk;s=bic,rde
+L-sit pull-up|bw|pullup|Legs straight out in front the whole time.|lv=3;s=bic,ubk,abs,hfl
+Archer pull-up|bw|pullup|Pull to one hand while the other arm stays straight.|u;lv=3
+Typewriter pull-up|bw|pullup|Stay at the top and slide side to side.|lv=3
+One-arm pull-up|bw|pullup|Expect years of heavy pull-ups first.|u;lv=3
+One-arm chin-up|bw|pullup|Palm toward you. Slightly easier than the pull-up version.|u;lv=3
+Assisted one-arm pull-up|bw|pullup,bd|Hold a band or towel with the other hand.|u;lv=3
+Towel pull-up|bw|pullup|Two towels over the bar. Brutal on your grip.|lv=3;p=lat,for;s=bic,ubk
+Rope climb|bw|climbrope|Hand over hand up a rope.|lv=3;p=lat,bic,for;s=ubk,abs;log=dt
+Fat-bar pull-up|bw|pullup|A thick bar makes grip the limit.|lv=3;p=lat,for;s=bic,ubk
+Ring pull-up|rg||Hands turn freely, which many elbows prefer.|log=bw;r=5
+Ring chin-up|rg||Let your palms rotate as you rise.|log=bw;r=3
+Commando pull-up|bw|pullup|Stand under the bar sideways and pull to alternate shoulders.|lv=2
+Behind-the-neck pull-up|bw|pullup|Only for very mobile shoulders.|lv=3
+Kipping pull-up|bw|pullup|Uses a hip swing. Good for conditioning, not a strength builder.|lv=3;t=cond;log=r
+Butterfly pull-up|bw|pullup|A continuous kip for speed.|lv=3;t=cond;log=r
+Explosive pull-up|bw|pullup|Pull as fast as possible, aiming for chest height.|lv=3;t=plyo
+Clapping pull-up|bw|pullup|Let go and clap at the top.|lv=3;t=plyo
+Bar muscle-up|bw|pullup|Pull, turn over the bar, then dip.|lv=3;s=bic,ubk,mch,tri
+Ring muscle-up|rg||Needs a false grip and strong ring dips.|lv=3;log=bw;s=bic,ubk,mch,tri
+Pull-up with leg raise|bw|pullup|Lift your legs to horizontal at the top.|lv=3;s=bic,ubk,abs,hfl
+
+@bentrow|Bent-over row|hpull|ubk,lat|rde,bic,lbk|C|bentrow|M|1|wr|2
+> Hinge at your hips until your trunk is close to horizontal, back flat.
+> Pull the weight to your lower ribs or stomach.
+> Lower until your arms are straight without rounding your back.
++ Brace before every rep
++ Lead with your elbows
+- Standing up a little more each rep
+- Yanking with your lower back
+Barbell row|bb||Trunk held near horizontal, overhand grip.|r=7;a=bent-over row,bb row
+Underhand barbell row|bb||Palms forward, elbows close. More biceps.|r=4;a=yates row,reverse-grip row
+Pendlay row|bb||Every rep starts from a dead stop on the floor.|r=5;a=dead-stop row
+Wide-grip barbell row|bb||Pull to your lower chest for more upper back and rear delts.|p=ubk,rde;s=lat,bic,lbk
+Paused barbell row|bb||Hold the bar against you for one second.|
+Barbell row with a deficit|bb|box|Stand on a low block for a longer stretch.|len=L;lv=3
+Smith machine row|sm||Fixed path, so you only think about pulling.|r=4
+EZ-bar row|ez||Angled grip is easier on the wrists.|r=3
+Swiss bar row|bb|swiss|Neutral grip with a barbell load.|
+Snatch-grip row|bb||Very wide hands. Upper back and rear delts.|p=ubk,rde;s=lat,bic,lbk;lv=3
+Axle row|bb|axle|Thick bar for extra grip work.|s=rde,bic,lbk,for
+Trap bar row|tb||Stand inside the frame and use the neutral handles.|r=2
+T-bar row|lm||Straddle the bar and pull a V-handle.|r=6;a=landmine row
+Wide-grip T-bar row|lm||Wide handles and flared elbows for upper back.|p=ubk,rde;s=lat,bic,lbk;r=2
+Single-arm landmine row|lm||Stand beside the bar end and pull it with one arm.|u;r=3;a=meadows row
+Two-dumbbell bent-over row|db||Palms face in, both arms together.|r=5
+Alternating dumbbell row|db||One arm rows while the other hangs.|
+Underhand dumbbell row|db||Palms forward and elbows tucked.|
+Kettlebell row|kb||Hinge and row one or two bells.|r=2
+Kettlebell gorilla row|kb||Bells stay on the floor between your feet. Row one at a time.|u;r=3;a=gorilla row
+Renegade row|db||Row from a push-up position without twisting.|m=pushup;p=ubk,abs;s=lat,obl,tri,mch;lv=2;u
+Bent-over cable row|cb||Low pulley keeps the pull constant.|r=2
+Band bent-over row|bd||Stand on the band and row the ends.|len=S;r=4
+Sandbag row|sb||Grip the fabric or the handles.|s=rde,bic,lbk,for
+Seal-style plate row|pl||Hinge and row a single plate with both hands.|lv=1
+
+@onerow|One-arm row|hpull|lat,ubk|rde,bic|C|onerow|L|0|wr|1
+> Put one hand and knee on a bench, or lean on a rack.
+> Let the weight stretch your shoulder forward.
+> Pull your elbow to your hip, then lower slowly.
++ Keep your trunk square to the floor
+- Twisting your body to throw the weight up
+- Pulling the weight straight to your armpit when you want lats
+One-arm dumbbell row|db|bench|A knee and hand on the bench take strain off your lower back.|u;r=9;a=single-arm dumbbell row
+Dumbbell row with arm support|db|bench|Both feet on the floor, one hand on a bench.|u;r=6;a=three-point row
+Kroc row|db|bench|High reps with a heavy dumbbell and a little body movement.|u;lv=3
+Dead-stop dumbbell row|db|bench|Put the dumbbell down each rep.|u
+Elbow-out dumbbell row|db|bench|Flared elbow for upper back and rear delts.|u;p=ubk,rde;s=lat,bic;r=2
+One-arm kettlebell row|kb|bench|The handle lets your hand turn freely.|u;r=5
+One-arm cable row|cb||Reach forward to stretch, then row to your hip.|u;r=7;m=seatrow
+Half-kneeling cable row|cb||Kneel and row from a high pulley to your hip.|u;r=4;p=lat;s=ubk,rde,bic
+Standing one-arm cable row|cb||Staggered stance, resist turning.|u;r=3;m=standrow;s=rde,bic,obl
+One-arm band row|bd||Anchor the band at waist height.|u;len=S;r=4;m=standrow
+One-arm landmine row with support|lm|bench|Free hand on a bench.|u;r=2
+Water jug row|ot||Any heavy jug or bag works at home.|u;a=backpack row
+
+@seatrow|Seated row|hpull|ubk,lat|rde,bic|C|seatrow|M|0|wr|1
+> Sit tall with your knees slightly bent.
+> Reach forward until your shoulder blades spread.
+> Pull to your stomach and squeeze your shoulder blades together.
++ Keep your trunk nearly still
+- Swinging back to finish the rep
+- Shrugging as you pull
+Seated cable row|cb|cablerow|V-handle to your stomach.|r=9;a=low row
+Wide-grip seated cable row|cb|cablerow|Long bar and flared elbows for upper back and rear delts.|p=ubk,rde;s=lat,bic;r=7
+Neutral wide-grip seated cable row|cb|cablerow|Parallel handles at shoulder width.|r=5
+Underhand seated cable row|cb|cablerow|Palms up with elbows tucked. More lats and biceps.|p=lat,ubk;s=bic,rde;r=4
+Single-arm seated cable row|cb|cablerow|Reach further forward and pull further back.|u;r=5
+Rope seated row|cb|cablerow|Pull the rope apart as it reaches you.|p=ubk,rde;s=lat,bic
+Seated row with a stretch hold|cb|cablerow|Hold the reached-forward position for two seconds.|len=L
+Machine row|mc|mrow|Chest pad and handles. Nothing for your lower back to do.|r=9;a=seated row machine
+Wide-grip machine row|mc|mrow|Overhand handles with elbows out.|p=ubk,rde;s=lat,bic;r=6
+Single-arm machine row|mc|mrow|Independent arms let you work one side.|u;r=4
+Plate-loaded high row|mc|mrow|Pull down and back from above your head.|p=lat,ubk;s=bic,rde;r=6;a=hammer strength high row
+Plate-loaded low row|mc|mrow|Pull from low handles toward your hips.|p=lat,ubk;s=bic,rde;r=5
+Seated band row|bd||Loop the band around your feet.|len=S;r=5
+Standing cable row|cb||Slight knee bend and a braced trunk.|m=standrow;r=3;s=rde,bic,lbk
+Split-stance cable row|cb||One foot forward for balance.|m=standrow;r=2
+Standing band row|bd||Anchor at chest height and step back.|m=standrow;len=S;r=4
+Kneeling cable row|cb||Both knees down, pull from chest height.|m=standrow
+
+@chestrow|Chest-supported row|hpull|ubk,lat|rde,bic|C|chestrow|M|0|wr|1
+> Lie face down on an incline bench with your chest on the pad.
+> Let your arms hang and your shoulder blades spread.
+> Row until your elbows pass your trunk, then lower slowly.
++ Keep your chest on the pad
+- Lifting your chest to cheat the weight up
+- Cutting the bottom short
+Chest-supported dumbbell row|db|incline|Takes your lower back out of the lift.|r=8;a=incline dumbbell row
+Chest-supported wide dumbbell row|db|incline|Elbows out to the sides for upper back and rear delts.|p=ubk,rde;s=lat,bic;r=5
+Chest-supported kettlebell row|kb|incline|Same setup with bells.|r=3
+Chest-supported barbell row|bb|incline|Hang an empty bar first to check you have the clearance.|r=2
+Chest-supported T-bar row|mc|mtbar|A T-bar machine with a chest pad.|r=8
+Seal row|bb|sealbench|Flat on a raised bench with the bar hanging below.|r=3;lv=2
+Dumbbell seal row|db|sealbench|Flat raised bench, one dumbbell in each hand.|r=2;lv=2
+Chest-supported cable row|cb|incline|Bench facing a low pulley.|r=4
+Single-arm chest-supported row|db|incline|One side at a time.|u;r=2
+Helms row|db|incline|Stand and lean your chest on the top of an incline bench.|r=2
+Smith machine chest-supported row|sm|incline|Bench under the bar, fixed path.|r=2
+
+@invrow|Inverted row|hpull|ubk,lat|rde,bic,abs|C|invrow|M|0|bw|1
+> Hang under a bar with a straight body and heels on the floor.
+> Pull your chest to the bar.
+> Lower until your arms are straight.
++ Squeeze your glutes to stay straight
+- Letting your hips drop
+- Craning your chin to the bar
+Inverted row|bw|rack|A bar in a rack at hip height. Lower the bar to make it harder.|r=6;a=australian pull-up,body row
+Bent-knee inverted row|bw|rack|Feet flat and knees bent. Easier.|log=r;r=4
+Feet-elevated inverted row|bw|rack,box|Heels on a bench for more load.|lv=2;r=5
+Underhand inverted row|bw|rack|Palms toward you for more biceps.|r=3
+Wide-grip inverted row|bw|rack|Elbows out for upper back and rear delts.|p=ubk,rde;s=lat,bic,abs
+Weighted inverted row|bw|rack,pl|Plate on your chest or a vest.|lv=2;r=4
+Single-arm inverted row|bw|rack|Keep your hips square.|u;lv=3
+Archer inverted row|bw|rack|One arm pulls, the other stays straight.|u;lv=3
+Paused inverted row|bw|rack|Chest to the bar for two seconds.|lv=2
+Ring row|rg||Walk your feet forward to make it harder.|log=bw;r=6
+Suspension trainer row|rg||Easy to scale by changing your angle.|log=bw;r=5;a=trx row
+Table row|bw||Grip the edge of a sturdy table. Test that it cannot tip first.|log=r;r=2
+Towel door row|bw||Towel around a closed door’s handles. Check the door latches toward you.|log=r
+Front lever row|bw|pullup|Body horizontal, rowing the bar to your waist.|lv=3
+Tuck front lever row|bw|pullup|Knees tucked to your chest.|lv=3
+
+@sapd|Straight-arm pulldown|vpull|lat|tri,ser,abs|I|sapd|M|0|wr|1
+> Stand facing a high pulley with nearly straight arms.
+> Sweep the handle down to your thighs.
+> Let it rise until your arms are level with your head.
++ Lean slightly forward to lengthen the arc
+- Bending your elbows and turning it into a pushdown
+Straight-arm cable pulldown|cb||Trains the lats without your biceps tiring first.|r=8;a=straight-arm pulldown,cable pullover standing
+Rope straight-arm pulldown|cb||A rope lets your hands pass your thighs.|r=6
+Single-arm straight-arm pulldown|cb||One side at a time with a D-handle.|u;r=3
+Leaning straight-arm pulldown|cb||Hinge further forward for a longer stretch.|len=L;r=4
+Band straight-arm pulldown|bd||Band anchored overhead.|len=S;r=5
+Lat prayer|cb||Kneel, hips back, and sweep a rope from overhead to your knees.|len=L;r=4;a=cable prayer
+Front lever raise|bw|pullup|Straight arms, lift your body to horizontal.|lv=3;m=hang;log=r;p=lat,abs;s=tri
+Tuck front lever hold|bw|pullup|Hold your trunk level with knees tucked.|lv=3;m=hang;log=t;p=lat,abs;s=bic
+Front lever hold|bw|pullup|Whole body horizontal under the bar.|lv=3;m=hang;log=t;p=lat,abs;s=glu
+Back lever hold|rg||Horizontal, face down. Needs prepared elbows and shoulders.|lv=3;m=hang;log=t;p=lat,mch;s=bic,abs
+
+@shrug|Shrug|scap|utr|for,ubk|I|shrug|M|1|wr|1
+> Stand tall with the weight hanging at arm’s length.
+> Lift your shoulders straight up toward your ears.
+> Hold for a moment, then lower all the way.
++ Lean forward a few degrees to bring in more upper back
+- Rolling your shoulders in circles
+- Bending your elbows
+Barbell shrug|bb||Overhand grip just outside your thighs.|r=6
+Dumbbell shrug|db||Dumbbells at your sides give a longer, freer range.|r=8
+Trap bar shrug|tb||Weight in line with your body.|r=6
+Smith machine shrug|sm||Fixed path for heavy sets.|r=5
+Behind-the-back barbell shrug|bb||Bar behind your thighs.|lv=2
+Cable shrug|cb||Constant pull from a low pulley.|r=5
+Machine shrug|mc|mshrug|Plate-loaded shrug machine or a calf raise machine.|r=5
+Snatch-grip shrug|bb||Very wide hands.|lv=2
+Overhead shrug|bb||Bar locked out overhead, shrug up.|lv=3;m=ohshrug;s=ser,sde
+Single-arm dumbbell shrug|db||Hold on to something with the other hand.|u
+Incline dumbbell shrug|db|incline|Chest on the bench. Moves the work to your mid traps.|p=ubk,utr;s=rde;r=3;m=chestrow
+Chest-supported shrug hold|db|incline|Hold the squeezed position.|p=ubk;s=utr,rde;log=wt;m=chestrow
+Kettlebell shrug|kb||One bell in each hand.|r=2
+Band shrug|bd||Stand on the band.|len=S;r=2
+Farmer’s hold shrug|db||Hold heavy dumbbells and shrug every few seconds.|s=for;log=wt
+Power shrug|bb||A quick leg drive starts the shrug.|lv=3;t=power
+Plate shrug|pl||Pinch a plate in each hand.|s=for
+
+@facepull|Face pull|hpull|rde,ubk|rot,utr|I|facepull|M|0|wr|1
+> Set a rope at about face height and step back.
+> Pull toward your forehead with elbows high.
+> Finish with your hands beside your ears, then return slowly.
++ Pull the rope apart at the end
+- Leaning back to move more weight
+- Letting your elbows drop
+Face pull|cb||Rope from a pulley at face height.|r=8
+Kneeling face pull|cb||Kneeling stops you leaning back.|r=3
+Seated face pull|cb|cablerow|Row station with a rope, pulled high.|r=3
+Low-to-high face pull|cb||Pulley low, hands finish above your head.|r=2
+Band face pull|bd||Easy to do at home or as a warm-up.|len=S;r=6
+Single-arm face pull|cb||One side at a time.|u
+Lying face pull|cb|bench|Lie on your back so you cannot swing.|lv=2
+Suspension trainer face pull|rg||Lean back and pull your hands to your ears.|log=r;r=3
+Face pull with external rotation|cb||Finish by rotating your hands up and back.|s=rot,utr;r=4;p=rde,rot;a=face pull to press position
+Band pull-apart|bd||Straight arms, pull the band to your chest.|m=pullapart;len=S;r=4
+Underhand band pull-apart|bd||Palms up brings in more rotator cuff.|m=pullapart;len=S;p=rde,rot;s=ubk
+Diagonal band pull-apart|bd||One hand high, one hand low.|m=pullapart;len=S;p=rde;s=ubk,utr
+Overhead band pull-apart|bd||Arms overhead, pull the band down behind you.|m=pullapart;len=S;p=ubk,rde;s=lat,rot
+
+@backext|Back extension|hinge|lbk,glu,ham|ubk|I|backext|M|0|bw|1
+> Set the pad just below your hip bones.
+> Lower your trunk with a flat back.
+> Lift until your body is in a straight line.
++ Squeeze your glutes at the top
+- Arching far past straight
+- Jerking up from the bottom
+Back extension|bw|hyper|45 degree bench. Hinge at your hips.|r=7;a=45-degree hyperextension
+Weighted back extension|bw|hyper,pl|Hold a plate or dumbbell at your chest.|r=7;lv=2
+Barbell back extension|bb|hyper|Bar on your back or in your hands.|lv=3
+Single-leg back extension|bw|hyper|One foot under the pad.|u;lv=2;r=3
+Horizontal back extension|bw|ghd|Hardest at the top because your trunk ends level with the floor.|lv=2;r=3;a=roman chair hyperextension
+Rounded-back extension|bw|hyper|Curl up one vertebra at a time. Start with body weight.|p=lbk;s=glu,ham;lv=2
+Glute-focused back extension|bw|hyper|Round your upper back, tuck your chin, turn your toes out.|p=glu,ham;s=lbk;r=5
+Back extension hold|bw|hyper|Hold your body straight. A simple endurance test for your back.|log=t;r=2;a=sorensen hold
+Machine back extension|mc|mback|Seated. Push the pad back with your upper back.|p=lbk;s=glu;log=wr;r=6;m=mbackext
+Stability ball back extension|bw|ball|Hips on the ball, feet against a wall.|log=r;lv=1;r=2
+Reverse hyperextension|mc|revhyper|Trunk still, legs swing. Light and controlled first.|p=glu,ham,lbk;s=;log=wr;lv=2;r=4;m=revhyper
+Reverse hyperextension on a bench|bw|bench|Lie across a bench and lift your legs behind you.|p=glu,ham,lbk;s=;log=r;r=2;m=revhyper
+Superman|bw||Face down, lift your arms and legs together.|p=lbk,glu;s=ubk;log=r;r=3;m=superman
+Superman hold|bw||Hold the lifted position.|p=lbk,glu;s=ubk;log=t;m=superman
+Alternating superman|bw||Opposite arm and leg, then switch.|p=lbk,glu;s=ubk;log=r;m=superman;a=swimmers
+Prone back extension|bw||Hands by your temples, lift only your chest.|p=lbk;s=ubk;log=r;m=superman;r=1
+Jefferson curl|bb|box|Slow, light spinal flexion standing on a box. Build up over months.|p=lbk,ham;s=ubk;log=wr;lv=3;sp=2;m=rdl
+Seated good morning|bb|bench,rack|Sit on a bench and fold forward from your hips.|p=lbk;s=glu,ham;log=wr;lv=3;sp=2;m=mbackext
+Reverse plank|bw||Face up on your hands and heels, hips high.|p=glu,ham,lbk;s=sde,tri;log=t;m=revplank

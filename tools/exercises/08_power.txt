@@ -1,0 +1,187 @@
+@clean|Clean|power|glu,qua,ham|utr,ubk,lbk,cal|C|clean|M|2|wr|3
+> Set up like a deadlift with your shoulders over the bar.
+> Push the floor away, keep the bar close, then jump and shrug.
+> Pull yourself under and catch the bar on your shoulders with high elbows.
++ Patience off the floor, speed above the knee
++ Learn it with a coach and a light bar
+- Pulling with your arms early
+- Catching with low elbows
+Clean|bb||From the floor to a full front squat.|r=2;a=squat clean
+Power clean|bb||Caught above a quarter squat.|r=5
+Hang clean|bb||Starts standing, bar lowered to the knees or thighs.|r=2
+Hang power clean|bb||From the hang, caught high. Often the easiest to learn.|lv=2;r=6
+High hang clean|bb||From the crease of your hips.|
+Block clean|bb|box|Bar starts on blocks.|
+Muscle clean|bb||No dip under the bar.|lv=2
+Clean and jerk|bb||The full competition lift.|m=jerk;s=utr,ubk,lbk,cal,fde,tri
+Power clean and push press|bb||Clean, then press with a leg drive.|m=jerk;s=utr,ubk,lbk,cal,fde,tri
+Clean pull|bb||The clean without the catch.|m=clean;lv=2;r=3
+Hang clean pull|bb||From the hang with a full shrug.|lv=2
+Clean high pull|bb||Elbows follow through high.|lv=2;s=utr,ubk,lbk,cal,sde
+Hang high pull|bb||From the thighs, elbows high.|lv=2;s=utr,ubk,lbk,cal,sde;r=2
+Jump shrug|bb||Light bar, jump and shrug.|lv=2;r=4
+Mid-thigh clean pull|bb|rack|Short, heavy and explosive.|lv=2
+Dumbbell clean|db||One dumbbell in each hand from the hang.|lv=2;r=2
+Dumbbell hang power clean|db||Simple version for home.|lv=2;r=3
+Single-arm dumbbell clean|db||One arm at a time.|u;lv=2
+Kettlebell clean|kb||The bell rolls around your wrist into the rack.|u;lv=2;sp=1;r=4
+Double kettlebell clean|kb||Two bells at once.|lv=3;sp=1
+Kettlebell clean and press|kb||One clean, one press.|m=jerk;u;lv=2;sp=1;s=utr,ubk,fde,tri;r=4
+Kettlebell clean and jerk|kb||Two dips under the bell.|m=jerk;u;lv=3;sp=1;s=utr,ubk,fde,tri
+Kettlebell high pull|kb||From a swing, pull the bell to face height.|m=swing;u;sp=1;s=utr,sde,ubk;lv=2
+Sandbag clean|sb||Rip the bag to your chest.|lv=2;sp=1;r=2
+Medicine ball clean|mb||Teaches the timing with a soft ball.|lv=1;sp=0
+Trap bar high pull|tb||Fast pull with neutral grip.|lv=2;sp=1
+Axle clean|bb|axle|Mixed or continental grip.|
+Log clean|sg|log|Lap the log, then roll it up your chest.|
+Clean complex|bb||Clean, front squat and jerk without putting the bar down.|m=jerk;s=utr,ubk,lbk,fde,tri
+
+@snatch|Snatch|power|glu,qua,ham|utr,ubk,sde,lbk|C|snatch|M|2|wr|3
+> Take a wide grip and set your back.
+> Pull smoothly past your knees, then extend hard.
+> Punch your arms to lockout overhead as you drop under.
++ Keep the bar close to your body all the way
+- Swinging the bar around in an arc
+- Soft elbows overhead
+Snatch|bb||Floor to overhead in one movement, caught in a full squat.|r=2;a=squat snatch
+Power snatch|bb||Caught above a quarter squat.|r=3
+Hang snatch|bb||Starts from the thighs or knees.|
+Hang power snatch|bb||From the hang, caught high.|r=2
+Block snatch|bb|box|Bar starts on blocks.|
+Muscle snatch|bb||No dip under the bar. A warm-up or light builder.|lv=2
+Snatch balance|bb|rack|Drop under a bar from your back.|m=ohsquat;p=qua,glu;s=sde,utr,abs
+Drop snatch|bb|rack|No push, just drop fast.|m=ohsquat;p=qua,glu;s=sde,utr,abs
+Snatch pull|bb||The snatch without the catch.|m=clean;lv=2
+Snatch high pull|bb||Wide grip with elbows high.|m=clean;lv=2;s=utr,ubk,sde,lbk
+Sots press|bb|rack|Press from the bottom of an overhead squat.|m=ohsquat;p=fde,sde;s=tri,qua,utr
+Dumbbell snatch|db||One dumbbell from the floor to overhead.|u;lv=2;sp=1;r=4
+Dumbbell hang snatch|db||From the hang.|u;lv=2;sp=1
+Kettlebell snatch|kb||Swing the bell overhead in one arc.|u;lv=3;sp=1;r=3
+Double kettlebell snatch|kb||Two bells at once.|sp=1
+Kettlebell half snatch|kb||Lower to the rack before the next rep.|u;lv=3;sp=1
+Sandbag snatch|sb||Floor to overhead with a bag.|sp=1
+
+@jerk|Push press and jerk|power|fde,tri,qua|sde,glu,utr,cal|C|jerk|M|1|wr|2
+> Start with the weight on your shoulders.
+> Dip a few centimeters with a vertical trunk.
+> Drive up hard with your legs and finish with your arms.
++ Heels stay down in the dip
+- Letting your chest tip forward
+Push press|bb|rack|A leg drive lets you use more than a strict press.|r=7
+Push jerk|bb|rack|Drop slightly under the bar to lock out.|lv=3;r=2;a=power jerk
+Split jerk|bb|rack|Feet split front and back in the catch.|lv=3;r=2
+Squat jerk|bb|rack|Catch in a full squat.|lv=3
+Behind-the-neck jerk|bb|rack|Bar starts on your back.|lv=3
+Behind-the-neck push press|bb|rack|Bar starts on your back.|lv=3
+Jerk dip|bb|rack|Heavy dip and drive without the press.|lv=3;p=qua;s=glu,cal
+Jerk recovery|bb|rack|Stand up with a heavy bar locked out from pins.|lv=3
+Dumbbell push press|db||A dumbbell on each shoulder.|r=5
+Single-arm dumbbell push press|db||One side at a time.|u;r=2
+Dumbbell push jerk|db||Second dip under the weight.|lv=3
+Kettlebell push press|kb||Rack, dip and drive.|u;r=4
+Double kettlebell jerk|kb||The kettlebell-sport classic.|lv=3
+Single-arm kettlebell jerk|kb||Catch with a locked elbow.|u;lv=3
+Landmine push press|lm||Legs start the press.|u;p=fde,tri,qua;s=uch,glu;r=3
+Landmine jerk|lm||Fast split under the bar end.|u
+Log push press|sg|log|Leg drive with a log.|lv=3
+Axle push press|bb|rack,axle|Thick bar.|lv=3
+
+@thruster|Full-body combinations|power|qua,glu,fde|tri,sde,abs|C|thruster|M|1|wr|2
+> Hold the weight at your shoulders.
+> Squat, then stand up fast.
+> Use that speed to press overhead in one motion.
++ Breathe at the top
+- Pausing between the squat and the press
+Barbell thruster|bb|rack|Front squat straight into a press.|r=3
+Dumbbell thruster|db||A dumbbell on each shoulder.|r=5
+Kettlebell thruster|kb||One or two bells.|r=3
+Sandbag thruster|sb||Bag on your forearms.|
+Band thruster|bd||Stand on the band.|len=S;r=3;sp=0;lv=1
+Wall ball|mb||Squat and throw a ball to a target.|r=4;sp=0;lv=1;t=cond
+Single-arm dumbbell thruster|db||One side loaded.|u
+Cluster|bb||Clean into a thruster from the floor every rep.|lv=3;sp=2;m=jerk
+Barbell complex|bb||Row, clean, front squat, press, back squat without rest.|lv=3;sp=2;m=jerk;t=cond
+Kettlebell complex|kb||Swing, clean, press and squat in one chain.|m=jerk;t=cond
+Dumbbell complex|db||Deadlift, row, clean, squat, press.|m=jerk;t=cond
+Man maker|db||Push-up, two rows, then clean and press.|lv=3;t=cond;m=burpee;s=tri,mch,ubk,abs
+Devil’s press|db||Burpee with dumbbells, then swing them overhead.|lv=3;t=cond;m=burpee;s=tri,mch,ham,abs
+Squat to curl to press|db||Three moves in one for short sessions.|lv=1;s=bic,tri,sde;sp=0
+Deadlift to upright row|db||Hinge, stand, pull.|lv=1;m=dbdl;p=glu,ham,sde;s=utr,lbk
+
+@getup|Get-up|core|abs,obl,fde|glu,qua,rot,sde|C|tgu|M|0|wr|2
+> Lie down with the weight locked out over one shoulder.
+> Roll to your elbow, then your hand, lift your hips and sweep your leg through.
+> Stand up from the lunge, then reverse every step.
++ Keep your eyes on the weight
++ Practice with a shoe on your fist first
+- Rushing
+- Bending the loaded elbow
+Turkish get-up|kb||Slow, whole-body control from floor to standing.|u;r=5
+Half get-up|kb||Only as far as the tall sit.|u;r=3
+Dumbbell get-up|db||Same steps with a dumbbell.|u;r=2
+Bodyweight get-up|bw||No weight, or balance a shoe on your fist.|u;log=r;lv=1
+Barbell get-up|bb||For very experienced lifters.|u;lv=3
+Sandbag get-up|sb||Bag on one shoulder.|u
+
+@jump|Jump|plyo|qua,glu|cal,ham|C|jump|M|1|r|2
+> Dip quickly and swing your arms back.
+> Jump as high or as far as you can.
+> Land softly with bent knees and pause.
++ Stop the set when your jumps get lower
++ Rest fully; this is about speed
+- Landing with your knees caving in
+- Doing them tired
+Countermovement jump|bw||Dip and jump. Reset each rep.|r=4;a=vertical jump
+Squat jump|bw||Pause at the bottom, then jump.|r=4
+Loaded squat jump|tb||Light trap bar or dumbbells.|log=wr;r=5;a=trap bar jump
+Barbell squat jump|bb|rack|A light bar on your back.|log=wr;lv=3
+Dumbbell squat jump|db||Light dumbbells at your sides.|log=wr;r=2
+Kettlebell squat jump|kb||Hold the bell between your legs.|log=wr
+Box jump|bw|box|Pick a height you can land on softly. Step down.|m=boxjump;r=6
+Seated box jump|bw|box|Start seated to remove the dip.|m=boxjump;r=2
+Weighted box jump|db|box|Light dumbbells.|m=boxjump;log=wr;lv=3
+Single-leg box jump|bw|box|Low box.|m=boxjump;u;lv=3
+Lateral box jump|bw|box|Jump sideways onto the box.|m=boxjump
+Depth jump|bw|box|Step off, then jump up as fast as possible.|m=boxjump;lv=3
+Drop landing|bw|box|Step off and stick the landing.|m=boxjump;r=2
+Broad jump|bw||Jump forward for distance.|r=4;a=standing long jump
+Repeated broad jumps|bw||Three to five jumps in a row.|lv=3
+Tuck jump|bw||Pull your knees up in the air.|s=cal,hfl
+Star jump|bw||Open your arms and legs in the air.|m=jack;t=cond
+Split jump|bw||Switch legs in the air.|m=lungejump;u;a=jumping lunge,scissor jump
+Bulgarian split squat jump|bw|bench|Back foot raised.|m=bss;u;lv=3
+Skater jump|bw||Bound side to side and stick each landing.|m=skater;s=abd,add,cal;r=3;a=lateral bound
+Single-leg hop|bw||Small hops forward on one foot.|m=pogo;u;p=cal,qua;s=glu
+Triple hop|bw||Three single-leg hops for distance.|m=pogo;u;lv=3
+Hurdle hop|bw|hurdles|Quick ground contacts.|lv=3
+Lateral hurdle hop|bw|hurdles|Side to side.|lv=3;s=cal,abd
+Line hop|bw||Fast, tiny hops over a line.|m=pogo;p=cal;s=qua;t=cond
+Bounding|bw||Long running strides in the air.|m=run;lv=3;s=cal,ham
+Power skip|bw||Skip for height.|m=run;s=cal,hfl;r=2
+180-degree jump|bw||Turn in the air and land under control.|
+Burpee broad jump|bw||A burpee into a long jump.|m=burpee;t=cond;s=mch,tri,cal
+Band-assisted jump|bw|bd|Bands overhead make you lighter and faster.|lv=3
+Kneeling jump|bw||From your knees to your feet.|lv=3
+Step-up jump|bw|box|Drive off the box and switch feet.|m=stepup;u
+
+@throw|Throws and slams|power|abs,lat|obl,fde,tri,glu|C|slam|M|0|r|1
+> Load up by stretching tall or turning away.
+> Throw as hard as you can.
+> Reset before the next one.
++ Use a ball light enough to move fast
+- Slowing down to save energy
+Medicine ball slam|mb||Overhead to the floor. Use a ball that does not bounce.|r=6;a=ball slam
+Rotational slam|mb||Turn and slam beside you.|p=obl,abs;s=lat,glu;r=2
+Medicine ball chest pass|mb||Push the ball into a wall.|m=chestthrow;p=mch,fde,tri;s=abs;r=5
+Kneeling chest pass|mb||Upper body only.|m=chestthrow;p=mch,fde,tri;s=abs
+Lying chest throw|mb||Throw straight up and catch.|m=chestthrow;p=mch,fde,tri;s=
+Medicine ball side toss|mb||Turn your hips and throw into a wall.|m=chop;u;p=obl,glu;s=abs,fde;r=5;a=rotational throw
+Step-behind side toss|mb||Step to build speed.|m=chop;u;p=obl,glu;s=abs,fde;lv=2
+Overhead medicine ball throw|mb||Like a soccer throw-in.|p=abs,lat;s=tri,ser;r=2
+Backward overhead toss|mb||Hinge and throw over your head for distance.|m=swing;p=glu,ham;s=lbk,qua,sde;r=2
+Scoop toss|mb||Underhand throw forward.|m=swing;p=glu,ham;s=abs,fde
+Shot put throw|mb||One-arm push with a step.|m=chestthrow;u;p=mch,fde,tri;s=obl,glu
+Bench press throw|sm|bench|Smith machine with safeties and a spotter.|m=bench;p=mch;s=tri,fde;lv=3;log=wr
+Landmine rotational punch|lm||Drive the bar end up from your hip.|m=lmpress;u;p=fde,obl;s=tri,glu;log=wr
+Sledgehammer strike|ot|tyre,hammer|Hit a tire from alternating sides.|t=cond;s=obl,for,ubk;log=t
+Kettlebell throw|kb||Outdoors, for distance.|m=swing;p=glu,ham;s=lbk,qua;lv=3

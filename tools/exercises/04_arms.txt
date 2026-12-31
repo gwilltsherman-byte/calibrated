@@ -1,0 +1,225 @@
+@curl|Standing curl|elbowflex|bic|for|I|curl|M|0|wr|1
+> Stand tall with your elbows by your sides.
+> Curl the weight up without moving your upper arms forward.
+> Lower until your elbows are straight.
++ Full stretch at the bottom, every rep
+- Swinging your hips
+- Letting your wrists fold back
+Barbell curl|bb||Simple to load. Your wrists stay turned up the whole time.|r=7
+EZ-bar curl|ez||Slightly angled grip that is kinder to wrists.|r=9
+Wide-grip barbell curl|bb||Hands outside your shoulders.|
+Close-grip barbell curl|bb||Hands inside your shoulders.|
+Dumbbell curl|db||Both arms together, palms up.|r=8
+Alternating dumbbell curl|db||One arm at a time, turning your palm up as you lift.|r=6
+Cheat curl|bb||A small hip swing up and a slow way down.|lv=3
+Strict curl|bb||Back and head against a wall.|lv=2
+Barbell 21s|bb||Seven bottom halves, seven top halves, seven full reps.|a=21s curl
+Tempo curl|db||Three to four seconds down.|
+Eccentric barbell curl|bb||Cheat it up, lower for five seconds.|lv=3
+Paused curl|db||Stop for a second at 90 degrees.|
+Drag curl|bb||Elbows move back so the bar slides up your body.|lv=2;r=2
+Cable curl|cb||Straight or EZ bar from a low pulley.|r=9
+Rope cable curl|cb||Neutral grip that turns out at the top.|r=5;p=bic,for;s=
+Single-arm cable curl|cb||One side at a time with a D-handle.|u;r=6
+High cable curl|cb||Upper arms level with your shoulders, like a double-biceps pose.|r=3;len=S
+Lying cable curl|cb||Flat on your back so you cannot swing.|r=2
+Band curl|bd||Stand on the band.|len=S;r=6
+Kettlebell curl|kb||Hold the bell by its handle or sides.|r=3
+Two-hand kettlebell curl|kb||Both hands on the horns of one bell.|r=2
+Plate curl|pl||Hold a plate by its edges.|s=for
+Towel curl|ot||Loop a towel through a kettlebell or bag.|s=for
+Zottman curl|db||Palms up on the way up, palms down on the way down.|p=bic,for;s=;r=4
+Swiss bar curl|bb|swiss|Neutral or angled grip.|p=bic,for;s=
+Suspension trainer curl|rg||Lean back and curl your body up to your hands.|log=r;r=3;m=invrow;a=trx curl
+Ring curl|rg||Body straight, forehead to your hands.|log=r;lv=2;m=invrow
+Backpack curl|ot||Load a bag with books.|
+Isometric curl hold|db||Hold at 90 degrees.|log=wt
+Smith machine drag curl|sm||Bar stays close to your trunk.|
+Machine curl|mc|mcurl|Pad behind your upper arms and a fixed arc.|m=curlpre;r=9
+Single-arm machine curl|mc|mcurl|One side at a time.|m=curlpre;u;r=3
+
+@curlinc|Curl with your arm behind you|elbowflex|bic|for|I|curlinc|L|0|wr|1
+> Let your upper arms hang behind your body.
+> Curl without letting your elbows swing forward.
+> Lower to a full stretch.
++ Go lighter than your standing curl
+- Sitting up as you get tired
+Incline dumbbell curl|db|incline|Bench at 45 to 60 degrees. Loads the biceps in a stretch.|r=8
+Alternating incline curl|db|incline|One arm at a time.|r=3
+Incline hammer curl|db|incline|Neutral grip on an incline bench.|p=bic,for;s=;r=3
+Incline cable curl|cb|incline|Bench facing away from low pulleys.|r=4
+Bayesian cable curl|cb||Stand facing away from a low pulley with your arm behind you.|u;m=curlbay;r=7;a=behind-the-back cable curl
+Two-arm Bayesian curl|cb||Both arms behind you, facing away from the pulleys.|m=curlbay;r=4
+Lying dumbbell curl|db|bench|Flat on a bench with your arms hanging. Very light.|lv=2
+Band curl facing away|bd||Anchor low behind you.|m=curlbay;u;r=2
+
+@curlpre|Preacher and supported curl|elbowflex|bic|for|I|curlpre|M|0|wr|1
+> Rest the backs of your upper arms fully on the pad.
+> Curl until your forearms are nearly vertical.
+> Lower slowly to almost straight.
++ Keep your armpits over the top of the pad
+- Bouncing out of the bottom
+EZ-bar preacher curl|ez|preacher|The pad stops you swinging.|r=8
+Barbell preacher curl|bb|preacher|Straight bar version.|r=3
+Dumbbell preacher curl|db|preacher|One arm at a time.|u;r=7
+Hammer preacher curl|db|preacher|Neutral grip on the pad.|u;p=bic,for;s=;r=4
+Cable preacher curl|cb|preacher|Pad in front of a low pulley for constant pull.|r=6
+Machine preacher curl|mc|mcurl|Fixed arc with a pad.|r=8
+Incline bench preacher curl|db|incline|Use the back of an incline bench as the pad.|u;r=5
+Spider curl|ez|incline|Chest on an incline bench, arms hanging straight down.|m=curlcon;len=S;r=5
+Dumbbell spider curl|db|incline|Same position with dumbbells.|m=curlcon;len=S;r=5
+Concentration curl|db|bench|Seated, elbow braced on your inner thigh.|m=curlcon;u;len=S;r=5
+Standing concentration curl|db||Lean over with your arm hanging free.|m=curlcon;u;len=S
+Kettlebell preacher curl|kb|preacher|The bell pulls hardest at the bottom.|u
+Stability ball preacher curl|db|ball|Drape your arm over the ball.|u
+Reverse preacher curl|ez|preacher|Overhand grip.|p=for,bic;s=;r=2
+
+@hammer|Hammer and reverse curl|elbowflex|bic,for||I|curlham|M|0|wr|1
+> Hold the weight with thumbs up or palms down.
+> Curl without moving your upper arms.
+> Lower slowly.
++ Grip firmly from start to finish
+- Bending your wrists
+Hammer curl|db||Thumbs up. Brings in the brachialis and forearm.|r=9
+Alternating hammer curl|db||One arm at a time.|r=4
+Cross-body hammer curl|db||Curl toward the opposite shoulder.|r=5;a=pinwheel curl
+Seated hammer curl|db|bench|Sitting stops you swinging.|r=4
+Rope hammer curl|cb||Rope on a low pulley.|r=8
+Single-arm cable hammer curl|cb||Hold the rope end or the ball.|u;r=3
+Reverse curl|ez||Palms down.|p=for,bic;r=6
+Barbell reverse curl|bb||Palms down with a straight bar.|p=for,bic;r=3
+Dumbbell reverse curl|db||Palms down, each arm free.|p=for,bic;r=4
+Cable reverse curl|cb||Constant pull with an overhand grip.|p=for,bic;r=5
+Band hammer curl|bd||Hold the band like a rope.|len=S;r=3
+Kettlebell hammer curl|kb||Hold the handle sideways.|
+Fat-grip curl|db||Thick handles make your forearms work harder.|p=bic,for
+Swiss bar hammer curl|bb|swiss|Neutral handles with a barbell load.|r=2
+
+@pushdown|Triceps pushdown|elbowext|tri||I|pushdown|S|0|wr|1
+> Stand close to a high pulley with elbows by your sides.
+> Push down until your elbows are straight.
+> Let your forearms rise past 90 degrees.
++ Keep your upper arms still
+- Leaning over the weight
+- Letting your elbows drift forward
+Rope pushdown|cb||Split the rope at the bottom.|r=9;a=triceps rope pushdown
+Bar pushdown|cb||Straight or V-bar, usually a bit heavier than the rope.|r=8;a=straight-bar pushdown
+Underhand pushdown|cb||Palms up.|r=2;a=reverse-grip pushdown
+Single-arm pushdown|cb||D-handle or no handle at all.|u;r=6
+Cross-cable triceps extension|cb||Two high pulleys crossed in front of you.|r=6;a=x pushdown
+Kneeling pushdown|cb||Kneel to stop your body helping.|
+Band pushdown|bd||Anchor above your head.|r=6
+Suspension trainer triceps extension|rg||Lean forward on straight arms, bend only your elbows.|log=r;r=3;lv=2;m=bwskull
+Triceps extension machine|mc|mtri|Pads and a fixed arc.|r=8;m=curlpre
+Isometric pushdown hold|cb||Hold straight arms against the weight.|log=wt
+
+@ohext|Overhead triceps extension|elbowext|tri||I|ohext|L|0|wr|1
+> Raise your upper arms beside your head.
+> Bend your elbows until you feel your triceps stretch.
+> Straighten your arms without moving your elbows.
++ Keep your ribs down
+- Letting your elbows drift wide or forward
+- Arching your lower back
+Overhead rope extension|cb||Face away from the pulley, arms overhead. A 2023 trial found more growth than the arms-down version.|r=9;a=overhead cable triceps extension
+Overhead bar extension|cb||Straight or EZ bar on a cable.|r=6
+Single-arm overhead cable extension|cb||One side at a time.|u;r=6
+Cross-body overhead cable extension|cb||Pull across from the opposite side.|u;r=2
+Two-hand dumbbell overhead extension|db||One dumbbell held with both hands.|r=7;a=french press
+Seated dumbbell overhead extension|db|incline|A low backrest helps you brace.|r=6
+Single-arm dumbbell overhead extension|db||Support your elbow with your free hand.|u;r=4
+EZ-bar overhead extension|ez||Angled grip behind your head.|r=5;a=ez-bar french press
+Barbell overhead extension|bb||Use a light bar.|lv=2
+Incline dumbbell overhead extension|db|incline|Lie back on an incline bench.|r=3
+Kettlebell overhead extension|kb||Hold the bell by its horns.|r=3
+Band overhead extension|bd||Stand on the band or anchor it low behind you.|r=5
+Plate overhead extension|pl||Hold a plate behind your head.|
+Machine overhead extension|mc|mtri|Seated machine that starts with your arms overhead.|r=7
+
+@skull|Lying triceps extension|elbowext|tri||I|skull|M|0|wr|1
+> Lie down with your arms pointing at the ceiling, tilted slightly back.
+> Bend your elbows and lower the weight behind your forehead.
+> Straighten your arms.
++ Keep your upper arms still and angled back
+- Lowering toward your face
+- Elbows flaring wide
+EZ-bar skull crusher|ez|bench|Lower behind your head for a longer stretch.|r=8;a=lying triceps extension
+Barbell skull crusher|bb|bench|Straight bar version.|r=3
+Dumbbell skull crusher|db|bench|Palms face each other.|r=7
+Incline skull crusher|ez|incline|Slight incline for a deeper stretch.|len=L;r=4
+Decline skull crusher|ez|decline|Slight decline.|lv=2
+Cable skull crusher|cb|bench|Bench in front of a low pulley.|r=5
+Floor skull crusher|ez||Lower to the floor behind your head and pause.|r=3;a=dead-stop skull crusher
+Rolling dumbbell extension|db|bench|Roll your elbows back, then press.|lv=2;a=tate roll
+Tate press|db|bench|Elbows out, dumbbells lowered to your chest.|lv=2
+JM press|bb|bench,rack|Half close-grip press, half skull crusher.|lv=3;s=mch,fde;c=C
+Smith machine JM press|sm|bench|Fixed path makes the groove easier to find.|lv=2;s=mch,fde;c=C;r=3
+Single-arm lying cross extension|db|bench|Lower one dumbbell toward the opposite shoulder.|u
+Kettlebell skull crusher|kb|bench|Hold one bell by the horns.|
+Band skull crusher|bd||Anchor the band low behind your head.|len=S
+Bodyweight skull crusher|bw|rack|Hands on a bar at waist height, bend only your elbows.|log=r;lv=2;m=bwskull;r=4
+Kneeling bodyweight triceps extension|bw||Hands on the floor in front, lower your forearms.|log=r;lv=2;m=bwskull;r=3
+Sphinx push-up|bw||Forearm plank to straight arms.|log=r;lv=2;m=bwskull;s=fde,abs;r=2
+Tiger bend push-up|bw||Drop from hands to forearms and push back up.|log=r;lv=3;m=bwskull;s=fde,abs
+
+@kick|Triceps kickback|elbowext|tri||I|kick|S|0|wr|1
+> Hinge forward with your upper arm level with your trunk.
+> Straighten your elbow behind you.
+> Hold for a moment, then return.
++ Only your forearm moves
+- Dropping your elbow
+Dumbbell kickback|db||Hard at the top, easy at the bottom.|u;r=3
+Two-arm dumbbell kickback|db||Hinge and work both arms together.|r=2
+Cable triceps kickback|cb||A low pulley adds pull at the bottom.|u;r=4
+Band triceps kickback|bd||Stand on the band.|u;r=2
+
+@wrist|Wrist and forearm|grip|for||I|wrist|M|0|wr|1
+> Rest your forearms on your thighs or a bench.
+> Move only your wrists through their full range.
+> Lower slowly.
++ High reps work well here
+- Letting your forearms lift
+Barbell wrist curl|bb|bench|Palms up, let the bar roll to your fingers.|r=6
+Dumbbell wrist curl|db|bench|One or both arms.|r=6
+Behind-the-back wrist curl|bb||Stand with the bar behind you.|r=3
+Cable wrist curl|cb||Low pulley, forearm supported.|r=4
+Barbell reverse wrist curl|bb|bench|Palms down. Go light.|r=5
+Dumbbell reverse wrist curl|db|bench|Palms down, one arm at a time.|r=5;u
+Cable reverse wrist curl|cb||Palms down from a low pulley.|r=3
+Band wrist curl|bd||Stand on the band.|len=S;r=3
+Band reverse wrist curl|bd||Palms down, stand on the band.|len=S;r=2
+Wrist roller|ot|roller|Wind a weight up on a cord, then lower it.|r=3
+Dumbbell pronation and supination|db|bench|Hold one end and rotate your forearm.|u;a=forearm rotation
+Hammer lever pronation|ot||Hold a hammer at the end of its handle and rotate.|u
+Radial deviation|db||Hold one end and tilt your thumb side up.|u
+Ulnar deviation|db||Hold one end behind you and tilt up.|u
+Finger curl|bb||Let the bar roll to your fingertips and close your hand.|r=2
+Reverse finger extension|bd||Open your fingers against a small rubber band.|log=r
+Rice bucket|ot||Dig, twist and open your hand in a bucket of rice.|log=t
+Knuckle push-up hold|bw||Hold a push-up position on your fists.|log=t;m=plank
+Wrist push-up|bw||From your knees, rise from flat hands to fists.|log=r;lv=2
+
+@grip|Grip|grip|for|utr|I|hold|M|1|wt|1
+> Take hold and squeeze as hard as you can.
+> Stand tall and breathe normally.
+> Stop just before your fingers open.
++ Chalk helps. Straps defeat the point here
+- Shrugging to cope with the weight
+Barbell hold|bb|rack|Hold a heavy bar at arm’s length.|r=3
+Dumbbell hold|db||Heavy dumbbells at your sides.|r=4;a=static farmer’s hold
+Fat-grip dumbbell hold|db||Thick handles.|
+Axle hold|bb|axle,rack|Double overhand on a thick bar.|lv=2
+Plate pinch hold|pl||Two smooth plates pinched between fingers and thumb.|r=3
+Hub pinch|pl||Grip a plate by its hub.|lv=2
+Block pinch|ot||A weight attached to a wooden block.|lv=2
+One-arm barbell hold|bb|rack|Grip the middle of a bar and keep it level.|u;lv=3
+Hand gripper|ot|gripper|Close the handles, hold, then open slowly.|log=wr;u;r=3
+Gripper hold for time|ot|gripper|Hold the handles shut for time.|u
+Dead hang|bw|pullup|Hang with straight arms.|m=hang;log=t;s=lat;sp=0;r=5
+Active hang|bw|pullup|Hang with your shoulders drawn down.|m=hang;log=t;s=lat,ubk;sp=0
+One-arm hang|bw|pullup|Keep your shoulder engaged.|u;m=hang;log=t;s=lat;lv=3;sp=0
+Towel hang|bw|pullup|Hang from a towel over the bar.|m=hang;log=t;s=lat;lv=2;sp=0
+Fat-bar hang|bw|pullup|Hang from a thick bar.|m=hang;log=t;s=lat;lv=2;sp=0
+Fingerboard hang|bw|fingerboard|Hang from a climbing edge. Build up slowly over months.|m=hang;log=t;s=lat;lv=3;sp=0
+Farmer’s hold with towels|kb||Loop towels through kettlebells.|lv=2
+Bumper plate flip and catch|pl||Toss a small plate and catch it by the edge.|log=r;lv=2
+Bottoms-up kettlebell hold|kb||Bell upside down at shoulder height.|u;s=sde,rot;sp=0

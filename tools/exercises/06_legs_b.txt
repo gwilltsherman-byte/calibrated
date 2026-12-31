@@ -1,0 +1,300 @@
+@deadlift|Deadlift|hinge|glu,ham|lbk,qua,ubk,utr,for|C|deadlift|M|2|wr|2
+> Stand with the bar over the middle of your feet and grip it just outside your legs.
+> Flatten your back, take a breath and pull the slack out of the bar.
+> Push the floor away and stand tall, keeping the bar against your legs.
++ Set your back before the bar moves
++ Reset every rep
+- Jerking the bar off the floor
+- Rounding your lower back
+- Leaning back at the top
+Barbell deadlift|bb||Conventional stance. Trains most of the back of your body.|r=7;a=conventional deadlift
+Sumo deadlift|bb||Wide stance with hands inside your knees.|m=sumo;p=glu,ham,add;s=lbk,qua,ubk,for;r=5
+Semi-sumo deadlift|bb||Feet a little outside your hands.|p=glu,ham,add;s=lbk,qua,ubk,for
+Trap bar deadlift|tb||Weight in line with you. Easier to learn than a straight bar.|m=trapdl;p=glu,qua;s=ham,lbk,utr,for;r=8;lv=1;a=hex bar deadlift
+High-handle trap bar deadlift|tb||Raised handles shorten the pull.|m=trapdl;p=glu,qua;s=ham,lbk,utr,for;lv=1;r=5
+Deficit deadlift|bb|box|Stand on a low block.|lv=3;len=L
+Block pull|bb|box|Bar starts on blocks below your knees.|r=2
+Rack pull|bb|rack|Bar starts on pins near your knees.|s=lbk,ubk,utr,for;len=S;r=2
+Paused deadlift|bb||Stop just off the floor for two seconds.|lv=3
+Tempo deadlift|bb||Slow on the way down.|
+Touch-and-go deadlift|bb||No reset between reps.|
+Snatch-grip deadlift|bb||Very wide hands. More upper back.|lv=3;s=lbk,qua,ubk,utr,rde,for
+Deadlift with chains|bb|chains|Heavier near the top.|lv=3
+Banded deadlift|bb|bd|Bands pull harder near lockout.|lv=3
+Reverse-band deadlift|bb|rack,bd|Bands help off the floor.|lv=3
+Speed deadlift|bb||Light weight, fast singles or doubles.|lv=3
+Axle deadlift|bb|axle|Thick bar. Grip is usually the limit.|lv=3
+Zercher deadlift|bb||Lift the bar in the crooks of your elbows.|lv=3;s=lbk,qua,ubk,bic
+Deadlift lockout hold|bb|rack|Stand with a heavy bar for time.|log=wt;lv=3
+Isometric mid-thigh pull|bb|rack|Pull against fixed pins as hard as you can.|log=wt;lv=3
+Smith machine deadlift|sm||Fixed vertical path.|r=2;lv=1
+Landmine deadlift|lm||Lift the end of the bar between your feet.|lv=1;sp=1;r=2
+Dumbbell deadlift|db||Dumbbells beside your feet.|m=dbdl;lv=1;sp=1;r=5
+Sumo dumbbell deadlift|db||One dumbbell between wide feet.|m=sumo;p=glu,add;s=ham,qua,lbk;lv=1;sp=1;r=2
+Kettlebell deadlift|kb||Bell between your ankles. A good first hinge.|m=dbdl;lv=1;sp=1;r=6
+Suitcase deadlift|kb||One bell beside you. Stay level.|m=dbdl;u;lv=2;sp=1;s=lbk,qua,obl,for
+Band deadlift|bd||Stand on the band and pull.|lv=1;sp=1;len=S;r=3
+Cable deadlift|cb||Low pulley, grip a bar or rope.|lv=1;sp=1;r=2
+Sandbag deadlift|sb||Grip under the bag.|lv=1;sp=1
+
+@rdl|Romanian deadlift|hinge|ham,glu|lbk,add,for|C|rdl|L|1|wr|2
+> Stand tall with the weight against your thighs and soften your knees.
+> Push your hips straight back and slide the weight down your legs.
+> Stop when your hips stop moving back, then drive them forward.
++ Think of closing a car door with your hips
++ Keep your knee bend fixed
+- Squatting the weight down
+- Reaching for the floor by rounding your back
+Barbell Romanian deadlift|bb||Loads the hamstrings in a long stretch.|r=9;a=rdl
+Dumbbell Romanian deadlift|db||Dumbbells slide down the front of your legs.|r=8;lv=1;a=dumbbell rdl
+Kettlebell Romanian deadlift|kb||One heavy bell or two lighter ones.|r=5;lv=1
+Smith machine Romanian deadlift|sm||Fixed path, so you can focus on your hips.|r=6;lv=1
+Trap bar Romanian deadlift|tb||Neutral grip with weight at your sides.|r=3
+Snatch-grip Romanian deadlift|bb||Wide hands for more upper back.|lv=3;s=lbk,ubk,add,for
+Stiff-leg deadlift|bb||Knees nearly straight. In a 2025 trial it mostly grew the semimembranosus, while the Nordic mostly grew the semitendinosus.|r=4
+Dumbbell stiff-leg deadlift|db||Nearly straight knees.|r=3;lv=1
+Deficit Romanian deadlift|bb|box|Only useful if you already reach the floor with a flat back.|lv=3
+Paused Romanian deadlift|bb||Two seconds in the stretched position.|
+Tempo Romanian deadlift|bb||Four seconds down.|
+Cable Romanian deadlift|cb||Low pulley pulls you back and down.|r=4;lv=1;sp=0
+Band Romanian deadlift|bd||Stand on the band.|r=4;lv=1;len=S;sp=0
+Landmine Romanian deadlift|lm||Hold the end of the bar with both hands.|r=2;lv=1
+B-stance Romanian deadlift|db||Back foot is only a kickstand.|u;r=5;a=kickstand rdl
+B-stance barbell Romanian deadlift|bb||Kickstand version with a bar.|u;r=2
+Single-leg dumbbell Romanian deadlift|db||Hips stay square as your back leg lifts.|m=slrdl;u;s=lbk,add,abd,for;sp=0;r=5
+Single-leg kettlebell Romanian deadlift|kb||Hold the bell in the hand opposite your standing leg.|m=slrdl;u;s=lbk,add,abd,for;sp=0;r=4
+Single-leg barbell Romanian deadlift|bb||Both hands on the bar.|m=slrdl;u;lv=3;s=lbk,add,abd,for
+Supported single-leg Romanian deadlift|db||Hold a rack with your free hand so balance is not the limit.|m=slrdl;u;s=lbk,add,abd,for;sp=0;r=5
+Landmine single-leg Romanian deadlift|lm||The bar path helps you balance.|m=slrdl;u;s=lbk,add,abd,for;sp=0;r=2
+Cable single-leg Romanian deadlift|cb||Low pulley in front.|m=slrdl;u;s=lbk,add,abd;sp=0
+Single-leg bodyweight Romanian deadlift|bw||Reach forward as your leg goes back.|m=slrdl;u;log=r;s=abd,lbk;lv=1;sp=0;r=3
+Barbell good morning|bb|rack|Bar on your back, hinge forward. Start very light.|m=goodam;p=ham,glu,lbk;s=add;lv=3;sp=2;r=3
+Safety bar good morning|bb|rack,ssb|Easier to hold than a straight bar.|m=goodam;p=ham,glu,lbk;s=add;lv=3;sp=2
+Banded good morning|bd||Band under your feet and over your neck.|m=goodam;p=ham,glu,lbk;s=add;lv=1;sp=0;len=S;r=3
+Bodyweight good morning|bw||Hands behind your head. Good for learning the hinge.|m=goodam;p=ham,glu,lbk;s=;lv=1;sp=0;log=r
+Smith machine good morning|sm||Fixed path.|m=goodam;p=ham,glu,lbk;s=add;sp=2
+Cable pull-through|cb||Face away from a low pulley, rope between your legs.|m=pullthru;p=glu,ham;s=add,lbk;lv=1;sp=0;r=6
+Band pull-through|bd||Anchor the band low behind you.|m=pullthru;p=glu,ham;s=add,lbk;lv=1;sp=0;len=S;r=4
+
+@hipthrust|Hip thrust and glute bridge|hinge|glu|abd|C|thrust|S|0|wr|1
+> Rest your shoulder blades on a bench with feet flat and knees bent.
+> Drive your hips up until your trunk and thighs form a straight line.
+> Pause, then lower under control.
++ Shins vertical at the top
++ Tuck your chin and keep your ribs down
+- Arching your lower back to get higher
+- Pushing through your toes
+Barbell hip thrust|bb|bench|Matched the squat for glute growth in a nine-week trial.|r=8;lv=2
+Smith machine hip thrust|sm|bench|Easier to set up than a free bar.|r=7
+Machine hip thrust|mc|mthrust|Belt or pad across your hips.|r=9
+Dumbbell hip thrust|db|bench|One dumbbell across your hips.|r=7
+Paused barbell hip thrust|bb|bench|Three seconds at the top.|
+Banded barbell hip thrust|bb|bench,bd|Band around your knees or over the bar.|lv=2
+B-stance hip thrust|bb|bench|One foot does most of the work.|u;r=4
+Single-leg hip thrust|bw|bench|Body weight on one leg.|u;log=bw;r=6
+Single-leg dumbbell hip thrust|db|bench|Dumbbell on the working hip.|u;lv=2;r=3
+Kettlebell hip thrust|kb|bench|Bell in the crease of your hips.|r=2
+Band hip thrust|bd|bench|Band across your hips, anchored either side.|len=S;r=4
+Bodyweight hip thrust|bw|bench|High reps or slow tempo.|log=r;r=3
+Feet-elevated hip thrust|bw|bench,box|Shoulders and feet both raised for more range.|log=bw;lv=2;s=ham
+Frog hip thrust|db|bench|Soles of your feet together, knees out.|s=abd,add
+Glute bridge|bw||Shoulders on the floor.|m=bridge;log=r;r=4
+Barbell glute bridge|bb||Bar across your hips, shoulders on the floor.|m=bridge;r=4
+Dumbbell glute bridge|db||Dumbbell across your hips.|m=bridge;r=3
+Single-leg glute bridge|bw||One knee held toward your chest.|m=bridge;u;log=r;r=4
+Banded glute bridge|bd||Band around your knees.|m=bridge;len=S;log=r;r=3
+Glute bridge march|bw||Hold the bridge and lift one foot at a time.|m=bridge;log=r;s=abd,abs;u
+Glute bridge hold|bw||Hold the top.|m=bridge;log=t
+Frog pump|bw||Soles together, short fast reps.|m=bridge;log=r;s=abd,add
+Feet-elevated glute bridge|bw|box|Heels on a bench brings in more hamstrings.|m=bridge;log=r;p=glu,ham;s=;r=2
+Stability ball glute bridge|bw|ball|Heels on the ball.|m=bridge;log=r;p=glu,ham;s=abs
+
+@kickback|Hip extension and kickback|hinge|glu|ham|I|kickback|S|0|wr|1
+> Hold on to something steady and keep your hips square.
+> Push one leg straight back from the hip.
+> Return slowly without swinging.
++ Move from your hip, not your lower back
+- Arching your back to kick higher
+Cable glute kickback|cb||Ankle strap on a low pulley.|u;r=7
+Machine glute kickback|mc|mkick|Press the pad back with your foot.|u;r=8;a=glute drive machine
+Standing machine hip extension|mc|multihip|Pad behind your knee.|u;r=5
+Band glute kickback|bd||Band around your ankles.|u;len=S;log=r;r=4
+Smith machine kickback|sm||On all fours, push the bar up with your foot. Set the stops.|u;m=quadkick;lv=2
+Quadruped hip extension|bw||On all fours, lift one bent leg.|u;log=r;m=quadkick;r=3;a=donkey kick
+Banded donkey kick|bd||Band around your thighs.|u;len=S;log=r;m=quadkick;r=3
+Ankle-weight donkey kick|ot|ankle|Slow and controlled.|u;m=quadkick
+Straight-leg quadruped kickback|bw||On all fours with a straight leg.|u;log=r;m=quadkick
+Rainbow kick|bw||Sweep a straight leg over in an arc.|u;log=r;m=quadkick;s=abd
+Prone hip extension|bw||Face down, lift one straight leg.|u;log=r;m=superman
+Prone hip extension over a bench|bw|bench|Trunk supported, lift both legs.|log=r;m=revhyper;s=ham,lbk
+45-degree cable kickback|cb||Kick back and out for more upper glutes.|u;p=glu,abd;s=;r=5
+Step-behind cable hip extension|cb||Hinge over and extend from a long stretch.|u;len=L
+
+@swing|Kettlebell swing|power|glu,ham|lbk,abs,for|C|swing|M|1|wr|2
+> Start with the bell a foot in front of you and hike it back between your legs.
+> Snap your hips forward so the bell floats to chest height.
+> Let it fall and hinge back only when your arms touch your ribs.
++ The power comes from your hips; your arms are ropes
+- Squatting the swing
+- Lifting with your shoulders
+Two-hand kettlebell swing|kb||The basic hinge for power and conditioning.|r=6;a=russian swing
+One-arm kettlebell swing|kb||Resist the twist.|u;s=lbk,obl,for
+Alternating kettlebell swing|kb||Swap hands at the top.|s=lbk,obl,for
+Double kettlebell swing|kb||A bell in each hand with a wider stance.|lv=3
+American kettlebell swing|kb||Bell finishes overhead. Needs good shoulder mobility.|s=lbk,abs,fde;lv=3
+Dead-stop kettlebell swing|kb||Park the bell after every rep.|
+Dumbbell swing|db||Hold one end of a dumbbell.|r=2
+Band-resisted swing|kb|bd|Band pulls the bell down faster.|lv=3
+Kettlebell outside swing|kb||Bells pass outside your legs.|lv=3
+Heavy kettlebell partial swing|kb||Bell only reaches hip height.|
+
+@legcurl|Leg curl|kneeflex|ham||I|lcurl|M|0|wr|1
+> Line your knees up with the machine’s pivot.
+> Curl your heels toward you as far as you can.
+> Return slowly to nearly straight.
++ Keep your hips pressed into the pad
+- Lifting your hips to finish the rep
+- Letting the weight pull you back fast
+Seated leg curl|mc|seatcurl|Your hips are bent, so the hamstrings work in a stretch. Beat the lying version in a 12-week trial.|m=scurl;len=L;r=9
+Lying leg curl|mc|legcurl|Face down on the bench.|r=8;a=prone leg curl
+Standing leg curl|mc|standcurl|One leg at a time.|m=stcurl;u;r=5
+Single-leg seated leg curl|mc|seatcurl|One leg at a time.|m=scurl;len=L;u;r=4
+Single-leg lying leg curl|mc|legcurl|One leg at a time.|u;r=3
+Leaning seated leg curl|mc|seatcurl|Lean your trunk forward for more stretch.|m=scurl;len=L;r=3
+Lying leg curl partials in the stretch|mc|legcurl|Bottom half of the range only.|len=L
+Kneeling leg curl|mc|kneelcurl|One knee on the pad.|m=stcurl;u;r=3
+Two-up, one-down leg curl|mc|legcurl|Curl with both legs, lower with one.|lv=3
+Cable leg curl|cb||Ankle strap on a low pulley.|m=stcurl;u;r=4
+Cable lying leg curl|cb|bench|Face down on a bench with ankle straps.|r=2
+Dumbbell leg curl|db|bench|Dumbbell gripped between your feet, face down.|lv=2;r=3
+Band leg curl|bd||Anchor low, lie face down.|len=S;r=4
+Seated band leg curl|bd|bench|Anchor in front, pull your heels under you.|m=scurl;len=S;r=3
+Standing band leg curl|bd||Band around your ankle.|m=stcurl;u;len=S;r=2
+Stability ball leg curl|bw|ball|Bridge up and roll the ball in.|m=slcurl;log=r;p=ham;s=abs;r=4
+Single-leg stability ball leg curl|bw|ball|One heel on the ball.|m=slcurl;u;log=r;p=ham;s=abs;lv=3
+Slider leg curl|bw|sl|Bridge up and slide your heels in and out. Socks on a smooth floor work.|m=slcurl;log=r;p=ham;s=;lv=2;r=6
+Eccentric slider leg curl|bw|sl|Slide out slowly, reset, repeat.|m=slcurl;log=r;p=ham;s=;r=4
+Suspension trainer leg curl|rg||Heels in the straps.|m=slcurl;log=r;p=ham;s=abs;lv=2;r=4
+Hamstring walkout|bw||Bridge up and walk your heels away and back.|m=slcurl;log=r;p=ham;s=;r=4
+Long-lever hamstring bridge hold|bw|bench|Heels on a bench, knees almost straight.|m=bridge;log=t;p=ham,glu;s=
+Nordic curl|bw|ghd|Kneel with your ankles held and lower as slowly as you can.|m=nordic;log=r;lv=3;len=M;r=4;a=nordic hamstring curl
+Band-assisted Nordic curl|bw|ghd,bd|Band around your chest takes some weight.|m=nordic;log=r;lv=2;r=5
+Eccentric Nordic curl|bw|ghd|Lower slowly, push up with your hands.|m=nordic;log=r;lv=2;r=5
+Weighted Nordic curl|bw|ghd,pl|Plate at your chest.|m=nordic;log=bw;lv=3
+Razor curl|bw|ghd|Hips move back as you come up.|m=nordic;log=r;lv=2
+Glute-ham raise|bw|ghd|Hips extend first, then knees.|m=nordic;log=bw;lv=3;p=ham,glu;s=cal;r=4;a=ghr
+
+@abduction|Hip abduction|hip|abd|glu|I|abdstand|S|0|wr|1
+> Keep your pelvis level and still.
+> Move your leg out to the side from the hip.
+> Return slowly.
++ Lead with your heel
+- Leaning your trunk to swing the leg higher
+Machine hip abduction|mc|abductor|Sit tall or lean forward and push your knees out.|m=abdseat;r=9;a=abductor machine
+Leaning-forward hip abduction|mc|abductor|Hips bent further to bring in more upper glutes.|m=abdseat;p=abd,glu;s=;r=4
+Cable hip abduction|cb||Ankle strap, standing.|u;r=6
+Standing machine hip abduction|mc|multihip|Pad against your outer thigh.|u;r=4
+Band standing hip abduction|bd||Band around your ankles.|u;len=S;log=r;r=4
+Seated band abduction|bd|bench|Band above your knees, push out.|m=abdseat;len=S;log=r;r=4
+Banded lateral walk|bd||Small side steps with constant tension.|m=walkband;len=S;log=r;r=5;a=monster walk sideways
+Monster walk|bd||Forward and back with wide steps.|m=walkband;len=S;log=r;r=2
+Side-lying hip abduction|bw||On your side, lift the top leg.|m=sideleg;u;log=r;r=4;a=side-lying leg raise
+Weighted side-lying hip abduction|db||Light dumbbell on your thigh.|m=sideleg;u;r=2
+Clamshell|bw||On your side, knees bent, open like a clam.|m=clam;u;log=r;r=2
+Banded clamshell|bd||Band above your knees.|m=clam;u;len=S;log=r;r=3
+Fire hydrant|bw||On all fours, lift a bent knee to the side.|m=quadkick;u;log=r;r=2
+Banded fire hydrant|bd||Band above your knees.|m=quadkick;u;len=S;log=r;r=2
+Side plank hip abduction|bw||Side plank, lift the top leg.|m=sideplank;u;log=r;lv=3;s=glu,obl
+Hip hike|bw|box|Stand on a step and raise and lower the other side of your pelvis.|u;log=r;a=pelvic drop
+Standing hip circle|bw||Hold a wall and draw slow circles with your knee.|u;log=r;s=glu,hfl
+Banded squat walk|bd||Side steps in a half squat.|m=walkband;len=S;log=r;s=glu,qua
+Airplane|bw||Single-leg hinge, rotate your hips open and closed.|m=slrdl;u;log=r;lv=2;s=glu,ham;a=hip airplane
+
+@adduction|Hip adduction|hip|add||I|addstand|L|0|wr|1
+> Start with your legs apart.
+> Squeeze your thighs together.
+> Open slowly to a comfortable stretch.
++ Increase range before weight
+- Letting the machine throw your legs open
+Machine hip adduction|mc|adductor|Seated with pads inside your knees.|m=abdseat;r=9;a=adductor machine
+Cable hip adduction|cb||Ankle strap, pull across your body.|u;r=6
+Standing machine hip adduction|mc|multihip|Pad against your inner thigh.|u;r=3
+Band hip adduction|bd||Anchor at ankle height.|u;len=S;r=4
+Copenhagen plank|bw|bench|Side plank with your top leg on a bench. Highest adductor forces of eight exercises compared in a 2026 lab study.|m=copen;u;log=t;lv=3;s=obl,abs;r=5;a=copenhagen adduction
+Short-lever Copenhagen plank|bw|bench|Top knee on the bench. Start here.|m=copen;u;log=t;lv=2;s=obl,abs;r=5
+Copenhagen raise|bw|bench|Lift your bottom leg up to the bench for reps.|m=copen;u;log=r;lv=3;s=obl,abs;r=4
+Side-lying hip adduction|bw||On your side, lift the bottom leg.|m=sideleg;u;log=r;r=4
+Adductor squeeze|bw|mb|Squeeze a ball between your knees.|m=bridge;log=t;len=S;r=3
+Slider adduction|bw|sl|Slide your feet apart and pull them together.|m=latlunge;log=r;lv=2;r=3
+Long-lever ball squeeze|bw|mb|Ball between your ankles with straight legs.|m=legraise;log=t;s=hfl
+
+@calfraise|Calf raise|calf|cal||I|calf|L|0|wr|1
+> Stand with the balls of your feet on an edge.
+> Lower your heels as far as they go.
+> Rise as high as you can, then lower slowly.
++ Spend time in the stretched position
+- Bouncing
+- Tiny reps at the top
+Standing calf raise machine|mc|calfstand|Straight knees load the gastrocnemius. A trial found far more gastrocnemius growth than the seated version.|r=9
+Seated calf raise machine|mc|calfseat|Bent knees put the work on the soleus.|m=calfseat;r=5
+Leg press calf raise|mc|legpress|Balls of your feet on the bottom edge of the platform.|m=calfpress;r=8
+Donkey calf raise|mc|calfdonkey|Hips bent, weight on your lower back.|r=5
+Smith machine calf raise|sm|box|Toes on a block or plate.|sp=1;r=7
+Barbell calf raise|bb|rack,box|Balance makes heavy sets hard.|sp=1;lv=2;r=2
+Single-leg dumbbell calf raise|db|box|On a step, holding on for balance.|u;r=8
+Two-leg dumbbell calf raise|db|box|Dumbbells at your sides.|r=4
+Bodyweight calf raise|bw|box|On a step with straight knees.|log=r;r=5
+Single-leg calf raise|bw|box|Full range on one leg. Aim for slow reps.|u;log=bw;r=7
+Eccentric calf raise|bw|box|Up on two feet, down slowly on one.|u;log=bw;r=3;a=heel drop
+Bent-knee single-leg calf raise|bw|box|Knee bent to load the soleus.|u;log=bw;r=2
+Hack squat calf raise|mc|hack|Feet on the lower edge of the platform.|r=5
+Belt squat calf raise|mc|beltsquat|Toes on the edge of the platform.|r=5
+Kettlebell calf raise|kb|box|One or two bells.|r=3
+Seated dumbbell calf raise|db|bench,box|Dumbbells on your knees.|m=calfseat;r=3
+Seated barbell calf raise|bb|bench,box|Padded bar across your knees.|m=calfseat;r=2
+Seated band calf raise|bd||Legs out in front, push the band away with your toes.|m=calfpress;len=S;r=3
+Cable calf raise|cb|box|Belt or handle from a low pulley.|r=2
+Lengthened partial calf raise|mc|calfstand|Bottom half only. Beat the top half clearly in a trial of 42 women.|r=5
+Calf raise hold|bw|box|Hold at the bottom or the top.|log=t
+Tiptoe farmer walk|db||Walk on your toes with dumbbells.|log=wd;m=carry;s=for
+Wall-lean calf raise|bw||Lean into a wall to load your calves with body weight.|log=r;r=2
+Stair calf raise|bw|box|Any staircase works.|log=r;r=2
+Toes-in calf raise|bw|box|Feet turned inward.|log=bw
+Toes-out calf raise|bw|box|Feet turned outward.|log=bw
+Pogo hop|bw||Quick, stiff-ankled hops.|m=pogo;log=r;t=plyo
+
+@tib|Shin raise|calf|tib||I|tib|M|0|wr|1
+> Lean your back against a wall or sit with your heels down.
+> Lift your toes toward your shins.
+> Lower slowly.
++ High reps work well
+- Rushing
+Wall tibialis raise|bw||Back on a wall, feet forward. Step further out to make it harder.|log=r;r=7
+Tibialis bar raise|ot|tibbar|A small bar loaded with plates on your feet.|r=5
+Machine dorsiflexion|mc|mtib|Pad on top of your feet.|r=6
+Band dorsiflexion|bd||Band over your forefoot.|u;len=S;r=4
+Kettlebell dorsiflexion|kb||Handle over your toes while seated.|u;r=3
+Single-leg tibialis raise|bw||One foot at a time.|u;log=r
+Heel walk|bw||Walk with your toes off the floor.|log=t;m=walk
+Towel scrunch|bw||Pull a towel toward you with your toes.|log=r
+Short foot|bw||Draw the ball of your foot toward your heel without curling your toes.|log=t;u
+Ankle inversion with band|bd||Turn your sole inward against the band.|u;len=S
+Ankle eversion with band|bd||Turn your sole outward against the band.|u;len=S
+Single-leg balance|bw||Stand on one foot. Close your eyes to make it harder.|log=t;u;m=pistol
+
+@hipflex|Hip flexion|hip|hfl|abs|I|hipflex|M|0|wr|1
+> Stand tall and hold on for balance.
+> Drive your knee up past hip height.
+> Lower with control.
++ Keep your trunk still
+- Leaning back
+Cable hip flexion|cb||Ankle strap from a low pulley behind you.|u;r=6
+Standing machine hip flexion|mc|multihip|Pad on top of your thigh.|u;r=5
+Band hip flexion|bd||Band around your feet.|u;len=S;r=5
+Kettlebell hip flexion|kb||Bell hanging from your foot.|u;lv=2;r=3
+Banded psoas march|bd||Lie on your back, band around your feet, march.|u;len=S;log=r;m=deadbug
+Seated leg lift|bw||Sit tall on the floor and lift one straight leg.|u;log=r;lv=2;m=legraise
+Hanging knee drive|bw|pullup|Alternate knees while hanging.|log=r;m=hleg
+Standing knee raise hold|bw||Hold your knee above hip height.|u;log=t
+Straight-leg raise|bw||On your back, lift one straight leg.|u;log=r;m=legraise;s=qua;r=2
+Reverse squat|cb|bench|Lie back and pull your knees to your chest against a cable.|lv=2;m=revcrunch

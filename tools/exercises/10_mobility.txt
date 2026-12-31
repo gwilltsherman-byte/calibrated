@@ -1,0 +1,158 @@
+@sthip|Hip and thigh stretches|mobility|hfl|qua,glu|I|sthipf|L|0|t|1
+> Ease into the position until you feel a clear but comfortable stretch.
+> Hold for 20 to 60 seconds and keep breathing.
+> Come out slowly and switch sides.
++ After training or on its own is a better time than right before a heavy set
+- Bouncing into pain
+Half-kneeling hip flexor stretch|bw||Tuck your pelvis before you lean forward.|u;r=6
+Couch stretch|bw||Back shin up a wall or sofa.|u;p=qua,hfl;s=;lv=2;r=5
+Standing quad stretch|bw||Heel toward your glutes, knees together.|u;p=qua;s=hfl;m=stquad;r=4
+Side-lying quad stretch|bw||Lie on your side and pull your heel in.|u;p=qua;s=hfl;m=sideleg
+Prone quad stretch|bw||Face down with a strap around your foot.|u;p=qua;s=hfl;m=lcurl
+Low lunge stretch|bw||Back knee down, hips forward.|u;r=2
+Lunge with overhead reach|bw||Reach up and away from your back leg.|u;s=obl,lat
+World’s greatest stretch|bw||Lunge, elbow down, then rotate and reach.|u;log=r;p=hfl,ham,ubk;s=glu,add;m=stworld;r=7
+Pigeon stretch|bw||Front shin across, back leg long.|u;p=glu;s=abd,hfl;m=stpigeon;r=5
+Elevated pigeon stretch|bw|bench|Front shin on a bench. Easier on the knee.|u;p=glu;s=abd;m=stpigeon
+Figure-four stretch|bw||On your back, ankle over the opposite knee.|u;p=glu;s=abd;m=stfig4;r=5
+Seated figure-four stretch|bw|bench|In a chair, lean forward.|u;p=glu;s=abd;m=stseat
+Knee-to-chest stretch|bw||On your back, hug one knee.|u;p=glu;s=lbk;m=stfig4
+90/90 hip stretch|bw||Both knees at right angles on the floor.|u;p=glu;s=abd,add;m=st9090;r=4
+90/90 hip switches|bw||Rotate from side to side.|log=r;p=glu,abd;s=add;m=st9090;r=5
+Butterfly stretch|bw||Soles together, knees out.|p=add;s=;m=stbutter;r=4
+Frog stretch|bw||On all fours with your knees wide.|p=add;s=;m=stfrog;r=3
+Half-kneeling adductor rock|bw||One leg straight to the side, rock back.|u;log=r;p=add;s=;m=stfrog;r=4
+Standing adductor stretch|bw||Wide stance, shift to one side.|u;p=add;s=ham;m=latlunge
+Seated straddle stretch|bw||Legs wide, lean forward.|p=add,ham;s=;m=stseat
+Side split progression|bw||Slide wider over weeks.|p=add;s=;lv=3;m=stfrog
+Front split progression|bw||Use blocks under your hands.|u;p=ham,hfl;s=;lv=3;m=sthipf
+Deep squat hold|bw||Heels down, elbows inside your knees.|p=add,glu;s=cal;m=stsquat;r=6;a=asian squat hold
+Goblet squat prying|kb||Hold a light bell and shift side to side at the bottom.|p=add,glu;s=cal;m=stsquat;r=3
+Hip controlled rotations|bw||Slow, full circles with your knee.|u;log=r;p=glu,hfl;s=abd;m=hipflex;r=3;a=hip cars
+Leg swings, front to back|bw||Hold a wall and swing freely.|u;log=r;p=hfl,ham;s=;m=kickback;r=5
+Leg swings, side to side|bw||Swing across your body.|u;log=r;p=add,abd;s=;m=abdstand;r=4
+Tensor fascia latae stretch|bw||Cross one leg behind and lean your hip out.|u;p=abd;s=;m=stside
+
+@stham|Hamstring, calf and ankle stretches|mobility|ham|cal|I|stfold|L|0|t|1
+> Hinge from your hips with a long back.
+> Hold a steady stretch for 20 to 60 seconds.
+> Keep breathing and ease off if it tingles.
++ A soft knee moves the stretch higher up the muscle
+- Rounding hard to reach your toes
+Standing forward fold|bw||Hinge and let your head hang.|r=3;s=cal,lbk
+Standing hamstring stretch|bw|bench|Heel on a low step, hinge forward.|u;r=4
+Lying hamstring stretch|bw||On your back, strap around one foot.|u;m=stlegup;r=5
+Seated forward fold|bw||Legs straight in front.|m=stseat;s=lbk;r=3
+Single-leg seated hamstring stretch|bw||One leg bent, reach along the other.|u;m=stseat
+Active leg raise|bw||On your back, lift one straight leg and lower it.|u;log=r;m=stlegup;r=4
+Walking hamstring sweep|bw||Heel down, sweep your hands past your foot.|u;log=r;r=3
+Inchworm stretch|bw||Walk your hands out and back with straight legs.|log=r;m=stdog
+Downward dog|bw||Hips high, heels toward the floor.|m=stdog;p=ham,cal;s=lat;r=4
+Standing calf stretch|bw||Back leg straight, heel down.|u;p=cal;s=;m=stcalf;r=5
+Bent-knee calf stretch|bw||Same stance with your back knee bent.|u;p=cal;s=;m=stcalf;r=4;a=soleus stretch
+Step calf stretch|bw|box|Heel hanging off a step.|u;p=cal;s=;m=calf;r=3
+Knee-to-wall ankle drill|bw||Drive your knee over your toes toward a wall.|u;log=r;p=cal;s=tib;m=stcalf;r=6
+Weighted ankle stretch|kb||Bell on your knee in a half-kneeling position.|u;p=cal;s=;m=sthipf;r=2
+Banded ankle mobilization|bd||Band pulls the front of your ankle back.|u;log=r;p=cal;s=;m=stcalf;r=3
+Kneeling shin stretch|bw||Sit back on your heels.|p=tib;s=qua;m=stchild
+Ankle circles|bw||Slow circles both ways.|u;log=r;p=cal,tib;s=;m=hipflex
+Plantar fascia stretch|bw||Pull your toes back toward your shin.|u;p=cal;s=;m=stseat
+Toe spread|bw||Spread and lift your toes one by one.|log=r;p=tib;s=;m=stand
+
+@stback|Spine and back stretches|mobility|lbk|ubk,obl|I|stcat|M|0|t|1
+> Move slowly within a comfortable range.
+> Breathe out as you go further.
+> Repeat rather than force.
++ These should leave you looser, not sore
+- Pushing into sharp pain
+Cat-cow|bw||Round and arch your back on all fours.|log=r;r=6
+Child’s pose|bw||Sit back on your heels, arms long.|m=stchild;p=lat,lbk;s=;r=5
+Side-reach child’s pose|bw||Walk both hands to one side.|u;m=stchild;p=lat,obl;s=lbk;r=3
+Cobra stretch|bw||Face down, press your chest up.|m=stcobra;p=abs;s=hfl;r=4
+Upward dog|bw||Thighs off the floor.|m=stcobra;p=abs;s=hfl;lv=2
+Prone press-up|bw||Hips stay down, repeat slowly.|log=r;m=stcobra;p=abs;s=
+Supine spinal twist|bw||Knees to one side, shoulders down.|u;m=sttwist;p=obl,lbk;s=glu;r=5
+Seated spinal twist|bw||One foot over, turn toward your knee.|u;m=stseat;p=obl;s=glu
+Open book|bw||On your side, rotate your top arm open.|u;log=r;m=sttwist;p=ubk,mch;s=obl;r=6
+Thread the needle|bw||On all fours, slide one arm under.|u;log=r;p=ubk;s=rde;r=5
+Quadruped thoracic rotation|bw||Hand behind your head, turn your elbow up.|u;log=r;p=ubk;s=obl;r=5
+Thoracic extension on a roller|fr||Roller across your upper back, lean back.|log=r;m=foamroll;p=ubk;s=;r=6
+Bench thoracic stretch|bw|bench|Kneel, elbows on a bench, sink your chest.|m=stchild;p=ubk,lat;s=tri;r=5
+Standing side bend stretch|bw||Reach over with one arm.|u;m=stside;p=obl,lat;s=;r=4
+Jefferson curl, unloaded|bw|box|Roll down slowly, one vertebra at a time.|log=r;m=stfold;p=lbk,ham;s=;r=2
+Lumbar rock|bw||On your back, rock your knees side to side.|log=r;m=sttwist;p=lbk,obl;s=
+Pelvic tilt|bw||On your back, flatten and arch gently.|log=r;m=bridge;p=abs,lbk;s=
+Standing back extension stretch|bw||Hands on your hips, lean back.|log=r;m=stand;p=abs;s=
+Dead hang stretch|bw|pullup|Relax and let your shoulders open.|m=hang;p=lat;s=for,ubk;r=6
+Segmental cat-cow|bw||Move one vertebra at a time.|log=r;lv=2
+
+@stshoulder|Chest, shoulder and arm stretches|mobility|mch|fde,bic|I|stchest|L|0|t|1
+> Set your shoulder blade first, then ease into the stretch.
+> Hold for 20 to 60 seconds.
+> Switch sides.
++ Keep your ribs down
+- Forcing your shoulder forward
+Doorway chest stretch|bw||Forearm on the frame, step through.|u;r=6
+Corner chest stretch|bw||Both forearms on a corner.|r=2
+Floor chest stretch|bw||Face down, arm out, roll away.|u;m=sttwist
+Behind-the-back clasp|bw||Hands together behind you, lift gently.|p=mch,fde;s=bic;m=stand;r=2
+Cross-body shoulder stretch|bw||Pull one arm across your chest.|u;p=rde;s=ubk;m=stcross;r=5
+Sleeper stretch|bw||On your side, rotate your forearm down gently.|u;p=rot;s=rde;m=sideleg
+Overhead triceps stretch|bw||Elbow up, hand down your back.|u;p=tri;s=lat;m=sttri;r=4
+Kneeling lat stretch|bw|bench|Hands on a bench, hips back.|p=lat;s=tri;m=stchild;r=4
+Doorway lat stretch|bw||Hold a post and sit back.|u;p=lat;s=ubk;m=stfold;r=4
+Banded lat stretch|bd||Band anchored high, hinge away.|u;p=lat;s=tri;m=stfold;r=3
+Wall biceps stretch|bw||Palm on a wall behind you, turn away.|u;p=bic;s=fde,mch;r=3
+Wrist flexor stretch|bw||Arm straight, pull your fingers back.|u;p=for;s=;m=stcross;r=4
+Wrist extensor stretch|bw||Arm straight, bend your hand down.|u;p=for;s=;m=stcross;r=3
+Kneeling wrist rocks|bw||Hands on the floor, rock over your palms.|log=r;p=for;s=;m=birddog;r=4
+Shoulder dislocate|ot|stick|Wide grip on a stick or band, pass it over and behind.|log=r;p=fde,mch;s=rot;m=stdisloc;r=6;a=shoulder pass-through
+Band shoulder pass-through|bd||A band makes it easier to adjust.|log=r;p=fde,mch;s=rot;m=stdisloc;r=5
+Arm circles|bw||Small to large, both directions.|log=r;p=sde,fde;s=;m=latraise;r=4
+Shoulder controlled rotations|bw||The biggest slow circle your shoulder allows.|u;log=r;p=rot,sde;s=;m=stdisloc;r=4;a=shoulder cars
+Scapular circles|bw||Shrug, pull back, drop, push forward.|log=r;p=utr,ubk;s=ser;m=shrug
+Table shoulder flexion stretch|bw|bench|Slide your hands forward on a surface.|p=lat;s=tri;m=stfold
+Neck side stretch|bw||Ear toward your shoulder.|u;p=nec,utr;s=;m=stneck;r=4
+Levator scapulae stretch|bw||Look toward your armpit.|u;p=nec,utr;s=;m=stneck;r=3
+Neck rotations|bw||Slow turns left and right.|log=r;p=nec;s=;m=stneck;r=2
+Median nerve glide|bw||Gentle, never held at the end.|u;log=r;p=for;s=bic;m=stcross
+
+@roll|Foam rolling|mobility|qua||I|foamroll|M|0|t|1
+> Put the roller under the muscle and support some of your weight.
+> Roll slowly for 30 to 60 seconds.
+> Pause on tight spots and breathe.
++ It eases tightness for a short while; it does not replace loading
+- Rolling directly over joints or your lower back
+Quad foam roll|fr||Face down, roller under your thighs.|r=4
+Hamstring foam roll|fr||Seated, roller under your thighs.|p=ham;r=3
+Glute foam roll|fr||Sit on it and lean to one side.|u;p=glu;r=4
+Calf foam roll|fr||One leg over the other for more pressure.|u;p=cal;r=3
+Outer thigh foam roll|fr||On your side. Often tender.|u;p=abd,qua;a=it band roll
+Adductor foam roll|fr||Face down with one knee out.|u;p=add
+Upper back foam roll|fr||Hips up, roll from mid back to shoulders.|p=ubk;r=5
+Lat foam roll|fr||On your side with your arm overhead.|u;p=lat;r=2
+Chest ball roll|fr|lball|Ball between your chest and a wall.|u;p=mch;r=2
+Foot ball roll|fr|lball|Stand and roll a ball under your foot.|u;p=cal;m=stand;r=2
+Glute ball release|fr|lball|Sit on a ball and hold tender spots.|u;p=glu
+Upper trap ball release|fr|lball|Ball between your shoulder and a wall.|u;p=utr;m=stand
+Forearm roll|fr|lball|Roll your forearm over a ball on a table.|u;p=for;m=stand
+
+@warm|Warm-up drills|mobility|glu,qua|cal,hfl|C|run|M|0|r|1
+> Start easy and let each rep get a little bigger.
+> Five to ten minutes in total is plenty.
+> Follow with lighter sets of your first lift.
++ You should feel warm, not tired
+- Long static holds right before heavy or explosive work
+Easy cardio warm-up|bw||Five minutes on any machine or a brisk walk.|log=t;m=walk;r=7
+Walking knee hug|bw||Hug your knee, step, switch.|m=hipflex;p=glu;s=hfl;r=4
+Walking quad pull|bw||Heel to glute, step, switch.|m=stquad;p=qua;s=hfl;r=3
+Straight-leg march|bw||Kick to hip height with a tall trunk.|m=run;p=ham;s=hfl;r=3;a=toy soldier
+A-skip|bw||Skipping with a high knee and quick foot.|p=hfl,cal;s=glu;lv=2
+B-skip|bw||A-skip with a reach of the foot.|p=hfl,ham;s=cal;lv=2
+Carioca|bw||Sideways crossover steps.|m=skater;p=abd,add;s=obl,cal;a=grapevine
+Lateral lunge walk|bw||Step wide, sit, stand.|m=latlunge;p=add,glu;s=qua;r=2
+Squat to stand|bw||Hold your toes, sit, lift your hips.|m=stsquat;p=ham,add;s=glu,ubk;r=5
+Lunge with rotation warm-up|bw||Turn over your front leg.|m=lunge;p=glu,hfl;s=obl;r=4
+Glute bridge warm-up|bw||Ten slow reps before lower-body work.|m=bridge;p=glu;s=;r=4
+Banded glute warm-up|bd||Side steps, clams and bridges in one round.|m=walkband;p=abd,glu;s=;r=4
+Light band shoulder circuit|bd||Pull-aparts, rotations and face pulls.|m=pullapart;p=rde,rot;s=ubk;r=5

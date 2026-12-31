@@ -1,0 +1,169 @@
+@carry|Loaded carry|carry|for,utr|abs,obl,glu,qua|C|carry|M|1|wd|1
+> Pick the weight up with a flat back.
+> Walk tall with short, quick steps.
+> Put it down before your posture goes.
++ Look ahead and keep breathing
+- Leaning to one side
+Farmer’s carry|db||Heavy dumbbells at your sides.|r=8;a=farmer’s walk
+Kettlebell farmer’s carry|kb||Bells at your sides.|r=6
+Trap bar carry|tb||Lets you go heavier than dumbbells.|r=5
+Farmer’s handle carry|sg|farmers|Strongman handles.|lv=2
+Suitcase carry|db||One side only. Stay level.|u;p=obl,for;s=utr,abs,abd;r=6
+Front rack carry|kb||Bells at your shoulders.|p=abs,ubk;s=obl,fde,glu;r=3
+Overhead carry|db||Arms locked out overhead.|m=ohcarry;p=sde,utr;s=tri,abs,ser;lv=2;r=3
+Single-arm overhead carry|kb||One bell overhead.|m=ohcarry;u;p=sde,obl;s=tri,utr,ser;lv=2
+Bottoms-up carry|kb||Bell upside down.|m=ohcarry;u;p=for,rot;s=sde,obl;lv=2
+Mixed carry|kb||One bell overhead or racked, one at your side.|u;p=obl,for;s=sde,utr,abs;lv=2
+Zercher carry|bb||Bar in the crooks of your elbows.|m=bearcarry;p=ubk,abs;s=bic,glu,qua;lv=2
+Bear-hug sandbag carry|sb||Hug the bag high on your chest.|m=bearcarry;p=ubk,abs;s=bic,glu,qua,lbk;r=3
+Sandbag shoulder carry|sb||Bag on one shoulder.|u;p=obl,utr;s=abs,glu,qua
+Plate pinch carry|pl||Pinch a plate in each hand.|p=for;s=utr
+Husafell carry|sg|stones|A shield-shaped stone or bag held at your chest.|m=bearcarry;p=ubk,abs;s=bic,glu,qua,lbk;lv=3
+Yoke walk|sg|yoke|A heavy frame across your back.|m=yoke;sp=2;lv=3;p=qua,glu,abs;s=lbk,obl,utr
+Zercher yoke carry|sg|yoke|Crossbar in your elbows.|m=bearcarry;lv=3;p=ubk,abs;s=bic,glu,qua
+Keg carry|sg|keg|Sloshing water makes it unsteady.|m=bearcarry;lv=2;p=ubk,abs;s=bic,glu,qua,lbk
+Stone carry|sg|stones|A stone hugged to your chest.|m=bearcarry;lv=3;sp=2;p=ubk,abs;s=bic,glu,qua,lbk
+Bucket carry|ot||A bucket of sand or water in each hand or in front.|
+Backpack walk|ot||Load a rucksack and walk. Add weight slowly.|m=walk;log=dt;p=glu,qua;s=cal,utr,abs;a=ruck,rucking
+Weighted vest walk|bw|vest|Walk with a vest.|m=walk;log=dt;p=glu,qua;s=cal,abs
+
+@strongman|Strongman|power|glu,lbk,ham|qua,ubk,bic,for|C|stone|M|2|wr|3
+> Get close to the object and set your back as well as its shape allows.
+> Pull it in tight before you stand.
+> Finish with your hips.
++ Learn the technique light
+- Curling the object with your arms
+Atlas stone lift|sg|stones|Lap the stone, then stand and load it.|
+Atlas stone to shoulder|sg|stones|Finish with the stone on one shoulder.|
+Sandbag to shoulder|sb||Floor to shoulder, alternating sides.|lv=2;r=3
+Sandbag over bar|sb||Throw the bag over a chest-high bar.|lv=2;t=cond
+Tire flip|sg|tyre|Low hips, chest on the tire, drive forward and up.|m=tire;p=glu,qua;s=ham,lbk,mch,tri,for;log=r;a=tyre flip
+Keg toss|sg|keg|Swing and throw for height.|m=swing;log=r
+Weight over bar|sg|tyre|One-hand throw over a bar.|m=swing;log=r;u
+Car deadlift simulator|sg|frame|Lift a frame attached to a heavy load.|m=trapdl
+Hercules hold|sg|frame|Resist two pillars falling outward.|m=hold;p=for,utr;s=ubk;log=t
+Arm-over-arm rope pull|sg|climbrope|Seated or standing, pull a loaded sled toward you.|m=seatrow;p=lat,ubk,bic;s=for;log=wd;lv=2
+Truck pull|sg|harness|Harness and small steps.|m=sledpush;p=qua,glu,cal;s=ham,abs;log=wd
+Duck walk|sg|frame|Heavy implement hanging between your legs.|m=sumo;p=glu,add,qua;s=for,lbk;log=wd
+Stone press|sg|stones|Press a stone from your chest.|m=ohp;p=fde,tri;s=sde,ubk,abs
+
+@sled|Sled|cond|qua,glu|cal,ham,abs|C|sledpush|M|0|wd|1
+> Set your hands and lean your whole body into it.
+> Take short, powerful steps.
+> Keep your back flat.
++ No lowering phase means little soreness the next day
+- Letting your hips rise above your shoulders
+Sled push|sg|sled|High or low handles.|r=8;a=prowler push
+Light sled sprint|sg|sled|Low weight, top speed.|lv=2
+Backward sled drag|sg|sled|Walk backward with straps. Friendly to knees.|m=sleddrag;p=qua;s=cal,tib;r=6
+Forward sled drag|sg|sled|Straps or a harness.|r=3;p=glu,ham;s=qua,cal
+Lateral sled drag|sg|sled|Crossover steps to the side.|p=abd,add;s=glu,qua
+Sled row|sg|sled|Step back, then row the straps.|m=standrow;p=ubk,lat;s=bic,rde
+Sled chest press|sg|sled|Press the sled away with straps.|m=cpress;p=mch;s=tri,fde
+Sled pull-through|sg|sled|Straps between your legs.|m=pullthru;p=glu,ham;s=lbk
+Bear crawl sled drag|sg|sled|Crawl with the sled behind you.|m=bear;p=qua,fde;s=abs,ser;lv=2
+Plate push|pl||Push a plate along a smooth floor.|m=bear;p=qua,glu;s=cal,abs,fde;log=dt
+
+@burpee|Bodyweight conditioning|cond|qua,mch|glu,tri,fde,cal,abs|C|burpee|M|0|r|1
+> Keep a pace you could hold for the whole set.
+> Land softly.
+> Keep your trunk braced when your hands are on the floor.
++ Shorten the movement before your form breaks
+- Sagging hips when you drop
+Burpee|bw||Floor and back up with a jump.|r=5
+Half burpee|bw||No push-up, no jump. Lower impact.|r=3;a=squat thrust,sprawl
+Burpee over bar|bb||Jump sideways over the bar each rep.|lv=2
+Burpee pull-up|bw|pullup|Finish on the bar.|lv=3;s=lat,bic,glu,tri
+Burpee box jump|bw|box|Finish on the box.|lv=3
+Single-leg burpee|bw||One foot off the floor.|u;lv=3
+Dumbbell burpee|db||Hands on dumbbells.|lv=2
+Jumping jack|bw||Arms and legs out and in.|m=jack;p=cal,sde;s=abd,add;log=t;r=3
+Seal jack|bw||Clap in front instead of overhead.|m=jack;p=cal,mch;s=abd,rde;log=t
+Step jack|bw||Step instead of jumping.|m=jack;p=cal,sde;s=abd;log=t
+High knees|bw||Run on the spot with your knees high.|m=run;p=hfl,cal;s=qua,abs;log=t;r=3
+Butt kicks|bw||Run on the spot, heels to your glutes.|m=run;p=ham,cal;s=qua;log=t
+Fast feet|bw||Tiny, quick steps.|m=run;p=cal;s=qua;log=t
+Shadow boxing|bw||Move your feet and throw light punches.|m=box;p=fde,obl;s=tri,cal,ser;log=t
+Heavy bag boxing|ot|bag|Rounds of two to three minutes.|m=box;p=fde,obl;s=tri,cal,ser;log=t
+Battle rope waves|ot|ropes|Alternate your arms.|m=ropes;p=fde,for;s=abs,sde,bic;log=t;r=5
+Battle rope double waves|ot|ropes|Both arms together.|m=ropes;p=fde,for;s=abs,sde,lat;log=t
+Battle rope slams|ot|ropes|Lift high and slam.|m=ropes;p=lat,abs;s=fde,for;log=t
+Battle rope circles|ot|ropes|Inward or outward circles.|m=ropes;p=sde,fde;s=for,abs;log=t
+Lateral shuffle|bw||Low stance, quick side steps.|m=skater;p=glu,abd;s=qua,cal,add;log=t
+Shuttle run|bw||Sprint, touch the line, return.|m=run;p=qua,ham;s=glu,cal;log=dt
+Agility ladder|ot|ladder|Quick, precise steps.|m=run;p=cal;s=qua,hfl;log=t
+Crab walk|bw||Face up on your hands and feet.|m=revplank;p=tri,glu;s=sde,ham,abs;log=t
+Frogger|bw||From a plank, jump your feet beside your hands.|m=burpee;p=hfl,add;s=glu,fde;log=r
+Step aerobics|bw|box|Up and down a low step to a beat.|m=stepup;p=qua,glu;s=cal;log=t
+
+@cardio|Cardio|cond|qua,glu|ham,cal|C|run|M|0|dt|1
+> Warm up for a few minutes at an easy pace.
+> For steady work, stay at a pace where you can still talk.
+> For intervals, go hard, then recover fully enough to repeat it.
++ Keep hard cardio a few hours away from heavy or explosive leg work if you can
+- Starting faster than you can finish
+Running|bw||Outdoors, any pace.|r=6;a=jogging
+Treadmill run|cd|treadmill|A 1 percent incline is a common choice.|r=6
+Treadmill walk|cd|treadmill|Easy on your joints and easy to recover from.|m=walk;r=5
+Incline treadmill walk|cd|treadmill|Steeper is harder without running.|m=walk;r=6
+Curved treadmill run|cd|treadmill|You drive the belt.|lv=2
+Walking|bw||Counts toward the 150 to 300 minutes a week of moderate activity the WHO recommends.|m=walk;r=7
+Hiking|bw||Hills count as extra leg work.|m=walk
+Sprint|bw||Short and fast with full rest. Warm up thoroughly.|p=ham,glu;s=qua,cal,hfl;lv=2;r=3
+Hill sprint|bw||Uphill is kinder to your hamstrings than flat sprinting.|p=glu,qua;s=ham,cal,hfl;lv=2;r=3
+Stair run|bw||Stadium or building stairs.|m=stair
+Fartlek run|bw||Mix fast and easy as you feel.|
+Tempo run|bw||Comfortably hard for 15 to 40 minutes.|
+Stationary bike|cd|bike|Low impact.|m=bike;p=qua;s=glu,ham,cal;r=7
+Recumbent bike|cd|bike|Back support.|m=bike;p=qua;s=glu,ham,cal
+Spin bike intervals|cd|bike|Hard efforts with easy spinning between.|m=bike;p=qua;s=glu,ham,cal;r=5
+Outdoor cycling|ot|bicycle|Road, gravel or commute.|m=bike;p=qua;s=glu,ham,cal
+Air bike|cd|airbike|Arms and legs together.|m=bike;p=qua;s=glu,fde,ubk;r=5;a=assault bike
+Rowing machine|cd|rower|Legs, then trunk, then arms.|m=rowerg;p=qua,ubk;s=glu,ham,lat,bic,lbk;r=7;a=row erg
+Rowing intervals|cd|rower|For example eight rounds of 250 m.|m=rowerg;p=qua,ubk;s=glu,ham,lat,bic,lbk;r=4
+Ski erg|cd|skierg|Pull down with your trunk, then your arms.|m=slam;p=lat,abs;s=tri,ham;r=5
+Elliptical|cd|elliptical|Very low impact.|m=ellip;s=ham,cal,ubk;r=5;a=cross trainer
+Stair climber|cd|stairs|Stand tall and use the rails only for balance.|m=stair;p=glu,qua;s=cal,ham;r=6;a=stairmaster,step mill
+Jacob’s ladder|cd|jacobs|A moving ladder.|m=climber;p=qua,glu;s=lat,fde,abs
+Versaclimber|cd|climberm|Vertical climbing with arms and legs.|m=climber;p=qua,glu;s=lat,fde,cal
+Arc trainer|cd|elliptical|Like an elliptical with a different path.|m=ellip;s=ham,cal
+Upper-body ergometer|cd|armbike|Pedal with your arms.|m=ropes;p=fde,ubk;s=bic,tri;a=arm bike
+Jump rope|bw|rope|Small hops, wrists do the turning.|m=ropejump;p=cal;s=qua,for,sde;log=t;r=5;a=skipping
+Double-under|bw|rope|Two rope turns per jump.|m=ropejump;p=cal;s=qua,for,sde;log=r;lv=2
+Boxer skip|bw|rope|Shift your weight from foot to foot.|m=ropejump;p=cal;s=qua,for;log=t
+Freestyle swimming|bw|pool|Whole body with no impact.|m=swim;p=lat,sde;s=tri,abs,glu
+Breaststroke|bw|pool|Glide between strokes.|m=swim;p=mch,add;s=lat,tri,qua
+Backstroke|bw|pool|Opens your shoulders.|m=swim;p=lat,rde;s=tri,glu
+Butterfly stroke|bw|pool|The most demanding stroke.|m=swim;p=lat,sde;s=abs,tri,glu;lv=3
+Kickboard laps|bw|pool|Legs only.|m=swim;p=hfl,glu;s=qua,ham
+Water walking|bw|pool|Joint-friendly resistance.|m=walk
+Aqua jogging|bw|pool|Running motion with a float belt.|
+Cross-country skiing|ot|skis|Legs, trunk and arms.|m=ellip;p=qua,glu,lat;s=tri,cal,abs
+Inline skating|ot|skates|Side-to-side push.|m=skater;p=glu,abd;s=qua,add
+Dance|bw||Any style you like doing.|m=jack;p=cal,qua;s=glu,abs;log=t
+Basketball|ot|court|Counts as vigorous activity.|m=jump;log=t
+Soccer|ot|court|Eleven-a-side or a small-sided game.|m=run;log=t;a=football
+Tennis|ot|court|Also padel, squash or badminton.|m=run;s=cal,fde,for;log=t
+Climbing|ot|wall|Bouldering or roped.|m=hang;p=for,lat;s=bic,abs,ubk;log=t
+Martial arts class|ot|wall|Any style.|m=box;p=qua,obl;s=glu,fde,cal;log=t
+Yoga class|bw||Any style.|m=stdog;p=abs;s=sde,ham,glu;log=t
+Pilates class|bw||Mat or reformer.|m=hollow;p=abs;s=obl,glu;log=t
+
+@neck|Neck|neck|nec||I|neck|M|0|wr|2
+> Start with no weight and move slowly.
+> Go through a comfortable range only.
+> Return with control.
++ High reps, never to failure while you learn
+- Jerky movements
+Plate neck flexion|pl|bench|Face up on a bench, towel under a light plate.|r=4;a=neck curl
+Plate neck extension|pl|bench|Face down, plate on the back of your head.|r=4
+Neck harness extension|ot|harness|Weight hangs from a harness.|r=5
+Machine neck flexion and extension|mc|mneck|Four-way neck machine.|r=6
+Machine neck side flexion|mc|mneck|Side pads.|r=4
+Band neck extension|bd||Band behind your head.|len=S;r=3
+Band neck flexion|bd||Band across your forehead.|len=S;r=3
+Lying neck flexion|bw|bench|Head off the end of a bench, nod up.|log=r;lv=1;r=3
+Lying neck side raise|bw|bench|On your side, lift your head.|log=r;u;lv=1
+Isometric neck hold|bw||Push your head into your hand in four directions.|log=t;lv=1;r=4
+Chin tuck|bw||Slide your head straight back.|log=r;lv=1;r=2
+Wrestler’s bridge|bw||Advanced. Needs a coach and years of build-up.|log=t;lv=3;m=bridge

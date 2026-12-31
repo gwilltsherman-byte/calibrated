@@ -1,0 +1,213 @@
+@crunch|Crunch|core|abs|obl|I|crunch|M|0|r|1
+> Lie on your back with your knees bent.
+> Curl your ribs toward your hips.
+> Lower one vertebra at a time.
++ Breathe out as you curl
+- Pulling on your neck
+- Turning it into a sit-up
+Crunch|bw||Only your shoulder blades leave the floor.|r=4;a=ab crunch
+Weighted crunch|pl||Plate on your chest or held overhead.|log=wr;r=4
+Cable crunch|cb||Kneel under a high pulley and curl your elbows toward your thighs.|m=ccrunch;log=wr;r=9;a=kneeling cable crunch
+Standing cable crunch|cb||Back to the pulley, curl forward.|m=ccrunch;log=wr;r=3
+Seated cable crunch|cb|pulldown|Use the pulldown seat to hold your hips still.|m=ccrunch;log=wr;r=3
+Machine crunch|mc|mcrunch|Seated or lying, with a weight stack.|m=ccrunch;log=wr;r=8;a=ab crunch machine
+Stability ball crunch|bw|ball|The ball lets your trunk stretch back further.|len=L;r=6
+Weighted stability ball crunch|pl|ball|Plate held at your chest or behind your head.|len=L;log=wr;r=5
+Bosu crunch|bw|bosu|Lower back on the dome.|len=L
+Ab mat crunch|bw|abmat|A curved pad under your lower back adds range.|len=L
+Decline crunch|bw|decline|Head lower than your hips.|r=3
+Weighted decline crunch|pl|decline|Plate at your chest.|log=wr;r=4
+Reverse crunch|bw||Curl your hips off the floor toward your ribs.|m=revcrunch;s=hfl;r=6
+Decline reverse crunch|bw|decline|Head up on a decline bench.|m=revcrunch;s=hfl;lv=2;r=4
+Cable reverse crunch|cb||Ankle straps on a low pulley.|m=revcrunch;s=hfl;log=wr;lv=2;r=2
+Oblique crunch|bw||Knees dropped to one side.|p=obl;s=abs;u
+Cross-body crunch|bw||Shoulder toward the opposite knee.|p=abs,obl;s=
+Bicycle crunch|bw||Elbow toward the opposite knee, slowly.|p=abs,obl;s=hfl;m=bicycle;r=4
+Tuck crunch|bw||Knees and shoulders come together.|s=hfl;m=vup
+Toe touch crunch|bw||Legs straight up, reach for your toes.|r=2
+Long-arm crunch|bw||Arms stretched overhead.|
+Dead-stop crunch|bw||Pause flat between reps.|
+Heel tap crunch|bw||Reach side to side for your heels.|p=obl,abs;s=
+Band crunch|bd||Kneel under a high anchor.|m=ccrunch;len=S;r=4
+Suspension trainer crunch|rg||Feet in the straps, pull your knees in.|m=climber;s=hfl,obl;lv=2
+
+@situp|Sit-up|core|abs,hfl|obl|C|situp|M|0|r|1
+> Lie down with your knees bent and feet flat.
+> Curl up until your chest reaches your thighs.
+> Lower under control.
++ Curl your spine first, then bend at the hips
+- Yanking your head forward
+Sit-up|bw||Trains your abs and hip flexors together.|r=3
+Weighted sit-up|pl||Plate at your chest.|log=wr;r=3
+Decline sit-up|bw|decline|Harder the steeper the bench.|lv=2;r=3
+Weighted decline sit-up|pl|decline|Plate or dumbbell at your chest.|log=wr;lv=3;r=2
+Butterfly sit-up|bw||Soles of your feet together.|
+Janda sit-up|bw||Pull your heels back into someone’s hands as you rise.|lv=3
+GHD sit-up|bw|ghd|Big range. Build up very gradually to avoid severe soreness.|lv=3;len=L
+Medicine ball sit-up throw|mb||Throw to a partner or wall at the top.|t=power
+Sit-up with rotation|bw||Turn toward one knee at the top.|p=abs,obl;s=hfl
+Straight-leg sit-up|bw||Legs flat on the floor.|
+Barbell sit-up press|bb||Press a light bar as you sit up.|lv=3;log=wr;s=obl,fde,tri
+Kettlebell sit-up to press|kb||Finish with the bell overhead.|lv=2;log=wr;s=obl,fde,tri
+Anchored slow sit-up|bw||Five seconds up, five seconds down.|
+
+@legraise|Leg raise|core|abs,hfl|obl|C|legraise|M|0|r|2
+> Start with your legs long and your lower back controlled.
+> Lift your legs by curling your pelvis up.
+> Lower slowly, stopping before your back arches.
++ The last part, where your hips curl, is what your abs do
+- Swinging
+- Dropping your legs
+Lying leg raise|bw||Flat on the floor with your hands under your hips.|lv=1;r=4
+Bench leg raise|bw|bench|Hips near the end of a bench for more range.|r=3
+Lying leg raise with hip lift|bw||Finish by lifting your hips straight up.|r=4
+Hanging knee raise|bw|pullup|Curl your knees toward your chest.|m=hleg;r=6
+Hanging leg raise|bw|pullup|Straight legs to at least hip height.|m=hleg;lv=3;r=7
+Weighted hanging knee raise|bw|pullup,pl|Dumbbell between your feet.|m=hleg;lv=3;log=bw;r=3
+Toes to bar|bw|pullup|Touch the bar with your toes.|m=hleg;lv=3;r=3
+Hanging oblique knee raise|bw|pullup|Knees to one side, then the other.|m=hleg;p=obl,abs;s=hfl;r=3
+Hanging windshield wiper|bw|pullup|Legs up, rotate side to side.|m=hleg;p=obl,abs;s=hfl,lat;lv=3
+Captain’s chair knee raise|bw|chair|Forearms on the pads, back supported.|m=hleg;lv=1;r=7;a=roman chair knee raise
+Captain’s chair leg raise|bw|chair|Same station with straight legs.|m=hleg;r=5
+Hanging L-sit|bw|pullup|Hold your legs level.|m=hleg;log=t;lv=3
+Ab strap leg raise|bw|pullup,straps|Slings take grip out of it.|m=hleg;r=2
+Flutter kick|bw||Small alternating kicks just off the floor.|log=t;lv=1
+Scissor kick|bw||Cross your legs over and under.|log=t;lv=1
+Leg raise circles|bw||Draw circles with both feet.|
+Lying windshield wiper|bw||On your back, lower your legs side to side.|p=obl,abs;s=hfl;r=2
+Dragon flag|bw|bench|Lower your whole body as one straight line.|lv=3;r=2
+Tuck dragon flag|bw|bench|Knees tucked for less load.|lv=3
+Decline leg raise|bw|decline|Hold the top of a decline bench.|r=2
+Medicine ball leg raise|bw|mb|Ball between your feet.|
+Partner leg throw|bw||A partner pushes your legs away.|
+Stability ball pass|bw|ball|Pass a ball between your hands and feet.|m=vup;r=2
+
+@plank|Plank|core|abs|obl,ser|I|plank|M|0|t|1
+> Elbows under your shoulders, body in one line.
+> Squeeze your glutes and pull your ribs toward your hips.
+> Breathe and hold.
++ Stop when your hips start to drop
+- Sagging lower back
+- Hips up in the air
+Forearm plank|bw||A hard 20 to 40 seconds beats a loose three minutes.|r=5;a=plank
+High plank|bw||On your hands with straight arms.|m=hplank;r=2
+Knee plank|bw||Knees down for less load.|r=2
+Long-lever plank|bw||Elbows ahead of your shoulders. Much harder.|lv=3;r=4
+RKC plank|bw||Squeeze everything as hard as you can for ten seconds.|lv=2;r=3
+Weighted plank|pl||Plate on your back.|log=wt;lv=2;r=3
+Plank with arm reach|bw||Reach one arm forward without shifting.|log=r;lv=2
+Plank with leg lift|bw||Lift one foot at a time.|log=r
+Plank shoulder tap|bw||Tap your shoulders from a high plank.|m=hplank;log=r;s=obl,ser;r=3
+Plank jack|bw||Jump your feet out and in.|log=t;t=cond
+Plank hip dip|bw||Rotate your hips side to side.|log=r;p=obl,abs
+Body saw|bw|sl|Rock forward and back on sliders.|log=r;lv=2;r=4
+Suspension trainer plank|rg||Feet in the straps.|lv=2;r=2
+Stability ball plank|bw|ball|Forearms on the ball.|lv=2;r=2
+Stir the pot|bw|ball|Draw circles with your forearms on a ball.|log=r;lv=2;r=5
+Bosu plank|bw|bosu|Forearms or hands on the dome.|
+Plank dumbbell drag|db||Drag a dumbbell under you from side to side.|m=hplank;log=r;s=obl,ser;r=3
+Bear plank|bw||Hands and toes, knees just off the floor.|m=bear;r=3;a=bear hold
+Bear crawl|bw||Crawl with your knees low.|m=bear;log=wd;t=cond;s=obl,ser,qua,fde;r=3
+Backward bear crawl|bw||Same thing in reverse.|m=bear;log=wd;t=cond;s=obl,ser,qua,fde
+Bear plank shoulder tap|bw||Knees off the floor, tap your shoulders.|m=bear;log=r;s=obl,ser
+Leopard crawl|bw||Low crawl with a flat back.|m=bear;log=wd;t=cond;lv=2;s=obl,ser,qua,fde
+Inchworm|bw||Walk your hands out to a plank and back.|m=hplank;log=r;s=ser,ham;r=1
+Side plank|bw||Elbow under your shoulder, hips high.|m=sideplank;u;p=obl;s=abs,abd;r=6
+Knee side plank|bw||Knees bent on the floor.|m=sideplank;u;p=obl;s=abs,abd;r=2
+Side plank hip lift|bw||Lower and raise your hips for reps.|m=sideplank;u;p=obl;s=abs,abd;log=r;r=4
+Side plank reach-through|bw||Thread your top arm under your body.|m=sideplank;u;p=obl;s=abs,abd;log=r
+Weighted side plank|db||Dumbbell on your top hip.|m=sideplank;u;p=obl;s=abs,abd;log=wt;lv=2
+Feet-elevated side plank|bw|bench|Feet on a bench.|m=sideplank;u;p=obl;s=abs,abd;lv=2
+Side plank with row|cb||Row a low cable while you hold.|m=sideplank;u;p=obl,ubk;s=abs,lat,bic;log=wr;lv=2
+
+@rollout|Rollout and anti-extension|core|abs|lat,ser,obl|C|rollout|L|0|r|2
+> Start kneeling with your arms straight and hips tucked.
+> Roll forward only as far as you can keep your back from arching.
+> Pull yourself back with your abs and lats.
++ Think of keeping a hollow shape
+- Hips dropping
+- Bending your elbows
+Kneeling ab wheel rollout|bw|wheel|Start facing a wall that stops the wheel.|r=9;a=ab roller
+Standing ab wheel rollout|bw|wheel|From your feet. Very hard.|lv=3;r=2
+Band-assisted rollout|bw|wheel,bd|Band pulls you back.|lv=1;r=3
+Barbell rollout|bb||Loaded bar with round plates.|r=4
+Stability ball rollout|bw|ball|Forearms roll the ball away. The easiest version.|lv=1;r=6
+Suspension trainer fallout|rg||Lean forward with straight arms.|r=5;a=trx fallout
+Ring fallout|rg||Lower rings make it harder.|lv=3
+Slider rollout|bw|sl|Hands on sliders from your knees.|r=4
+Hollow body hold|bw||Lower back pressed down, arms and legs long.|m=hollow;log=t;s=hfl;r=6
+Tuck hollow hold|bw||Knees bent for less load.|m=hollow;log=t;s=hfl;lv=1;r=3
+Hollow rock|bw||Rock without losing the shape.|m=hollow;log=r;s=hfl;r=3
+V-up|bw||Hands and feet meet at the top.|m=vup;log=r;s=hfl;r=4
+Alternating V-up|bw||One leg at a time.|m=vup;log=r;s=hfl,obl;lv=1;r=2
+Weighted V-up|mb||Hold a ball overhead.|m=vup;log=r;s=hfl;lv=3
+Boat hold|bw||Balance on your sit bones with your legs lifted.|m=vsit;log=t;s=hfl;lv=1;r=2
+L-sit|bw|dips|Hips level with straight legs.|m=lsit;log=t;s=hfl,tri;lv=3;r=3
+Tuck L-sit|bw|dips|Knees tucked.|m=lsit;log=t;s=hfl,tri;r=2
+V-sit hold|bw||Legs high with your hands on the floor.|m=lsit;log=t;s=hfl,tri;lv=3
+Dead bug|bw||Opposite arm and leg reach away while your back stays flat.|m=deadbug;log=r;s=hfl;lv=1;r=6
+Weighted dead bug|db||Light dumbbells in your hands.|m=deadbug;log=wr;s=hfl;lv=2;r=3
+Band dead bug|bd||Hold a band anchored behind your head.|m=deadbug;log=r;s=hfl,lat;r=3
+Dead bug ball squeeze|bw|ball|Press a ball between your opposite hand and knee.|m=deadbug;log=r;s=hfl;lv=1
+Bird dog|bw||Opposite arm and leg reach out from all fours.|m=birddog;log=r;p=lbk,glu;s=abs,obl,sde;lv=1;r=4
+Bird dog row|db|bench|Knee and hand on a bench, row with the other arm.|m=birddog;log=wr;p=lbk,glu,lat;s=abs,obl,bic;u
+Bird dog hold|bw||Hold for ten seconds each side.|m=birddog;log=t;p=lbk,glu;s=abs,obl;lv=1
+Stomach vacuum|bw||Breathe out and draw your belly in.|m=stand;log=t;s=;lv=1
+Front plank to pike|bw|sl|Slide your feet in and lift your hips.|m=hplank;s=hfl,ser
+Suspension trainer pike|rg||Feet in the straps, hips to the ceiling.|m=pike;s=hfl,ser;lv=3
+Stability ball pike|bw|ball|Shins on the ball, hips high.|m=pike;s=hfl,ser;lv=3;r=3
+Stability ball knee tuck|bw|ball|Pull the ball toward your chest.|m=climber;s=hfl,ser;r=4
+Slider knee tuck|bw|sl|From a high plank.|m=climber;s=hfl,ser;r=3
+McGill curl-up|bw||One knee bent, hands under your lower back, lift your head and shoulders slightly.|m=crunch;s=obl;lv=1;r=2
+
+@rotation|Rotation and side bend|core|obl|abs|C|twist|M|0|wr|1
+> Set your feet and brace.
+> Turn or bend through your trunk while your hips stay controlled.
+> Return slowly.
++ Move your chest and hands together
+- Using only your arms
+Russian twist|pl||Seated, lean back, turn side to side.|r=4
+Medicine ball Russian twist|mb||Tap the ball beside your hips.|r=2
+Bodyweight Russian twist|bw||Hands together, feet down or up.|log=r;r=2
+Decline Russian twist|pl|decline|Harder on a slope.|lv=2
+Barbell Russian twist|lm||Standing, swing the bar end side to side.|m=chop;lv=2;r=3;a=landmine rotation,landmine 180
+Half-kneeling landmine rotation|lm||One knee down for stricter hips.|m=chop;lv=2
+Machine torso rotation|mc|mtwist|Seated twist against a stack. Start light.|r=5
+High-to-low cable chop|cb||Pull from high on one side to low on the other.|m=chop;u;r=7;a=woodchop
+Low-to-high cable lift|cb||Pull from low to high.|m=chop;u;r=5;a=reverse woodchop
+Horizontal cable rotation|cb||Straight arms, pulley at chest height.|m=chop;u;r=4
+Half-kneeling cable chop|cb||Inside knee up, resist with your hips.|m=chop;u;r=4
+Half-kneeling cable lift|cb||Pull from low to high with one knee down.|m=chop;u;r=3
+Band chop|bd||Anchor high or low.|m=chop;u;len=S;r=4
+Dumbbell chop|db||Swing one dumbbell across your body.|m=chop;u
+Medicine ball chop|mb||Controlled version with a ball.|m=chop;u;log=wr
+Pallof press|cb||Press the handle out and do not let it turn you.|m=pallof;u;r=8;a=anti-rotation press
+Band Pallof press|bd||Anchor at chest height.|m=pallof;u;len=S;r=7
+Half-kneeling Pallof press|cb||One knee down.|m=pallof;u;r=4
+Pallof hold|cb||Hold with your arms straight.|m=pallof;u;log=wt;r=3
+Overhead Pallof press|cb||Press up instead of out.|m=pallof;lv=2;p=abs,obl;s=
+Pallof march|cb||March on the spot while you resist the pull.|m=pallof;u;lv=2;s=abs,hfl
+Dumbbell side bend|db||One dumbbell, bend toward it and come back up.|m=sidebend;u;r=6
+Cable side bend|cb||Low pulley beside you.|m=sidebend;u;r=6
+Barbell side bend|bb||Light bar on your shoulders.|m=sidebend
+Plate side bend|pl||Plate at your side.|m=sidebend;u;r=2
+45-degree side bend|bw|hyper|Sideways on a back extension bench.|m=sidebend;u;log=bw;lv=2;r=5
+Overhead side bend|kb||Bell overhead while you lean away.|m=sidebend;u;lv=2
+Kettlebell windmill|kb||Bell overhead, hinge to the side and reach for your foot.|m=windmill;u;lv=2;s=abs,sde,glu,ham;r=2
+Bottom-arm windmill|kb||Bell in the lower hand. Easier to learn.|m=windmill;u;s=abs,glu,ham
+Around the world|kb||Pass a bell around your waist.|m=halo;s=abs,for
+Seated trunk rotation|bw||Broomstick across your shoulders. A gentle warm-up.|log=r
+Barbell trunk twist|bb||Light bar on your back, slow turns.|lv=2
+
+@climber|Dynamic core|cond|abs,hfl|ser,fde,qua|C|climber|M|0|t|1
+> Start in a high plank.
+> Drive one knee toward your chest, then switch.
+> Keep your hips low.
++ Go slowly for control or fast for conditioning
+- Bouncing your hips
+Mountain climber|bw||A plank with a running motion.|r=4
+Slow mountain climber|bw||Three seconds per knee.|log=r;t=core;r=3
+Cross-body mountain climber|bw||Knee toward the opposite elbow.|s=obl,ser,fde
+Slider mountain climber|bw|sl|Feet stay on the floor.|
+Spider climber|bw||Knee to the outside of your elbow.|s=obl,ser,add
+Suspension trainer mountain climber|rg||Feet in the straps.|lv=2

@@ -1,0 +1,266 @@
+# @id|name|pattern|primary|secondary|C or I|motion|stretch|spine|log|level
+# > step   + cue   - mistake   then: Name|equipment|needs|note|options
+@bench|Flat press|hpush|mch|fde,tri,uch|C|bench|M|0|wr|1
+> Lie with your eyes under the weight, feet flat, shoulder blades pulled back and down.
+> Lower to mid-chest with your forearms vertical.
+> Press up and slightly back until your elbows are straight.
++ Keep your upper back tight against the bench
++ Push your feet into the floor
+- Bouncing the weight off your chest
+- Elbows flared straight out to the sides
+- Wrists folded back under the weight
+Barbell bench press|bb|bench,rack|The standard flat press. Set safety pins just below chest height if you train alone.|r=9;a=flat bench,bench press
+Paused bench press|bb|bench,rack|Hold the bar still on your chest for one to two seconds before pressing. Competition style.|lv=2;r=4;a=competition bench press
+Close-grip bench press|bb|bench,rack|Hands about shoulder width. Shifts more of the work to your triceps.|r=5;a=cgbp
+Wide-grip bench press|bb|bench,rack|Hands well outside shoulder width. Shorter range and more chest, less triceps.|lv=2
+Reverse-grip bench press|bb|bench,rack|Palms face you. Use a spotter or safeties because the grip is less secure.|lv=3;s=fde,tri,uch;a=underhand bench press
+Spoto press|bb|bench,rack|Stop the bar about 2 cm above your chest, hold, then press.|lv=3
+Larsen press|bb|bench,rack|Legs held straight just off the floor, so there is no leg drive.|lv=3
+Feet-up bench press|bb|bench,rack|Feet on the bench or in the air. Removes leg drive and most of the arch.|lv=2
+Board press|bb|bench,rack|Lower to one to three boards on your chest to train the top half.|lv=3;len=S
+Barbell floor press|bb|rack|Upper arms touch the floor to end each rep, which shortens the range.|m=floorp;len=S;r=3
+Pin press|bb|bench,rack|Press from a dead stop off the rack pins.|lv=3;a=dead bench press,bottom-up bench press
+Isometric pin bench press|bb|bench,rack|Push an empty or loaded bar against fixed pins for a few hard seconds.|lv=3;log=wt
+Tempo bench press|bb|bench,rack|Lower for three to five seconds. Use less weight than usual.|lv=2
+One-and-a-half rep bench press|bb|bench,rack|Down, half way up, down again, then all the way up. That is one rep.|lv=2
+Speed bench press|bb|bench,rack|Light weight moved as fast as possible for sets of two or three.|lv=3;a=dynamic effort bench
+Eccentric bench press|bb|bench,rack|Lower more than you can press and have spotters help it back up.|lv=3;a=negative bench press
+Bench press with chains|bb|bench,rack,chains|Chains lift off the floor as you press, so the top gets heavier.|lv=3
+Banded bench press|bb|bench,rack,bd|Bands pull down harder near lockout.|lv=3
+Reverse-band bench press|bb|bench,rack,bd|Bands hung from the rack take weight off the bottom.|lv=3
+Slingshot bench press|bb|bench,rack,sling|An elastic sleeve helps at the bottom, so you can overload the top.|lv=3
+Buffalo bar bench press|bb|bench,rack,cambered|The curved bar lets your hands sink slightly deeper and is kinder to some shoulders.|lv=2;a=duffalo bar bench press
+Cambered bar bench press|bb|bench,rack,cambered|A deep camber adds several centimeters of range. Start light.|lv=3;len=L
+Swiss bar bench press|bb|bench,rack,swiss|Neutral or angled handles ease the strain on shoulders and wrists.|r=3;a=football bar bench press,multi-grip bar bench press
+Swiss bar floor press|bb|rack,swiss|Neutral grip with the range stopped by the floor.|m=floorp;len=S
+Axle bench press|bb|bench,rack,axle|The thick bar makes your grip and forearms work harder.|lv=2;s=fde,tri,uch,for;a=fat bar bench press
+Bamboo bar bench press|bb|bench,rack,bamboo|Weights hang from bands on a flexible bar, so you spend the set steadying it.|lv=3;a=earthquake bar bench press
+Guillotine press|bb|bench,rack|Lower to the upper chest with flared elbows. Keep it light and stay clear of your neck.|lv=3;p=uch,mch;s=fde,tri;a=neck press
+Dumbbell bench press|db|bench|Lets each arm move freely and go a little deeper than a bar.|r=8;len=L
+Neutral-grip dumbbell bench press|db|bench|Palms face each other with elbows closer to your sides.|r=5
+Single-arm dumbbell bench press|db|bench|One side at a time. Your trunk has to stop you rolling off.|u;s=fde,tri,uch,obl;lv=2;a=one-arm dumbbell bench press
+Alternating dumbbell bench press|db|bench|Hold one dumbbell at the top while the other works.|lv=2
+Rotating dumbbell bench press|db|bench|Start with palms facing in and turn them forward as you press.|lv=2;a=twisting dumbbell press
+Dumbbell floor press|db||No bench needed. Your upper arms rest on the floor at the bottom.|m=floorp;len=S;r=4
+Single-arm dumbbell floor press|db||One-sided floor press. Press your free arm into the floor for balance.|m=floorp;len=S;u
+Dumbbell squeeze press|db|bench|Press the dumbbells together the whole time.|a=hex press,champagne press,crush press
+Stability ball dumbbell press|db|ball|Shoulders on a ball. Expect to use less weight than on a bench.|lv=2;s=fde,tri,uch,abs,glu
+Kettlebell bench press|kb|bench|The bells sit against your forearms and pull your wrists back, so keep them straight.|lv=2
+Kettlebell floor press|kb||A simple press when all you have is a kettlebell.|m=floorp;len=S
+Single-arm kettlebell floor press|kb||Roll to one side to pick it up and put it down safely.|m=floorp;len=S;u
+Bottoms-up kettlebell floor press|kb||Bell upside down. A light grip and shoulder control drill.|m=floorp;len=S;u;lv=3;s=fde,tri,for,rot
+Trap bar floor press|tb||Neutral grip and a stable path. Get help with the first and last rep.|m=floorp;len=S;lv=2
+Landmine floor press|lm||Lie beside the bar end and press it in an arc with one arm.|m=floorp;len=S;u;lv=2
+Sandbag floor press|sb||An awkward load that shifts as you press.|m=floorp;len=S
+Smith machine bench press|sm|bench|Fixed path, no balance needed, easy to take close to failure.|r=6
+Smith machine close-grip bench press|sm|bench|Hands at shoulder width on a fixed path.|r=3
+Smith machine reverse-grip bench press|sm|bench|The fixed path makes an underhand grip less risky than with a free bar.|lv=2
+Cable bench press|cb|bench|Set a bench between two low pulleys. The pull stays on your chest at the top.|lv=2;r=3
+Band bench press|bd|bench|Wrap the band under the bench. Hardest at lockout.|len=S;r=2
+Band floor press|bd||Band around your back, pinned by your body.|m=floorp;len=S
+
+@incline|Incline press|hpush|uch,mch|fde,tri|C|incline|M|0|wr|1
+> Set the bench to 30 to 45 degrees and plant your feet.
+> Lower the weight to your upper chest, just below the collarbones.
+> Press up until your elbows are straight.
++ Keep your shoulder blades pulled down
++ Let your forearms stay vertical
+- Setting the bench so steep it becomes a shoulder press
+- Lifting your hips off the seat
+Incline barbell bench press|bb|incline,rack|A 30 to 45 degree bench moves more of the work to the upper chest.|r=8;a=incline bench
+Low-incline barbell bench press|bb|incline,rack|One notch up, about 15 to 25 degrees. Feels close to flat with more upper chest.|r=5
+Paused incline bench press|bb|incline,rack|Stop for a full second on your upper chest.|lv=2
+Close-grip incline bench press|bb|incline,rack|Shoulder-width hands. More triceps.|lv=2
+Reverse-grip incline bench press|bb|incline,rack|Palms toward you with elbows tucked. Use safeties.|lv=3
+Incline pin press|bb|incline,rack|Start every rep from a dead stop on the pins.|lv=3
+Swiss bar incline press|bb|incline,rack,swiss|Neutral handles on an incline for easier shoulders.|r=3
+High-incline barbell press|bb|incline,rack|About 60 degrees. Halfway between a chest and a shoulder press.|p=fde,uch;s=tri,sde,mch;lv=2
+Incline dumbbell press|db|incline|Free path and a deeper stretch than a bar.|r=9;len=L
+Low-incline dumbbell press|db|incline|Bench one notch up from flat.|r=6;len=L
+Neutral-grip incline dumbbell press|db|incline|Palms face each other. Often comfortable when shoulders complain.|r=4
+Single-arm incline dumbbell press|db|incline|Brace hard so you do not twist off the bench.|u;lv=2;s=fde,tri,obl
+Alternating incline dumbbell press|db|incline|One arm holds at the top while the other presses.|lv=2
+Incline dumbbell squeeze press|db|incline|Dumbbells touch from start to finish.|lv=2;a=incline hex press
+High-incline dumbbell press|db|incline|Bench near 60 degrees for front delts and upper chest.|p=fde,uch;s=tri,sde,mch
+Incline kettlebell press|kb|incline|Bells rest on the back of your forearms.|lv=2
+Incline Smith machine press|sm|incline|Fixed path. Line the bar up with your upper chest first.|r=7
+High-incline Smith machine press|sm|incline|Steep bench on a fixed path. Front delts share the work.|p=fde,uch;s=tri,sde,mch
+Incline cable press|cb|incline|Bench between two low pulleys, handles meet at the top.|r=4
+Incline band press|bd|incline|Band anchored under the bench.|len=S
+Machine incline press|mc|mincline|Plate-loaded or stack version with a fixed arc.|r=7;a=incline chest press machine
+Single-arm machine incline press|mc|mincline|One side at a time on an independent-arm machine.|u;r=2
+
+@decline|Decline press|hpush|mch|tri,fde|C|decline|M|0|wr|2
+> Hook your legs under the pads and lie back.
+> Lower to your lower chest.
+> Press straight up over your shoulders.
++ Have a spotter hand you the weight
+- Lowering toward your neck
+- Staying head-down between sets
+Decline barbell bench press|bb|decline,rack|A slight downhill angle shortens the range and lets most people lift a little more.|r=3;a=decline bench
+Close-grip decline bench press|bb|decline,rack|Narrow hands put more on your triceps.|lv=3
+Decline dumbbell press|db|decline|Get help picking the dumbbells up and setting them down.|r=2
+Neutral-grip decline dumbbell press|db|decline|Palms face each other through the whole press.|lv=2
+Decline Smith machine press|sm|decline|Fixed path, so there is less to balance while head-down.|r=2
+Machine decline press|mc|mdecline|Seated machine that pushes down and forward. No need to hang upside down.|m=mpress;r=4;lv=1
+
+@cpress|Chest press, seated or standing|hpush|mch|fde,tri,uch|C|mpress|M|0|wr|1
+> Set the handles level with mid-chest.
+> Press forward until your elbows are straight.
+> Return slowly until you feel your chest stretch.
++ Keep your shoulder blades against the pad
++ Stop just short of the stack touching down
+- Shrugging your shoulders toward your ears
+- Cutting the stretch short
+Machine chest press|mc|mchest|Stable and simple. A safe choice for hard sets without a spotter.|r=8
+Neutral-grip machine chest press|mc|mchest|Use the vertical handles to keep your elbows closer in.|r=3
+Wide-grip machine chest press|mc|mchest|Outer handles for more chest and less triceps.|
+Single-arm machine chest press|mc|mchest|One arm at a time. Sit square and do not twist.|u;r=2
+Plate-loaded converging chest press|mc|mchest|The handles travel inward as you press.|r=6;a=hammer strength chest press,iso-lateral chest press
+Machine press with feet up|mc|mchest|Lift your feet to stop your legs helping.|lv=2
+Standing cable chest press|cb||Staggered stance, press forward from both pulleys. Your trunk works to hold you still.|m=cpress;r=5;s=fde,tri,uch,abs
+Seated cable chest press|cb|bench|A bench with a back pad lets you use more weight than standing.|r=4
+Single-arm standing cable press|cb||Resist the pull that tries to turn you.|m=cpress;u;s=fde,tri,uch,obl
+Half-kneeling single-arm cable press|cb||Back knee down. Harder to cheat with your hips.|m=cpress;u;s=fde,tri,uch,obl
+Incline standing cable press|cb||Pulleys low, press up and forward.|m=cpress;p=uch,mch;s=fde,tri
+Decline standing cable press|cb||Pulleys high, press down and forward.|m=cpress;s=tri,fde
+Standing band chest press|bd||Anchor the band behind you at chest height.|m=cpress;len=S;r=4
+Single-arm band chest press|bd||One-sided and easy to scale by stepping forward.|m=cpress;len=S;u
+Plate squeeze press|pl||Press two light plates together and push them away from your chest.|m=cpress;len=S;a=svend press
+
+@pushup|Push-up|hpush|mch|fde,tri,uch,abs,ser|C|pushup|M|0|bw|1
+> Hands just outside your shoulders, body straight from head to heels.
+> Lower until your chest is just off the floor.
+> Push the floor away until your elbows are straight.
++ Squeeze your glutes so your hips stay level
++ Elbows about 45 degrees from your sides
+- Hips sagging or piking up
+- Half reps
+Push-up|bw||Around two thirds of your body weight, no equipment.|r=6;a=press-up
+Knee push-up|bw||Knees on the floor for less load. Keep a straight line from knees to head.|m=kpushup;log=r;r=3
+Incline push-up|bw|box|Hands on a bench or box. The higher your hands, the easier it gets.|m=ipushup;log=r;r=4;a=elevated push-up
+Wall push-up|bw||The easiest starting point. Step your feet back to make it harder.|m=wpushup;log=r;r=2
+Decline push-up|bw|box|Feet on a bench. More load and more upper chest.|m=dpushup;p=uch,mch;s=fde,tri,abs,ser;r=5;a=feet-elevated push-up
+Weighted push-up|bw|pl|Plate on your upper back or a weight vest.|r=6;lv=2
+Banded push-up|bw|bd|Band across your upper back. Hardest at the top.|r=5;lv=2
+Deficit push-up|bw|box|Hands on handles, plates or blocks so your chest drops below them.|len=L;r=6;lv=2;a=handle push-up,parallette push-up
+Wide push-up|bw||Hands well outside your shoulders. More chest, less triceps.|r=2
+Close-grip push-up|bw||Hands under your shoulders with elbows brushing your ribs.|r=3;a=narrow push-up
+Diamond push-up|bw||Thumbs and index fingers touch under your chest. Heavy on triceps.|p=tri,mch;s=fde,abs;r=4;lv=2;a=triangle push-up
+Hand-release push-up|bw||Lie down and lift your hands each rep so every rep is full depth.|r=2
+Paused push-up|bw||Hold just above the floor for two seconds.|r=2
+Tempo push-up|bw||Three to five seconds down. Makes easy reps hard again.|r=2
+Eccentric push-up|bw||Lower slowly, then use your knees to get back up. Builds toward a full push-up.|a=negative push-up;r=2
+One-and-a-half rep push-up|bw||Down, half way up, down, then up.|lv=2
+Isometric push-up hold|bw||Hold at the bottom or halfway.|log=t
+Staggered push-up|bw||One hand forward, one back. Swap each set.|lv=2
+Archer push-up|bw||Shift to one arm while the other stays straight.|u;lv=3;r=2
+Typewriter push-up|bw||Stay low and travel from one hand to the other.|lv=3
+One-arm push-up|bw||Feet wide, body square to the floor.|u;lv=3;s=fde,tri,uch,abs,obl,ser
+Single-leg push-up|bw||One foot off the floor. Your trunk works harder.|lv=2
+Pseudo planche push-up|bw||Hands beside your waist, lean forward. Big load on the front delts.|lv=3;p=mch,fde;s=tri,uch,abs,ser
+Planche push-up|bw||Feet off the floor for the whole rep. Years of practice for most people.|lv=3;p=fde,mch;s=tri,uch,abs,ser
+Clap push-up|bw||Push hard enough to leave the floor and clap.|lv=3;t=plyo;a=plyometric push-up
+Explosive push-up|bw||Hands leave the floor without the clap.|lv=2;t=plyo
+Depth push-up|bw|box|Drop from two low blocks and push straight back up.|lv=3;t=plyo
+Superman push-up|bw||Hands and feet leave the floor and stretch out in mid-air.|lv=3;t=plyo
+Spiderman push-up|bw||Bring one knee to your elbow as you lower.|lv=2;s=fde,tri,uch,abs,obl,ser
+T push-up|bw||Turn and reach one arm to the ceiling at the top.|s=fde,tri,uch,obl,ser;a=rotational push-up
+Shoulder-tap push-up|bw||Tap the opposite shoulder at the top without swaying.|s=fde,tri,uch,obl,ser
+Dive-bomber push-up|bw||Swoop down and forward, then reverse the same path.|lv=2;p=mch,fde;s=tri,uch,ser
+Hindu push-up|bw||Swoop forward into an arch, then push your hips straight back up.|lv=2;p=mch,fde;s=tri,uch,ser
+Knuckle push-up|bw||Fists on the floor keep your wrists straight.|lv=2
+Fingertip push-up|bw||Builds finger and forearm strength. Start on your knees.|lv=3;s=fde,tri,uch,abs,for
+Reverse-hands push-up|bw||Fingers point to your feet, hands near your ribs.|lv=3;p=mch,fde;s=tri,bic
+Long-lever push-up|bw||Hands out in front of your head. Very hard on the abs.|lv=3;p=abs,mch;s=fde,tri,ser
+Medicine ball push-up|bw|mb|Both hands on one ball. Narrow and unstable.|lv=2;p=tri,mch;s=fde,abs
+Alternating medicine ball push-up|bw|mb|One hand on the ball, then switch.|lv=2
+Stability ball push-up|bw|ball|Hands on the ball. Go slowly and keep the ball still.|lv=2
+Feet-on-ball push-up|bw|ball|Shins or toes on the ball, hands on the floor.|lv=2;m=dpushup
+Bosu push-up|bw|bosu|Hold the rim with the flat side up.|lv=2
+Ring push-up|rg||Handles move freely, so you have to hold them in place.|r=4;lv=2;log=bw
+Rings-turned-out push-up|rg||Turn palms forward at the top of each rep.|lv=3;log=bw;a=rto push-up
+Ring archer push-up|rg||One arm presses while the other slides out straight.|lv=3;log=bw;u
+Suspension trainer push-up|rg||Step your feet back to make it harder, forward to make it easier.|r=3;log=bw;a=trx push-up
+Slider push-up|bw|sl|One hand slides out as you lower.|lv=2;u
+Smith bar push-up|bw|sm|Hands on a fixed bar. Lower the bar a notch each time it gets easy.|m=ipushup;log=r;r=2
+Plank to push-up|bw||Forearms to hands and back, one arm at a time.|p=abs,tri;s=mch,fde,ser;log=r;t=core;a=up-down plank
+
+@dip|Dip|vpush|mch,tri|fde,uch|C|dip|L|0|bw|2
+> Start with straight arms and shoulders pushed down.
+> Lower until your upper arms are about level with the floor.
+> Push back up to straight arms.
++ Lean forward for more chest, stay upright for more triceps
++ Go only as deep as your shoulders allow without pain
+- Dropping fast into the bottom
+- Shoulders creeping up to your ears
+Parallel bar dip|bw|dips|A heavy press with only your body weight.|r=7;a=dip,bar dip
+Chest dip|bw|dips|Lean your trunk forward and let your elbows drift out.|r=5
+Triceps dip|bw|dips|Stay upright with elbows close.|p=tri,mch;r=5
+Weighted dip|bw|dips,pl|Add a belt and plate, or hold a dumbbell between your feet.|r=7;lv=3
+Band-assisted dip|bw|dips,bd|Kneel or stand in a band looped over the bars.|r=3;lv=1;log=r
+Machine-assisted dip|mc|assist|The machine takes off part of your body weight.|r=5;lv=1;log=as;a=assisted dip
+Eccentric dip|bw|dips|Step up to the top and lower for about five seconds.|r=2;a=negative dip
+Tempo dip|bw|dips|Slow on the way down with a pause at the bottom.|lv=3
+Ring dip|rg||Much harder to steady than bars. Own ten clean bar dips first.|lv=3;log=bw
+Rings-turned-out dip|rg||Palms turned forward at the top.|lv=3;log=bw
+Bulgarian ring dip|rg||Rings stay wide with elbows out.|lv=3;log=bw
+Straight bar dip|bw|pullup|Hands on one bar in front of you. The bar touches your waist at the top.|lv=3
+Korean dip|bw|pullup|The bar is behind you. Needs good shoulder extension.|lv=3
+Russian dip|bw|dips|Roll back onto your forearms at the bottom, then forward and up.|lv=3
+L-sit dip|bw|dips|Hold your legs out straight while you dip.|lv=3;s=fde,uch,abs,hfl
+Dip support hold|bw|dips|Hold the top position with straight arms.|log=t;lv=1
+Ring support hold|rg||Straight arms, rings turned out and still.|log=t;lv=2
+Machine dip|mc|mdip|Seated and stable, so it is easy to push hard.|r=6;lv=1;log=wr;a=seated dip machine
+Bench dip|bw|bench|Hands on a bench behind you. Can irritate the front of the shoulder, so keep it shallow.|m=benchdip;p=tri;s=fde,mch;lv=1;log=r;r=1
+Feet-elevated bench dip|bw|bench|Feet on a second bench for more load.|m=benchdip;p=tri;s=fde,mch;log=r
+Weighted bench dip|bw|bench,pl|Plate across your thighs. Ask someone to place it.|m=benchdip;p=tri;s=fde,mch;log=bw
+
+@fly|Chest fly|hpush|mch|uch,fde|I|fly|L|0|wr|1
+> Start with the weights over your chest and elbows slightly bent.
+> Open your arms wide until you feel your chest stretch.
+> Bring your hands back together in the same arc.
++ Think of hugging a barrel
++ Keep the same elbow bend throughout
+- Turning it into a press
+- Dropping so deep that your shoulders hurt
+Dumbbell fly|db|bench|Hardest at the bottom, almost nothing at the top.|r=6;a=flat fly
+Incline dumbbell fly|db|incline|A 30 degree bench moves the work toward the upper chest.|p=uch,mch;s=fde;r=5
+Decline dumbbell fly|db|decline|Slight downhill angle.|lv=2
+Dumbbell floor fly|db||The floor stops your elbows, so it is easy on shoulders.|len=S
+Dumbbell fly press|db|bench|Lower like a fly, press like a bench press.|lv=2;s=uch,fde,tri
+Kettlebell fly|kb|bench|The bell pulls from below your hand. Go lighter than with dumbbells.|lv=2
+Flat bench cable fly|cb|bench|Cables keep pulling at the top, where dumbbells go slack.|r=6;len=L
+Incline bench cable fly|cb|incline|Upper chest version with constant pull.|p=uch,mch;s=fde;r=6
+Standing cable fly|cb||Pulleys at chest height, one foot forward.|m=cfly;r=8;a=cable chest fly
+High-to-low cable fly|cb||Pulleys above your head, hands meet at your hips.|m=cfly;r=5;a=high cable fly
+Low-to-high cable fly|cb||Pulleys low, hands meet at chin height. More upper chest.|m=cfly;p=uch,mch;s=fde;r=7;a=low cable fly
+Cable crossover|cb||Let your hands cross at the end of each rep.|m=cfly;r=5
+Single-arm cable fly|cb||Lets you reach further across your body.|m=cfly;u;r=3
+Seated cable fly|cb|bench|A back pad stops you leaning into it.|m=cfly;r=5
+Pec deck|mc|pecdeck|Fixed arc and a back pad. Easy to push close to failure.|m=pecdeck;r=9;a=machine fly,butterfly machine
+Single-arm pec deck|mc|pecdeck|Hold the seat with your free hand.|m=pecdeck;u;r=2
+Band fly|bd||Anchor behind you at chest height.|m=cfly;len=S;r=4
+Ring fly|rg||Your whole body weight on nearly straight arms. Start very upright.|m=pushup;lv=3;log=bw
+Suspension trainer fly|rg||Step forward to make it easier.|m=pushup;lv=2;log=r;a=trx fly
+Slider fly|bw|sl|Hands slide out and in from a push-up position.|m=pushup;lv=3;log=r
+Pec deck partials in the stretch|mc|pecdeck|Only the first half of the range, near the stretched position.|m=pecdeck;lv=2
+
+@pullover|Pullover|vpull|lat|mch,tri,ser|I|pullover|L|0|wr|2
+> Hold the weight over your chest with a slight elbow bend.
+> Reach back over your head until you feel a stretch.
+> Pull back in the same arc until it is over your chest.
++ Keep your ribs down
+- Bending and straightening the elbows
+- Arching your lower back to reach further
+Dumbbell pullover|db|bench|Trains chest and lats together.|p=mch,lat;s=tri,ser;r=3
+Cross-bench dumbbell pullover|db|bench|Only your shoulders on the bench, hips low.|p=mch,lat;s=tri,ser
+Barbell pullover|bb|bench|Shoulder-width grip. Start with an empty bar.|p=mch,lat;s=tri,ser
+EZ-bar pullover|ez|bench|Angled grips are easier on the wrists.|p=mch,lat;s=tri,ser
+Pullover and press|ez|bench|One pullover, then one close-grip press.|p=mch,lat,tri;s=fde;c=C
+Kettlebell pullover|kb||Can be done on the floor for a shorter range.|p=mch,lat;s=tri,ser
+Decline dumbbell pullover|db|decline|The slope keeps tension on the lats for longer.|lv=3
+Lying cable pullover|cb|bench|A low pulley behind your head keeps pulling at the top.|r=4
+Band pullover|bd||Lie on the floor with the band anchored behind your head.|len=S;r=2
+Machine pullover|mc|mpullover|Loads the lats without your grip or biceps giving out first.|r=7;lv=1
+Medicine ball pullover|mb||Light and quick. Works as a warm-up.|p=lat,abs;s=mch,tri

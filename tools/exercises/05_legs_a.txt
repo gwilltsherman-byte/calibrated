@@ -1,0 +1,281 @@
+@squat|Squat|squat|qua,glu|add,lbk|C|squat|L|2|wr|2
+> Stand with feet about shoulder width, toes slightly out, and brace your trunk.
+> Sit down between your hips, letting your knees travel over your toes.
+> Go as deep as you can with a flat back, then stand up.
++ Keep the weight over the middle of your feet
++ Knees point the same way as your toes
+- Heels lifting off the floor
+- Hips shooting up before your chest
+- Cutting the depth when the weight gets heavy
+Barbell back squat|bb|rack|Bar on your upper traps. Deeper squats grew glutes and adductors more than half squats in a 2019 trial.|r=9;a=back squat,high-bar squat
+Low-bar back squat|bb|rack|Bar lower on your shoulder blades with more forward lean. Common in powerlifting.|r=7
+Paused back squat|bb|rack|Hold the bottom for two to three seconds.|lv=3;r=3
+Tempo back squat|bb|rack|Three to five seconds down.|
+One-and-a-half rep back squat|bb|rack|Down, half way up, down, then stand.|lv=3
+Box squat|bb|rack,box|Sit back to a box, stay tight, stand up.|m=boxsquat;r=4
+Pin squat|bb|rack|Start from a dead stop on the safety pins.|lv=3;a=anderson squat,dead squat
+Half squat|bb|rack|Stops near 90 degrees at the knee. Fine for quads, less for glutes.|len=M;p=qua;s=glu,lbk
+Quarter squat|bb|rack|Short range with heavy load. A sport-specific accessory.|len=S;p=qua;s=glu,lbk;lv=3
+Wide-stance back squat|bb|rack|Feet well outside your shoulders.|
+Narrow-stance back squat|bb|rack|Feet under your hips.|
+Heel-elevated back squat|bb|rack,box|Plates or a wedge under your heels let you stay upright.|r=4;a=cyclist squat
+Squat with chains|bb|rack,chains|Heavier at the top as the chains lift.|lv=3
+Banded back squat|bb|rack,bd|Bands add tension toward the top.|lv=3
+Reverse-band squat|bb|rack,bd|Bands take weight off the bottom.|lv=3
+Speed squat|bb|rack|Light to moderate weight, fastest possible drive up.|lv=3;a=dynamic effort squat
+Squat walkout hold|bb|rack|Unrack a heavy bar, stand with it, then rerack.|lv=3;log=wt
+Barbell front squat|bb|rack|Bar on the front of your shoulders, elbows high. More upright.|m=fsquat;lv=3;s=add,ubk;r=6
+Cross-arm front squat|bb|rack|Arms folded over the bar when your wrists do not allow a clean grip.|m=fsquat;s=add,ubk;r=2
+Paused front squat|bb|rack|Two seconds in the bottom.|m=fsquat;lv=3;s=add,ubk
+Zombie front squat|bb|rack|Arms straight out, no hands on the bar. Teaches the rack position.|m=fsquat;lv=3;s=add,ubk
+Overhead squat|bb|rack|Bar locked out overhead. Mobility is usually the limit.|m=ohsquat;lv=3;s=add,sde,utr,abs
+Zercher squat|bb|rack|Bar in the crooks of your elbows.|m=gsquat;lv=3;s=add,ubk,bic,abs;r=2
+Safety bar squat|bb|rack,ssb|Handles in front, so your shoulders can relax.|r=7;a=ssb squat
+Safety bar box squat|bb|rack,ssb,box|Sit back to a box with the padded bar.|m=boxsquat
+Hatfield squat|bb|rack,ssb|Safety bar on your back, hands on the rack for balance.|lv=2;r=4;sp=1
+Cambered bar squat|bb|rack,cambered|The low-hanging weight swings, so your trunk works harder.|lv=3
+Buffalo bar squat|bb|rack,cambered|A gentle bend in the bar eases your shoulders.|r=2;a=duffalo bar squat
+Jefferson squat|bb||Straddle the bar and lift with one hand in front and one behind.|m=sumo;lv=3;sp=1;s=add,obl,lbk
+Barbell hack squat|bb||Bar on the floor behind your legs.|m=deadlift;lv=3;s=add,lbk,for
+Smith machine squat|sm||Fixed path. Set your feet slightly in front of the bar.|r=7;lv=1;sp=1
+Feet-forward Smith squat|sm||Feet well in front so your trunk stays vertical.|r=5;lv=1;sp=1;a=smith hack squat
+Smith machine front squat|sm||Upright front squat without the balance.|m=fsquat;r=2;sp=1
+Smith machine box squat|sm|box|Sit to a box on a fixed path.|m=boxsquat;lv=1;sp=1
+Belt squat|mc|beltsquat|Weight hangs from your hips, so your back carries nothing.|r=8;sp=0;s=add;lv=1
+Loaded belt squat on boxes|pl|box|Stand on two boxes with a plate on a dip belt.|r=3;sp=0;s=add
+Landmine squat|lm||Hold the end of the bar at your chest.|m=gsquat;lv=1;sp=1;r=4;s=add,abs
+Landmine hack squat|lm||Lean your back against the end of the bar.|lv=2;sp=1
+Dumbbell squat|db||Dumbbells hang at your sides.|m=dbsquat;lv=1;sp=1;r=5;s=add,for;a=suitcase squat
+Dumbbell front squat|db||Dumbbells rest on your shoulders.|m=fsquat;sp=1;r=4;s=add,abs
+Goblet squat|db||Hold one dumbbell at your chest. A friendly first squat, because the weight helps you balance.|m=gsquat;lv=1;sp=0;r=8;s=add,abs
+Heel-elevated goblet squat|db|box|Heels on a wedge. More knee bend, more quads.|m=gsquat;lv=1;sp=0;r=7;s=add,abs
+Tempo goblet squat|db||Four seconds down makes a light dumbbell feel heavy.|m=gsquat;lv=1;sp=0;r=3;s=add,abs
+Kettlebell goblet squat|kb||Hold the bell by its horns.|m=gsquat;lv=1;sp=0;r=7;s=add,abs
+Double kettlebell front squat|kb||Bells rest on your forearms.|m=fsquat;sp=1;r=5;s=add,abs,ubk
+Single kettlebell rack squat|kb||One bell in the rack position. Resist leaning.|m=fsquat;sp=0;u;s=add,obl
+Kettlebell overhead squat|kb||One bell locked out overhead.|m=ohsquat;lv=3;u;sp=1;s=add,sde,obl
+Sumo squat|db||Wide feet, one dumbbell hanging between your legs.|m=sumo;p=qua,glu,add;s=;lv=1;sp=0;r=4;a=plié squat
+Elevated sumo squat|db|box|Feet on two boxes so the weight can go lower.|m=sumo;p=qua,glu,add;s=;lv=2;sp=0
+Sandbag bear-hug squat|sb||Hug the bag to your chest.|m=gsquat;s=add,ubk,abs;sp=1;r=2
+Sandbag Zercher squat|sb||Bag in the crooks of your elbows.|m=gsquat;s=add,ubk,abs;sp=1
+Sandbag shoulder squat|sb||Bag on one shoulder. Swap sides each set.|u;s=add,obl;sp=1
+Cable goblet squat|cb||Hold a low handle at your chest and sit back.|m=gsquat;lv=1;sp=0;r=3;s=add,abs
+Band squat|bd||Stand on the band with the other end over your shoulders.|lv=1;len=S;sp=0;r=4
+Plate-reach squat|pl||Reach a light plate forward as you sit. A good way to learn depth.|m=gsquat;lv=1;sp=0
+Bodyweight squat|bw||Arms out in front for balance.|m=bwsquat;log=r;lv=1;sp=0;s=add;r=4;a=air squat
+Paused bodyweight squat|bw||Three seconds at the bottom.|m=bwsquat;log=r;lv=1;sp=0;s=add;r=2
+Tempo bodyweight squat|bw||Five seconds down, two up.|m=bwsquat;log=r;lv=1;sp=0;s=add;r=3
+Prisoner squat|bw||Hands behind your head, chest up.|m=bwsquat;log=r;lv=1;sp=0;s=add,ubk
+Weighted vest squat|bw|vest|Body-weight squat with a vest.|m=bwsquat;log=bw;lv=1;sp=1;s=add;r=2
+Hindu squat|bw||Rise onto your toes as you sit, arms swinging.|m=bwsquat;log=r;sp=0;s=add,cal
+Box sit-to-stand|bw|box|Stand up from a box or chair without using your hands.|m=boxsquat;log=r;lv=1;sp=0;s=add;r=3;a=chair squat
+Suspension-assisted squat|rg||Hold the straps and use your arms only as much as needed.|m=bwsquat;log=r;lv=1;sp=0;s=add;r=2
+Stability ball wall squat|bw|ball|Ball between your back and a wall.|m=wallsit;log=r;lv=1;sp=0;s=add
+Wall sit|bw||Thighs level, back flat on a wall.|m=wallsit;log=t;lv=1;sp=0;p=qua;s=glu;r=2
+Weighted wall sit|pl||Plate on your thighs.|m=wallsit;log=wt;lv=1;sp=0;p=qua;s=glu
+Spanish squat|bd|rack|Thick band behind your knees, sit back against it.|m=bwsquat;p=qua;s=glu;log=r;sp=0;lv=2;r=3
+Cossack squat|bw||Sink over one leg while the other stays straight.|m=latlunge;p=qua,add;s=glu;u;log=r;sp=0
+Goblet Cossack squat|db||Hold a light weight at your chest.|m=latlunge;p=qua,add;s=glu;u;sp=0;r=3
+Barbell Cossack squat|bb||Bar on your back.|m=latlunge;p=qua,add;s=glu;u;lv=3
+
+@hacksquat|Machine squat|squat|qua,glu|add|C|hack|L|0|wr|1
+> Set your shoulders and back flat against the pads.
+> Lower until your thighs are past level if your hips allow it.
+> Push the platform away without locking your knees hard.
++ Feet lower on the platform for more quads, higher for more glutes
+- Letting your hips roll off the pad at the bottom
+- Bouncing on the stops
+Hack squat machine|mc|hack|Guided squat with your back supported.|r=9;a=machine hack squat
+Paused hack squat|mc|hack|Two seconds at the bottom.|r=2
+Narrow-stance hack squat|mc|hack|Feet close together near the bottom of the platform.|
+Wide-stance hack squat|mc|hack|Feet wide, toes out.|
+Reverse hack squat|mc|hack|Face the pad for more hip work.|p=glu,qua;s=add,lbk;sp=1
+Single-leg hack squat|mc|hack|Start with an empty sled.|u;lv=3
+Pendulum squat|mc|pendulum|Swings on an arc and stays hard at the bottom.|r=8
+V-squat machine|mc|vsquat|Shoulder pads on a lever arm.|r=6;a=power squat machine
+Leverage squat machine|mc|vsquat|Shoulder yokes on a pivoting arm.|r=2
+Perfect squat machine|mc|vsquat|A lever machine that lets you sit very deep.|
+
+@legpress|Leg press|squat|qua,glu|add|C|legpress|L|0|wr|1
+> Sit with your hips and lower back flat on the pad, feet shoulder width on the platform.
+> Lower until your knees come close to your chest without your hips curling up.
+> Press back up without snapping your knees straight.
++ Push through your whole foot
+- Hands on your knees to help
+- Half reps with too much weight
+45-degree leg press|mc|legpress|A 2025 trial in trained people found similar quad growth from a limited and a full depth.|r=9;a=leg press,sled leg press
+Horizontal leg press|mc|legpress|Seated version, often a weight stack.|r=7;a=seated leg press
+Vertical leg press|mc|legpress|You lie underneath the platform. Use the stops.|lv=3
+Single-leg press|mc|legpress|One foot at a time.|u;r=5
+Wide-stance leg press|mc|legpress|Feet wide, toes out, for more adductors.|p=qua,glu,add;s=
+Narrow-stance leg press|mc|legpress|Feet close together.|
+High-foot leg press|mc|legpress|Feet near the top of the platform for more glutes.|p=glu,qua;r=3
+Low-foot leg press|mc|legpress|Feet near the bottom for more knee bend.|p=qua;s=glu,add;r=2
+Paused leg press|mc|legpress|Two seconds at the bottom.|
+Banded leg press|mc|legpress,bd|Bands make the top harder.|lv=3
+Band leg press|bd||Lie on your back and press a band away with your feet.|len=S;r=2
+
+@split|Split squat|lunge|qua,glu|add,abd|C|split|L|0|wr|1
+> Take a long step so both knees can bend to about 90 degrees.
+> Lower straight down until your back knee nearly touches the floor.
+> Push through your front foot to stand.
++ Keep most of your weight on the front leg
++ A slight forward lean gives your glutes more to do
+- Front heel lifting
+- Pushing off the back foot
+Bodyweight split squat|bw||Learn the balance here first.|u;log=r;r=4
+Dumbbell split squat|db||A dumbbell in each hand.|u;r=7
+Barbell split squat|bb|rack|Bar on your back, feet stay planted.|u;lv=2;sp=1;r=4
+Front-rack split squat|bb|rack|Bar on the front of your shoulders.|u;lv=3;sp=1
+Goblet split squat|db||One dumbbell at your chest.|u;r=4
+Smith machine split squat|sm||The fixed bar removes the balance problem.|u;r=7
+Front-foot-elevated split squat|db|box|Front foot on a low block for extra depth.|u;r=5
+Front-foot-elevated Smith split squat|sm|box|Deep, stable and easy to load.|u;r=5
+Heel-elevated split squat|db|box|Front heel on a wedge for more quads.|u;p=qua;s=glu,add
+Deep knee-forward split squat|bw|box|Let your front knee travel far past your toes. Build up slowly.|u;lv=2;p=qua;s=glu,add;log=bw;a=atg split squat
+Hatfield split squat|bb|rack,ssb|Safety bar on your back, hands on the rack.|u;lv=2;sp=1
+Zercher split squat|bb|rack|Bar in the crooks of your elbows.|u;lv=3;sp=1
+Landmine split squat|lm||Bar end at your chest or in one hand.|u;r=2
+Kettlebell offset split squat|kb||One bell on the side of your back leg.|u;s=add,abd,obl
+Cable split squat|cb||Hold a low handle in the opposite hand.|u;r=2
+Band split squat|bd||Stand on the band with your front foot.|u;len=S;r=3
+Suspension-assisted split squat|rg||Straps help you balance.|u;log=r;r=2
+Split squat hold|bw||Hold with both knees bent.|u;log=t;r=1
+Overhead split squat|db||One dumbbell locked out overhead.|u;lv=3;s=add,abd,sde,obl
+
+@bulgarian|Bulgarian split squat|lunge|qua,glu|add,abd|C|bss|L|0|wr|2
+> Rest the top of your back foot on a bench behind you.
+> Lower until your front thigh is at least level with the floor.
+> Drive up through your front foot.
++ Find your foot position with no weight first
+- Standing too close to the bench
+- Letting your front knee cave in
+Bodyweight Bulgarian split squat|bw|bench|Hard enough on its own for many people.|u;log=r;r=5
+Dumbbell Bulgarian split squat|db|bench|Dumbbells at your sides.|u;r=9;a=rear-foot-elevated split squat
+Barbell Bulgarian split squat|bb|bench,rack|Bar on your back. Set safeties.|u;lv=3;sp=1;r=3
+Smith machine Bulgarian split squat|sm|bench|Balance is taken care of.|u;r=7
+Goblet Bulgarian split squat|db|bench|One dumbbell at your chest.|u;r=3
+Forward-lean Bulgarian split squat|db|bench|Longer step and a forward lean for more glutes.|u;p=glu,qua;r=5
+Single-dumbbell Bulgarian split squat|db|bench|Weight in one hand, hold a rack with the other.|u;r=5
+Deficit Bulgarian split squat|db|bench,box|Front foot on a low block for more depth.|u;lv=3
+Kettlebell rack Bulgarian split squat|kb|bench|Bells at your shoulders.|u;lv=3
+Safety bar Bulgarian split squat|bb|bench,rack,ssb|Hold the rack lightly for balance.|u;lv=3;sp=1
+Suspension trainer Bulgarian split squat|rg||Back foot in a strap.|u;lv=3;log=bw
+Paused Bulgarian split squat|db|bench|Two seconds at the bottom.|u
+Isometric Bulgarian split squat hold|bw|bench|Hold the bottom position.|u;log=t
+
+@lunge|Lunge|lunge|qua,glu|add,abd|C|lunge|L|0|wr|1
+> Step out and lower until both knees are bent to about 90 degrees.
+> Keep your trunk tall or lean slightly forward.
+> Push through your front foot to return or step through.
++ Steps wide enough for balance, like walking on train tracks
+- Slamming your back knee into the floor
+- Very short steps
+Bodyweight walking lunge|bw||Step forward into the next lunge.|u;log=r;r=4
+Dumbbell walking lunge|db||Dumbbells at your sides.|u;r=8
+Barbell walking lunge|bb|rack|Bar on your back. Needs space.|u;lv=3;sp=1;r=2
+Kettlebell walking lunge|kb||Bells at your sides or in the rack position.|u;r=3
+Sandbag walking lunge|sb||Bag on one shoulder or hugged.|u;s=add,abd,obl
+Overhead walking lunge|pl||Plate locked out overhead.|u;lv=3;s=add,abd,sde,abs
+Zercher walking lunge|bb||Bar in the crooks of your elbows.|u;lv=3;sp=1;s=add,abd,bic,abs
+Bodyweight forward lunge|bw||Step forward and push back to the start.|u;log=r;r=2
+Dumbbell forward lunge|db||The front leg has to brake and push back.|u;r=4
+Barbell forward lunge|bb|rack|Bar on your back.|u;lv=3;sp=1
+Bodyweight reverse lunge|bw||Stepping back is easier on the knees and balance.|u;log=r;r=4
+Dumbbell reverse lunge|db||Step back, then drive up through your front foot.|u;r=7
+Barbell reverse lunge|bb|rack|Step back into the lunge from a rack.|u;lv=2;sp=1;r=3
+Smith machine reverse lunge|sm||Fixed bar for balance.|u;r=6
+Goblet reverse lunge|db||One dumbbell at your chest.|u;r=3
+Front-rack reverse lunge|bb|rack|Bar on the front of your shoulders.|u;lv=3;sp=1
+Kettlebell rack reverse lunge|kb||One or two bells at your shoulders.|u;r=3
+Deficit reverse lunge|db|box|Stand on a low block and step back off it.|u;r=4
+Landmine reverse lunge|lm||Bar end in the hand opposite your front foot.|u;r=3
+Cable reverse lunge|cb||A low handle pulls you forward.|u;r=2
+Slider reverse lunge|bw|sl|Slide your back foot instead of stepping.|u;log=r;r=2
+Suspension trainer reverse lunge|rg||Back foot in a strap.|u;log=r
+Reverse lunge with knee drive|bw||Finish by lifting your back knee to hip height.|u;log=r;s=add,abd,hfl
+Bodyweight lateral lunge|bw||Step wide to the side and sit into that hip.|u;log=r;m=latlunge;p=qua,glu,add;s=abd;r=2;a=side lunge
+Dumbbell lateral lunge|db||Dumbbells either side of the working leg.|u;m=latlunge;p=qua,glu,add;s=abd;r=4
+Goblet lateral lunge|kb||One bell at your chest.|u;m=latlunge;p=qua,glu,add;s=abd;r=3
+Barbell lateral lunge|bb|rack|Bar on your back.|u;lv=3;sp=1;m=latlunge;p=qua,glu,add;s=abd
+Landmine lateral lunge|lm||Hold the end of the bar at your chest.|u;m=latlunge;p=qua,glu,add;s=abd
+Cable lateral lunge|cb||A low handle pulls you to the side.|u;m=latlunge;p=qua,glu,add;s=abd
+Slider lateral lunge|bw|sl|Slide one foot out and pull it back in.|u;log=r;m=latlunge;p=qua,add;s=glu
+Bodyweight curtsy lunge|bw||Step back and across behind you.|u;log=r;p=glu,qua;s=abd,add
+Dumbbell curtsy lunge|db||Loaded version. Keep your hips square.|u;p=glu,qua;s=abd,add;r=2
+Smith machine curtsy lunge|sm||Fixed bar for balance.|u;p=glu,qua;s=abd,add
+Clock lunge|bw||Forward, side and back, like numbers on a clock.|u;log=r
+Lunge with rotation|mb||Turn over your front leg.|u;log=r;s=add,abd,obl
+Alternating lunge to press|db||Press overhead as you stand.|u;s=add,abd,fde,tri
+Low lunge pulses|bw||Short pulses at the bottom.|u;log=r
+
+@stepup|Step-up|lunge|qua,glu|add,abd|C|stepup|M|0|wr|1
+> Place your whole foot on the box.
+> Lean slightly forward and stand up using only the top leg.
+> Lower slowly until your back foot touches the floor.
++ Pick a height that puts your thigh about level
+- Jumping off the bottom foot
+- Dropping down fast
+Bodyweight step-up|bw|box|A bench or sturdy step works.|u;log=r;r=4
+Dumbbell step-up|db|box|Dumbbells at your sides.|u;r=6
+Barbell step-up|bb|box,rack|Bar on your back.|u;lv=3;sp=1
+Smith machine step-up|sm|box|Balance is taken care of.|u;r=3
+Kettlebell step-up|kb|box|Bells at your sides or shoulders.|u;r=2
+High box step-up|bw|box|Knee above hip height for more glutes.|u;log=bw;lv=2;p=glu,qua;len=L
+Lateral step-up|bw|box|Stand beside the box.|u;log=bw;r=2
+Crossover step-up|bw|box|Step across your body onto the box.|u;log=bw;p=glu,qua
+Step-up with knee drive|bw|box|Finish on one leg with your other knee high.|u;log=r;s=add,abd,hfl
+Eccentric step-down|bw|box|Lower one heel to the floor over three to five seconds.|u;log=bw;p=qua;s=glu,abd;r=3;a=heel tap
+Heel-raised step-down|bw|box|Working heel raised. Hard on the inner quad.|u;log=bw;p=qua;s=glu;lv=2;a=poliquin step-up,petersen step-up
+Box step-over|db|box|Up one side, down the other.|u;t=cond;s=add,abd,cal
+Banded step-up|bd|box|Band under your foot and over your shoulders.|u;len=S
+Sandbag step-up|sb|box|Bag hugged or on one shoulder.|u;s=add,abd,abs
+Weighted vest step-up|bw|box,vest|Good preparation for hiking.|u;log=bw;s=add,abd,cal
+
+@pistol|Single-leg squat|lunge|qua,glu|add,abd|C|pistol|L|0|bw|3
+> Stand on one leg with the other held off the floor.
+> Sit down slowly under control.
+> Stand up without touching the other foot down.
++ Hold a small weight out in front to help you balance
+- Dropping into the bottom
+- Letting your knee collapse inward
+Pistol squat|bw||Free leg straight out in front.|u;s=add,abd,hfl;r=3
+Assisted pistol squat|rg||Hold straps or a post.|u;lv=2;log=r;r=4
+Box pistol squat|bw|box|Sit to a box on one leg. Lower the box over time.|u;lv=2;r=4;a=single-leg box squat
+Counterbalance pistol squat|pl||Hold a light plate in front.|u
+Elevated pistol squat|bw|box|Stand on a box so your free leg can hang.|u;lv=2
+Shrimp squat|bw||Hold your back foot behind you.|u;p=qua;s=glu,abd;r=2
+Assisted shrimp squat|bw||Hold a wall or strap.|u;p=qua;s=glu,abd;lv=2;log=r
+Skater squat|bw||Back knee taps a pad behind you.|u;lv=2;r=3;p=qua,glu
+Dragon squat|bw||Free leg crosses behind. Very mobile hips needed.|u
+Single-leg wall sit|bw||Wall sit on one leg.|u;log=t;lv=2;m=wallsit;p=qua;s=glu
+Weighted pistol squat|kb||Hold a bell at your chest.|u;log=wr
+Single-leg Smith squat|sm|bench|Sit to a bench on one leg.|u;lv=2;log=wr
+
+@legext|Leg extension|kneeext|qua||I|legext|M|0|wr|1
+> Line your knee up with the machine’s pivot.
+> Straighten your knee fully.
+> Lower slowly until you feel a stretch.
++ Hold the handles to keep your hips down
++ Lean the backrest back to bring in more rectus femoris
+- Kicking the weight up
+- Letting the stack crash
+Leg extension|mc|legext|The rectus femoris grows from this and very little from presses or squats.|r=9;a=knee extension
+Single-leg extension|mc|legext|One leg at a time.|u;r=5
+Reclined leg extension|mc|legext|Backrest tilted back. In a 2025 trial this grew the rectus femoris more than sitting upright.|len=L;r=6
+Leg extension with a squeeze|mc|legext|Hold the top for two seconds.|
+Lengthened partial leg extension|mc|legext|Only the bottom half of the range.|len=L
+Two-up, one-down leg extension|mc|legext|Lift with both legs, lower with one.|lv=3
+Leg extension hold|mc|legext|Hold a fixed angle, often used when knees are sore.|log=wt
+Cable leg extension|cb|bench|Ankle strap on a low pulley behind you.|u;r=2
+Band leg extension|bd|bench|Band around your ankle and the bench leg.|u;len=S;r=3
+Terminal knee extension|bd||Band behind your knee, straighten the last few degrees.|u;len=S;log=r;a=tke
+Ankle-weight leg extension|ot|ankle|Seated on a high bench.|u
+Seated straight-leg hold|bw||Leg straight, squeeze your quad.|u;log=t;s=hfl
+Reverse Nordic curl|bw||Kneel, lean back with a straight body, return.|m=revnordic;log=r;lv=2;len=L;r=6
+Weighted reverse Nordic curl|pl||Plate held at your chest.|m=revnordic;lv=3;len=L
+Band-assisted reverse Nordic curl|bw|bd|Hold a band in front to help you back up.|m=revnordic;log=r;lv=1;len=L;r=3
+Sissy squat|bw||Knees forward, trunk leaning back, heels up.|m=sissy;log=bw;lv=3;len=L;r=3
+Assisted sissy squat|bw||Hold a post with one hand.|m=sissy;log=r;lv=2;len=L;r=3
+Sissy squat bench|bw|sissybench|Pads hold your feet and calves.|m=sissy;log=bw;lv=2;len=L;r=2
+Suspension trainer sissy squat|rg||Straps take some of your weight.|m=sissy;log=r;lv=2;len=L;r=2

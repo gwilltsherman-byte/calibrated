@@ -1,0 +1,234 @@
+@ohp|Overhead press|vpush|fde|sde,tri,uch,utr|C|ohp|M|1|wr|1
+> Start with the weight at your collarbones and forearms vertical.
+> Press straight up, moving your head slightly back to let it pass.
+> Finish with the weight over the middle of your feet.
++ Squeeze your glutes and keep your ribs down
+- Leaning back into a standing incline press
+- Pressing the weight forward around your face
+Standing barbell overhead press|bb|rack|The strict press. Your whole body has to hold still.|r=8;a=ohp,military press,strict press
+Seated barbell overhead press|bb|incline,rack|Back support lets you focus on your shoulders.|m=ohpseat;sp=0;r=6
+Paused overhead press|bb|rack|Start each rep from a dead stop at your collarbones.|lv=2
+Pin overhead press|bb|rack|Press off safety pins at chin or forehead height.|lv=3;len=S
+Behind-the-neck press|bb|rack|Needs very good shoulder mobility. Start with an empty bar.|lv=3;p=fde,sde;s=tri,utr
+Bradford press|bb|rack|Pass the bar front to back just above your head.|lv=3;p=fde,sde;s=tri
+Z press|bb|rack|Sit on the floor with legs straight. No help from your legs or a backrest.|lv=3;m=zpress;s=sde,tri,uch,abs
+Dumbbell Z press|db||Seated on the floor, one dumbbell in each hand.|lv=3;m=zpress;s=sde,tri,uch,abs
+Kettlebell Z press|kb||Floor-seated press with bells in the rack position.|lv=3;m=zpress;s=sde,tri,uch,abs
+Swiss bar overhead press|bb|rack,swiss|Neutral grip for easier wrists and shoulders.|lv=2
+Axle overhead press|bb|rack,axle|Thick bar, as used in strongman.|lv=3
+Log press|sg|log|Clean the log to your chest, then press. A strongman staple.|lv=3;s=sde,tri,uch,utr,glu
+Circus dumbbell press|sg|circusdb|One large dumbbell, driven up with the legs.|lv=3;u;s=sde,tri,obl,glu
+EZ-bar overhead press|ez||Good when a straight bar bothers your wrists.|r=2
+Smith machine overhead press|sm|incline|Seated under a fixed bar.|m=ohpseat;sp=0;r=6
+Standing dumbbell overhead press|db||Each arm finds its own path.|r=7;a=standing shoulder press
+Seated dumbbell shoulder press|db|incline|Bench one notch back from vertical.|m=ohpseat;sp=0;r=9
+Neutral-grip dumbbell shoulder press|db|incline|Palms face each other. Often easier on the joints.|m=ohpseat;sp=0;r=5
+Single-arm dumbbell overhead press|db||Your trunk works to stop you leaning.|u;r=4;s=sde,tri,uch,obl
+Alternating dumbbell overhead press|db||One arm at a time while the other waits at your shoulder.|r=2
+Arnold press|db|incline|Start with palms facing you and turn them out as you press.|m=ohpseat;sp=0;p=fde,sde;s=tri,uch;r=4
+Half-kneeling dumbbell press|db||One knee down. Hard to cheat with your lower back.|u;sp=0;r=3;s=sde,tri,uch,obl
+Tall-kneeling dumbbell press|db||Both knees down, hips straight.|sp=0;s=sde,tri,uch,abs
+Kettlebell overhead press|kb||Bell rests on your forearm, elbow in front of you.|u;r=6;a=kettlebell military press
+Double kettlebell overhead press|kb||Two bells from the rack position.|lv=2;r=3
+Bottoms-up kettlebell press|kb||Bell upside down. Light and very steady.|u;lv=3;s=sde,tri,rot,for
+Half-kneeling kettlebell press|kb||One knee down with a tall trunk.|u;sp=0;r=2;s=sde,tri,uch,obl
+Kettlebell side press|kb||Lean away as you press.|u;lv=3;s=sde,tri,obl;a=bent press
+Kettlebell sots press|kb||Press from the bottom of a squat.|u;lv=3;s=sde,tri,qua,abs
+Machine shoulder press|mc|mshoulder|Stable with nothing to balance.|m=ohpseat;sp=0;r=9
+Single-arm machine shoulder press|mc|mshoulder|Independent arms, one side at a time.|u;m=ohpseat;sp=0;r=2
+Neutral-grip machine shoulder press|mc|mshoulder|Inner handles with palms facing each other.|m=ohpseat;sp=0;r=3
+Cable shoulder press|cb||Seat or stand between two low pulleys.|r=4;sp=0
+Single-arm cable shoulder press|cb||Low pulley beside you.|u;sp=0
+Landmine press|lm||Press the bar end up and forward. Friendly to stiff shoulders.|m=lmpress;u;p=fde,uch;s=tri,ser;r=6;sp=0
+Half-kneeling landmine press|lm||Back knee down, press with the arm on that side.|m=lmpress;u;p=fde,uch;s=tri,ser,obl;r=5;sp=0
+Two-hand landmine press|lm||Both hands on the end of the bar.|m=lmpress;p=fde,uch;s=tri,ser;r=4;sp=0
+Viking press|lm|vikhandle|Both hands on a handle attached to the bar end.|m=lmpress;lv=2
+Band overhead press|bd||Stand on the band and press.|len=S;r=5;sp=0
+Single-arm band overhead press|bd||One foot on the band.|u;len=S;sp=0;r=2
+Sandbag overhead press|sb||Bag resting on your forearms at the start.|lv=2;s=sde,tri,uch,abs
+Plate overhead press|pl||Hold one plate by its edges.|
+Wall press hold|bw||Back against a wall, push your hands up a door frame.|log=t;sp=0;a=isometric overhead press
+Barbell overhead lockout|bb|rack|Only the last few centimeters, with a heavier bar.|lv=3;len=S;p=tri,fde;s=sde,utr
+
+@hspu|Handstand and pike press|vpush|fde|sde,tri,uch,utr|C|hspu|M|0|bw|3
+> Set your hands about shoulder width and spread your fingers.
+> Lower your head toward the floor just in front of your hands.
+> Push back up until your elbows are straight.
++ Head forward of your hands at the bottom, like a tripod
+- Arching your back against the wall
+- Letting your elbows flare
+Pike push-up|bw||Hips high, body in an upside-down V.|m=pike;lv=2;r=6
+Feet-elevated pike push-up|bw|box|Feet on a box for more load.|m=pike;lv=2;r=6
+Deficit pike push-up|bw|box|Hands on blocks so your head can go lower.|m=pike;lv=3;len=L;r=3
+Wall handstand push-up|bw||Heels on the wall. Put a pad under your head.|r=5
+Chest-to-wall handstand push-up|bw||Facing the wall keeps your body straighter.|
+Deficit handstand push-up|bw|box|Hands on blocks for more range.|len=L
+Eccentric handstand push-up|bw||Lower slowly, then kick back up.|r=2;a=negative handstand push-up
+Freestanding handstand push-up|bw||No wall. Balance first, strength second.|
+Kipping handstand push-up|bw||Knee drive helps you up.|t=cond
+Wall handstand hold|bw||Chest or back to the wall.|log=t;lv=2;r=1
+Freestanding handstand|bw||Balance with your fingers.|log=t
+Wall walk|bw||Walk your feet up a wall and your hands toward it.|lv=2;s=sde,tri,abs;log=r
+Handstand walk|bw||Travel on your hands.|log=dt
+Handstand shoulder tap|bw||Shift side to side and tap your shoulder.|s=sde,tri,abs,obl;log=r
+
+@latraise|Lateral raise|raise|sde|utr,fde|I|latraise|M|0|wr|1
+> Stand tall with a slight bend in your elbows.
+> Raise your arms out to the sides until they are about level with your shoulders.
+> Lower slowly.
++ Think about pushing your hands away from you
++ Lead with your elbows
+- Swinging your hips
+- Shrugging the weight up
+Dumbbell lateral raise|db||Hardest near the top. A 2025 trial found it grew the side delts as well as cables.|r=8;a=side raise,lat raise
+Seated dumbbell lateral raise|db|bench|Sitting stops you swinging.|r=5
+Leaning dumbbell lateral raise|db||Hold a rack and lean away to load the lower part of the lift.|u;len=L;r=3
+Lying dumbbell lateral raise|db|incline|On your side against an incline bench. Heavy at the bottom.|u;len=L;r=3
+Incline lateral raise|db|incline|Chest on a steep bench so you cannot swing.|r=4;a=chest-supported lateral raise
+Bent-arm lateral raise|db||Elbows at 90 degrees let you use more weight.|r=2
+Lateral raise partials|db||Heavier dumbbells through the bottom half.|len=L
+One-and-a-half rep lateral raise|db||Up, half down, up, then down.|
+Lateral raise hold|db||Hold your arms level with your shoulders.|log=wt
+Cable lateral raise|cb||Pulley low, one arm at a time.|u;r=9
+Behind-the-back cable lateral raise|cb||The cable runs behind you for a deeper stretch.|u;len=L;r=6
+Crossover cable lateral raise|cb||Both arms at once with the cables crossed.|r=6
+Hip-height cable lateral raise|cb||Pulley set at your hand to match the hardest point of the lift.|u;len=L;r=5
+Leaning cable lateral raise|cb||Hold the frame and lean away.|u;len=L;r=4
+Machine lateral raise|mc|mlateral|Pads push on your upper arms, so your grip does not matter.|r=9
+Single-arm machine lateral raise|mc|mlateral|One side at a time.|u;r=2
+Band lateral raise|bd||Stand on the band.|len=S;r=5
+Kettlebell lateral raise|kb||The bell hangs below your hand. Go light.|
+Plate lateral raise|pl||Hold two small plates.|
+Lateral raise to front raise|db||Up to the side, down, up to the front, down.|p=sde,fde;s=utr
+Full-range lateral raise|db||Continue until your hands meet overhead.|p=sde;s=utr,fde,ser;lv=2
+Lu raise|pl||Straight arms from your sides to overhead with light plates.|p=sde;s=utr,fde,ser;lv=2
+Isometric lateral raise against a wall|bw||Push the back of your hand into a wall.|log=t;u
+
+@frontraise|Front raise|raise|fde|uch,sde|I|frontraise|M|0|wr|1
+> Hold the weight in front of your thighs.
+> Raise it to shoulder height with nearly straight arms.
+> Lower slowly.
++ Keep your trunk still
+- Swinging from your hips
+- Going so heavy that your traps take over
+Dumbbell front raise|db||Pressing already trains the front delts, so many people can skip this one.|r=5
+Alternating dumbbell front raise|db||One arm at a time.|r=3
+Barbell front raise|bb||Overhand grip at shoulder width.|r=2
+EZ-bar front raise|ez||Angled grip for easier wrists.|
+Plate front raise|pl||Both hands on one plate.|r=2;a=bus driver start
+Plate bus driver|pl||Hold a plate out and turn it like a steering wheel.|s=sde,for,uch
+Cable front raise|cb||Pulley behind you, handle between your legs.|r=5;len=L
+Single-arm cable front raise|cb||Constant pull through the whole lift.|u;r=3;len=L
+Incline front raise|db|incline|Lie back on a steep bench. Hard at the bottom.|len=L;r=3
+Prone incline front raise|db|incline|Chest on the bench, raise your arms in front.|p=fde,ubk;s=sde,utr
+Neutral-grip front raise|db||Thumbs up through the lift.|r=2;a=hammer front raise
+Band front raise|bd||Stand on the band.|len=S;r=3
+Kettlebell front raise|kb||Two hands on one handle.|
+Landmine front raise|lm||Raise the bar end in a small arc.|u;lv=2
+Front raise hold|db||Hold at shoulder height.|log=wt
+
+@reardelt|Rear delt fly|hpull|rde|ubk|I|reardelt|M|0|wr|1
+> Hinge forward or lie on a bench with arms hanging.
+> Open your arms wide until they are level with your trunk.
+> Lower slowly.
++ Move from your shoulders and keep your shoulder blades quiet
+- Pulling with bent elbows so it becomes a row
+- Swinging your trunk
+Bent-over dumbbell reverse fly|db||Trunk near horizontal, slight elbow bend.|r=6;a=rear delt fly
+Seated bent-over reverse fly|db|bench|Chest close to your thighs.|r=4
+Chest-supported reverse fly|db|incline|A bench stops you swinging.|r=7
+Reverse pec deck|mc|pecdeck|Sit facing the pad and push the handles back.|m=revpec;r=9;a=rear delt machine
+Single-arm reverse pec deck|mc|pecdeck|Sit side-on to get a longer stretch.|m=revpec;u;len=L;r=3
+Cable reverse fly|cb||Cables crossed at shoulder height, no handles needed.|m=revpec;r=8;a=cable rear delt fly
+Single-arm cable reverse fly|cb||Pull across your body.|m=revpec;u;r=5
+Bent-over cable reverse fly|cb||Pulleys at the floor, trunk horizontal.|r=4
+Lying cable reverse fly|cb|bench|On your back, pull high cables out to the sides.|r=3
+Side-lying rear delt raise|db|bench|Lie on your side and lift across your body.|u;len=L;r=2
+Rear delt row|db|incline|Elbows wide, pull high, stop when your elbows are level with your back.|m=chestrow;s=ubk,bic;r=4
+Barbell rear delt row|bb||Wide grip to the upper chest.|m=bentrow;s=ubk,bic,lbk;lv=2;a=armpit row
+Cable rear delt row|cb||Rope at chest height, elbows wide.|m=facepull;s=ubk,bic;r=3
+Band reverse fly|bd||Anchor in front and open your arms.|m=revpec;len=S;r=5
+Suspension trainer reverse fly|rg||Lean back and open your arms to raise yourself.|log=r;lv=2;m=invrow
+Prone rear delt raise|bw||Face down on the floor, thumbs up, lift your arms.|log=r;m=superman
+Kettlebell reverse fly|kb||Very light bells.|
+
+@uprow|Upright row|raise|sde,utr|fde,bic|C|uprow|M|0|wr|1
+> Hold the weight in front of your thighs, hands about shoulder width or wider.
+> Lift your elbows out and up until they reach shoulder height.
+> Lower slowly.
++ Let your hands stay below your elbows
+- Using a very narrow grip
+- Pulling higher than your shoulders if it pinches
+Dumbbell upright row|db||Each arm moves freely.|r=5
+Barbell upright row|bb||Take a grip wider than your shoulders.|r=2
+Wide-grip barbell upright row|bb||More side delt, less upper trap.|r=2
+EZ-bar upright row|ez||Easier on the wrists.|r=3
+Cable upright row|cb||Constant pull from a low pulley.|r=5
+Rope upright row|cb||Hands can separate at the top.|r=3
+Smith machine upright row|sm||Fixed path. Stand close to the bar.|r=2
+Kettlebell upright row|kb||Two hands on one handle.|
+Band upright row|bd||Stand on the band.|len=S;r=3
+Monkey row|db||Slide dumbbells up your sides to your armpits.|
+Single-arm cable upright row|cb||Low pulley beside you.|u
+
+@yraise|Y, T and W raises|scap|ubk,utr|rde,rot,ser|I|yraise|M|0|wr|1
+> Lie face down on an incline bench or lean forward.
+> Raise your arms in the shape named, thumbs up.
+> Hold for a second, then lower slowly.
++ Start with no weight at all
+- Shrugging hard toward your ears
+Prone Y raise|db|incline|Arms at about 45 degrees overhead. Lower traps.|r=4
+Prone T raise|db|incline|Arms straight out to the sides.|p=ubk,rde;s=rot;r=2
+Prone W raise|db|incline|Bent elbows, squeeze down and back.|p=ubk,rot;s=rde
+Prone I raise|db|incline|Arms straight overhead beside your ears.|
+Floor Y-T-W raise|bw||The whole series face down on the floor.|log=r;m=superman
+Cable Y raise|cb||Low pulleys, raise your arms into a Y.|r=2;p=ubk,sde;s=utr,rde
+Band Y raise|bd||Stand on the band.|len=S;r=3
+Suspension trainer Y raise|rg||Lean back and open your arms into a Y.|log=r;m=facepull
+Wall slide|bw||Slide your forearms up a wall while pushing into it.|p=ser,ubk;s=rot;log=r;m=wallslide
+Foam roller wall slide|fr||Roll the roller up the wall with your forearms.|p=ser;s=rot;log=r;m=wallslide
+Wall angel|bw||Back against a wall, slide your arms up and down.|p=ubk,rot;s=ser;log=r;m=wallslide
+Powell raise|db|incline|Lie on your side and lift a light dumbbell from the floor to vertical.|u;p=rde,ubk;s=rot
+Overhead carry shrug|kb||Bell overhead, shrug gently for reps.|u;p=utr,ser;s=sde;m=ohshrug
+Prone swimmer|bw||Face down, sweep your hands from overhead to your lower back.|p=ubk,rot;s=rde;log=r;m=superman
+
+@cuff|Rotator cuff|scap|rot|rde|I|exrot|M|0|wr|1
+> Tuck a towel between your elbow and side.
+> Rotate your forearm as far as you can without your body turning.
+> Return slowly.
++ Light weight, high reps, full control
+- Letting your elbow drift away from your side
+Cable external rotation|cb||Elbow at your side, rotate outward.|u;r=6
+Cable internal rotation|cb||Elbow at your side, rotate inward.|u;s=mch,lat;r=2
+Band external rotation|bd||Anchor at elbow height.|u;len=S;r=5
+Band internal rotation|bd||Same setup, facing the other way.|u;len=S;s=mch,lat;r=2
+Two-arm band external rotation|bd||Hold a light band and pull your hands apart with elbows tucked.|len=S;r=3
+Side-lying external rotation|db||Lie on your side and lift a light dumbbell from your stomach.|u;r=5
+Seated knee-supported external rotation|db|bench|Elbow resting on your knee.|u;r=4;len=L
+External rotation at 90 degrees|cb||Upper arm level with your shoulder.|u;lv=2;r=3
+Band external rotation at 90 degrees|bd||Upper arm level with your shoulder.|u;len=S;lv=2
+Prone external rotation|db|incline|Upper arm level, lift your hand.|u;lv=2
+Cuban rotation|db||Upright row to 90 degrees, then rotate up.|lv=2;s=rde,sde,utr
+Cuban press|db||Cuban rotation finished with a light press.|lv=2;s=rde,sde,tri
+Empty can raise|db||Thumbs down, raise at a slight angle. Stay light and stop if it pinches.|s=sde
+Full can raise|db||Thumbs up at a slight angle in front of you.|s=sde,fde;r=2;a=scaption raise
+Lying dumbbell internal rotation|db||On your side with the bottom arm working.|u;s=mch
+Kettlebell arm bar|kb||Lie down, bell locked out, roll slowly to your side.|u;log=wt;m=tgu;lv=2;s=ser,obl
+Kettlebell halo|kb||Circle a light bell around your head.|s=sde,abs;m=halo
+Isometric external rotation|bw||Push the back of your hand into a door frame.|u;log=t
+
+@serratus|Serratus and shoulder blade control|scap|ser|ubk|I|pushup|M|0|wr|1
+> Keep your elbows straight the whole time.
+> Push the weight or floor away by moving your shoulder blades around your ribs.
+> Let them come back together slowly.
++ The movement is only a few centimeters
+- Bending your elbows
+Scapular push-up|bw||A push-up position where only your shoulder blades move.|log=r;r=5
+Push-up plus|bw||Push an extra few centimeters at the top of a push-up.|log=r;s=mch,fde,tri;c=C
+Kneeling scapular push-up|bw||Easier version from your knees.|log=r;m=kpushup;r=2
+Forearm scapular push-up|bw||From a forearm plank.|log=r;m=plank
+Dumbbell serratus punch|db|bench|Lie down, arm straight, reach for the ceiling.|m=bench;r=3
+Cable serratus punch|cb||Standing, reach the handle forward.|u;m=cpress;r=4
+Band serratus punch|bd||Anchor behind you and reach forward.|u;m=cpress;len=S;r=3
+Scapular dip|bw|dips|Straight arms, sink and lift between the bars.|m=dip;log=r;p=ser,lat;s=ubk
+Bear hug cable press|cb||Hug the cables forward until your hands touch.|m=cfly;s=mch,fde
