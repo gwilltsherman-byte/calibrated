@@ -1,0 +1,33 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>Offline test</title><style>body{font:14px/1.5 Helvetica;margin:16px}iframe{width:360px;height:300px;border:1px solid #999}.bad{color:#b00;font-weight:700}</style></head><body><ol id="out"></ol><div id="f"></div>
+<script>
+/* Opens the app the way a visitor would, while tools/serve.py plays a dead, slow or broken connection and publishes new versions. */
+const sleep = ms => new Promise(r => setTimeout(r, ms)), net = q => fetch('/net?' + q), R = window.result = { ok: 0, bad: 0, done: false, list: [] };
+const ok = (c, m, x) => { R[c ? 'ok' : 'bad']++; const li = document.createElement('li'); li.textContent = m + (c || x === undefined ? '' : ' ' + JSON.stringify(x)); if (!c) { li.className = 'bad'; R.list.push(li.textContent); } out.append(li); };
+const until = async (f, ms) => { const t = Date.now(); while (Date.now() - t < ms) { const v = await f(); if (v) return v; await sleep(40); } return null; };
+const sets = async () => { const l = []; for (const k of (await caches.keys()).filter(k => k.startsWith('calibrated-')).sort()) if (await caches.match(location.origin + '/calibrated/?complete', { cacheName: k })) l.push(k); return l; };
+const visit = async (path = '') => {
+  f.replaceChildren(); const fr = document.createElement('iframe'), t = Date.now(); fr.src = '/calibrated/' + path; f.append(fr);
+  const w = await until(() => { try { const w = fr.contentWindow; return w.App && w.App.ready && w.D.lib && w; } catch (e) { return null; } }, 15000); if (!w) return { ms: -1, v: [] };
+  const ms = Date.now() - t; await w.document.fonts.ready; const seen = [...(w.seen || [])]; return { w, ms, v: [...new Set(seen)], n: seen.length, lib: w.D.lib.length, font: w.document.fonts.check('800 20px Archivo') && [...w.document.fonts].some(x => x.status === 'loaded') };
+};
+const clean = async () => { f.replaceChildren(); const r = await navigator.serviceWorker.getRegistration('/calibrated/'); if (r && r.scope.endsWith('/calibrated/')) await r.unregister(); for (const k of await caches.keys()) if (k.startsWith('calibrated-') || k === 'another-app-1') await caches.delete(k); };
+(async () => {
+  try {
+    await net('v=1'); await clean(); await caches.open('another-app-1'); let a = await visit(); const files = a.n;
+    ok(a.lib > 1600 && String(a.v) === '1', 'first visit opens the app', a.v); const one = await until(async () => { const s = await sets(); return s.length ? s : null; }, 10000); ok(one, 'the files are saved after the first visit');
+    await until(async () => { const r = await navigator.serviceWorker.getRegistration('/calibrated/'); return r && r.active; }, 5000);
+    await net('off=1'); a = await visit(); ok(a.lib > 1600 && a.n === files && String(a.v) === '1', 'opens with no connection', a); ok(a.font, 'keeps its own font with no connection'); ok(a.ms < 3000, 'does so quickly', a.ms);
+    a = await visit('index.html?from=somewhere#exercises'); ok(a.lib > 1600 && a.w.App.raw === 'exercises', 'opens at another address of the page with no connection');
+    await net('v=2'); a = await visit(); ok(String(a.v) === '2' && a.n === files, 'a published change shows on the next visit', a.v);
+    await net('off=1'); a = await visit(); ok(String(a.v) === '2', 'and is kept for use with no connection', a.v);
+    await net('v=3&slow=400'); a = await visit(); ok(String(a.v) === '2' && a.n === files, 'on a slow connection the saved version opens, never a mix', a.v); ok(a.ms > 0 && a.ms < 3500, 'after a short wait', a.ms);
+    await until(async () => (await sets()).length > 1, 30000); await net('v=3'); a = await visit(); ok(String(a.v) === '3', 'the change shows the time after', a.v);
+    await net('v=4&fail=js/app.js'); a = await visit(); ok(String(a.v) === '3' && a.n === files, 'a half-published version is ignored', a.v); await net('off=1'); a = await visit(); ok(String(a.v) === '3', 'and not saved', a.v);
+    await net('v=4'); a = await visit(); ok(String(a.v) === '4', 'it is picked up once complete', a.v); ok((await caches.keys()).filter(k => k.startsWith('calibrated-')).length <= 2, 'old versions are cleared away', await caches.keys());
+    await net('v=5&slow=400'); await visit(); await net('v=6&slow=400'); await sleep(9000); await net('off=1'); a = await visit(); ok(a.v.length === 1 && a.n === files, 'a version published during the check never leaves a mix', a.v);
+    await net('v=6'); a = await visit(); ok(String(a.v) === '6', 'and it is picked up on the visit after', a.v);
+    const before = await sets(); a = await visit(); await sleep(600); ok(String(await sets()) === String(before), 'nothing is saved again when nothing changed'); ok((await caches.keys()).includes('another-app-1'), 'the storage of other apps is left alone');
+  } catch (e) { ok(false, 'stopped: ' + (e && e.stack || e)); }
+  await net('v=1'); await clean(); R.done = true; ok(true, `finished: ${R.ok} passed, ${R.bad} failed`); document.title = `${R.bad ? 'FAILED' : 'Passed'}: offline test`;
+})();
+</script></body></html>
