@@ -145,17 +145,17 @@ S.warmups = (w, ex, lo, gym, unit, pref) => {
 const plural = (n, a, b) => (n === 1 ? a : b || a + 's');
 S.working = e => (e && e.sets ? e.sets.filter(s => s.k !== 'w' && s.done !== false && (s.r > 0 || s.t > 0 || s.d > 0)) : []);
 S.fmtNum = n => (n == null ? '' : String(+(+n).toFixed(2)));
-/* slot: {sets, lo, hi, rir}; hist: newest first [{at, u, sets}] in the same exercise; ctx: {unit, gym, pref, now, formula, bw} */
+/* slot: {sets, lo, hi, rir}; hist: newest first [{at, u, sets}] in the same exercise; ctx: {unit, gym, pref, now, formula, bw, rpe: speak of RPE, not RIR} */
 S.suggest = (ex, slot, hist, ctx) => {
-  const unit = ctx.unit || 'kg', n = slot.sets || 3, lo = slot.lo || 8, hi = Math.max(slot.hi || lo, lo), target = slot.rir == null ? 2 : slot.rir;
+  const unit = ctx.unit || 'kg', n = slot.sets || 3, lo = slot.lo || 8, hi = Math.max(slot.hi || lo, lo), target = slot.rir == null ? 2 : slot.rir, eff = r => (ctx.rpe ? `RPE ${10 - r}` : `RIR ${r}`);
   const fill = r => Array.from({ length: n }, (_, i) => (Array.isArray(r) ? r[Math.min(i, r.length - 1)] : r));
   const last = (hist || []).find(h => S.working(h).length);
   if (!last) {
     if (ex.log === 't' || ex.log === 'wt') return { kind: 'first', w: null, r: fill(null), t: lo > 5 ? lo : 20, head: 'First time', why: 'Hold until your position is about to slip, then stop. That becomes your starting point.' };
     if (ex.log === 'dt' || ex.log === 'wd') return { kind: 'first', w: null, r: fill(null), head: 'First time', why: 'Pick an easy distance. You will see this result next time.' };
-    if (ex.log === 'r' || ex.log === 'bw') return { kind: 'first', w: ex.log === 'bw' ? 0 : null, r: fill(lo), head: 'First time', why: `${target ? `Stop each set with about ${target} good ${plural(target, 'rep')} left.` : 'Go on until you cannot do another good rep.'} The app works out the next step from there.` };
-    if (ex.log === 'as') return { kind: 'first', w: null, r: fill(hi), head: 'Find your setting', why: `Start with plenty of help and take some off until a set of ${hi} leaves you about ${Math.max(target, 2)} reps short of failure. More weight here means more help.` };
-    return { kind: 'first', w: null, r: fill(hi), head: 'Find your weight', why: `Start light and add weight until a set of ${hi} leaves you about ${Math.max(target, 2)} reps short of failure. That is your starting weight.` };
+    if (ex.log === 'r' || ex.log === 'bw') return { kind: 'first', w: ex.log === 'bw' ? 0 : null, r: fill(lo), head: 'First time', why: `${target ? `Stop each set with about ${target} good ${plural(target, 'rep')} left (${eff(target)}).` : 'Go on until you cannot do another good rep.'} The app works out the next step from there.` };
+    if (ex.log === 'as') return { kind: 'first', w: null, r: fill(hi), head: 'Find your setting', why: `Start with plenty of help and take some off until a set of ${hi} leaves you about ${Math.max(target, 2)} reps short of failure (${eff(Math.max(target, 2))}). More weight here means more help.` };
+    return { kind: 'first', w: null, r: fill(hi), head: 'Find your weight', why: `Start light and add weight until a set of ${hi} leaves you about ${Math.max(target, 2)} reps short of failure (${eff(Math.max(target, 2))}). That is your starting weight.` };
   }
   const ws = S.working(last), days = Math.floor(((ctx.now || Date.now()) - last.at) / 864e5);
   const load = w => (w == null || !(w > 0) || (last.u || unit) === unit ? w : S.roundLoad(w, ex, ctx.gym, unit, ctx.pref)); /* 30 lb in the log is not 13.61 kg on the rack */
@@ -190,13 +190,13 @@ S.suggest = (ex, slot, hist, ctx) => {
   if (allTop || veryEasy) {
     const w = S.roundLoad(topW + step * 0.5, ex, ctx.gym, unit, ctx.pref, 'up'), m = S.modelFor(ex), one = S.e1rm(topW + body, minR, lastRir == null ? target : lastRir, 'nuzzo', m);
     const r = clamp(Math.floor(S.repsAt(100 * (w + body) / one, m) - target), lo, hi);
-    return { kind: 'up', w, r: fill(r), head: `Go up to ${S.fmtNum(w)} ${unit}`, why: allTop ? `You got ${repsText} at ${S.fmtNum(topW)} ${unit}, the top of your range on every set.` : `You had about ${lastRir} reps left at ${S.fmtNum(topW)} ${unit}, more than the ${target} you were aiming for.`, ref: 'progression' };
+    return { kind: 'up', w, r: fill(r), head: `Go up to ${S.fmtNum(w)} ${unit}`, why: allTop ? `You got ${repsText} at ${S.fmtNum(topW)} ${unit}, the top of your range on every set.` : `You got ${repsText} at ${S.fmtNum(topW)} ${unit} and ended at ${eff(lastRir)}. The target was ${eff(target)}, so there is room for more.`, ref: 'progression' };
   }
   const low = reps.filter(r => r < lo).length >= Math.ceil(at.length / 2);
   if (low) {
     const prev = (hist || []).filter(h => S.working(h).length)[1], pw = prev ? S.working(prev) : [], pc = w => S.conv(w || 0, (prev && prev.u) || unit, unit);
     const again = pw.length && Math.max.apply(null, pw.map(s => pc(s.w))) >= topW - 0.26 && pw.filter(s => s.r < lo).length >= Math.ceil(pw.length / 2);
-    if (again) { const w = S.roundLoad(topW * 0.93, ex, ctx.gym, unit, ctx.pref, 'down'); return { kind: 'down', w: w < topW ? w : Math.max(step, topW - step), r: fill(Math.min(hi, lo + 2)), head: `Drop to ${S.fmtNum(w < topW ? w : Math.max(step, topW - step))} ${unit}`, why: `Two sessions in a row below ${lo} reps. A small step back usually gets you moving again.` }; }
+    if (again) { const w = S.roundLoad(topW * 0.93, ex, ctx.gym, unit, ctx.pref, 'down'); return { kind: 'down', w: w < topW ? w : Math.max(step, topW - step), r: fill(Math.min(hi, lo + 2)), head: `Drop to ${S.fmtNum(w < topW ? w : Math.max(step, topW - step))} ${unit}`, why: `Two workouts in a row below ${lo} reps. A small step back usually gets you moving again.` }; }
     return { kind: 'same', w: load(topW), r: fill(lo), head: 'Same weight again', why: `You got ${repsText}, below your range of ${lo} to ${hi}. Give it one more go and rest a little longer.`, ref: 'rest' };
   }
   return { kind: 'same', w: load(topW), r: next(1), head: 'Same weight, one more rep', why: `Last time you got ${repsText}. ${big ? `The next step up is ${Math.round(100 * step / topW)}% heavier, so build to ${need} reps first.` : `Go up in weight once every set reaches ${need}.`}`, ref: 'progression' };

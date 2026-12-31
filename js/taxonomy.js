@@ -16,6 +16,10 @@ window.TAX = {
  "hfl": ["Hip flexors", ["hfl"]], "rot": ["Rotator cuff", ["rot"]], "ser": ["Serratus", ["ser"]], "tib": ["Shins", ["tib"]], "nec": ["Neck", ["nec"]]
 },
 "tracked": ["chest", "lat", "ubk", "fde", "sde", "rde", "bic", "tri", "qua", "ham", "glu", "cal", "abs"],
+"parts": {
+ "chest": ["Chest", ["chest"]], "back": ["Back", ["lat", "ubk", "utr", "lbk"]], "shoulders": ["Shoulders", ["fde", "sde", "rde", "rot", "ser"]], "arms": ["Arms", ["bic", "tri", "for"]],
+ "legs": ["Legs", ["qua", "ham", "glu", "cal", "add", "abd", "hfl", "tib"]], "core": ["Core", ["abs", "obl"]], "neck": ["Neck", ["nec"]]
+},
 "equip": {
  "bb": "Barbell", "db": "Dumbbell", "kb": "Kettlebell", "cb": "Cable", "mc": "Machine", "sm": "Smith machine", "bw": "Body weight", "bd": "Band", "ez": "EZ bar", "tb": "Trap bar", "lm": "Landmine",
  "rg": "Rings or straps", "pl": "Weight plate", "mb": "Medicine ball", "sb": "Sandbag", "sg": "Strongman", "cd": "Cardio machine", "fr": "Roller or ball", "ot": "Other"

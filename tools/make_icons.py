@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-"""Draws the app icons from one description of a 25 kg plate, seen face on. Needs nothing but Python.
+"""Draws the app icons from one description of a weight plate, seen face on: white on black. Needs nothing but Python.
 Writes favicon.svg, favicon-32.png, apple-touch-icon.png, icon-192.png, icon-512.png and icon-maskable-512.png."""
 import math, os, struct, zlib
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-RED, INK, WHITE, STEEL = (200, 32, 47), (20, 20, 20), (255, 255, 255), (214, 214, 209)
-# Discs from the outside in: radius as a share of the plate's, and color. A 450 mm plate has a 50 mm hole.
-PLATE = [(1, RED), (.74, WHITE), (.70, RED), (.38, STEEL), (.115, INK)]
+INK, WHITE = (17, 17, 17), (255, 255, 255)
+# Discs from the outside in: radius as a share of the plate's, and color. The hole is drawn larger than life, so it shows at 16 pixels.
+PLATE = [(1, WHITE), (.72, INK), (.62, WHITE), (.2, INK)]
 
 def draw(size, share, back):
     """share: how much of the square the plate fills. back: background color, or None for see-through."""
@@ -29,7 +29,7 @@ def png(name, size, share, back):
 if __name__ == '__main__':
     hexa = lambda c: '#%02x%02x%02x' % c
     with open(os.path.join(ROOT, 'favicon.svg'), 'w') as f:
-        f.write('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">' + ''.join(f'<circle cx="32" cy="32" r="{round(r * 31, 2):g}" fill="{hexa(c)}"/>' for r, c in PLATE) + '</svg>\n')
-    png('favicon-32.png', 32, .97, None)
+        f.write(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="12" fill="{hexa(INK)}"/>' + ''.join(f'<circle cx="32" cy="32" r="{round(r * 25.6, 2):g}" fill="{hexa(c)}"/>' for r, c in PLATE) + '</svg>\n')
+    png('favicon-32.png', 32, .84, INK)
     png('apple-touch-icon.png', 180, .80, INK); png('icon-192.png', 192, .80, INK); png('icon-512.png', 512, .80, INK)
     png('icon-maskable-512.png', 512, .70, INK)   # Android may cut away everything outside the middle 80%

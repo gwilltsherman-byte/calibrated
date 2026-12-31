@@ -7,7 +7,7 @@ const PREFIX = 'calibrated-', WAIT = 1200, BASE = new URL('./', self.registratio
 const FILES = ['', 'manifest.webmanifest', 'favicon.svg', 'favicon-32.png', 'apple-touch-icon.png', 'icon-192.png', 'icon-512.png', 'icon-maskable-512.png',
   'assets/fonts/archivo-latin.woff2', 'assets/fonts/archivo-latin-ext.woff2', 'assets/fonts/archivo-vietnamese.woff2',
   'css/app.css', 'css/screens.css', 'data/exercises.csv', 'data/families.json', 'data/evidence.json', 'data/refs.json',
-  'js/taxonomy.js', 'js/csv.js', 'js/science.js', 'js/planner.js', 'js/figure.js', 'js/body.js', 'js/plates.js', 'js/util.js', 'js/shape.js', 'js/store.js',
+  'js/taxonomy.js', 'js/csv.js', 'js/science.js', 'js/planner.js', 'js/figure.js', 'js/body.js', 'js/util.js', 'js/shape.js', 'js/store.js',
   'js/data.js', 'js/theme.js', 'js/charts.js', 'js/app.js', 'js/ui-today.js', 'js/ui-workout.js', 'js/ui-plan.js', 'js/ui-exercises.js', 'js/ui-progress.js',
   'js/ui-evidence.js', 'js/ui-tune.js', 'js/io.js', 'js/boot.js'].map(f => BASE + f), ours = new Set(FILES);
 
